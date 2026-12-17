@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Analys & Utredning, Linköpings kommun">
+    <title>Linköping – Arbetsmarknad & Kompetensförsörjning</title>
+
+    <!-- Bibliotek (Chart.js, PapaParse, ECharts) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- LADDNINGSINDIKATOR -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-card">
+            <div class="spinner"></div>
+            <div class="loading-title">Laddar Linköpings arbetsmarknadsdata…</div>
+            <div class="loading-sub" id="loadingStatusText">Läser in tidsserier, befolkningsnämnare och arbetslöshet…</div>
+        </div>
+    </div>
+
+    <!-- TOPPMENY -->
+    <header class="top-navbar">
+        <div class="logo-container">
+            <img src="Linkoping-RGB.png" alt="Linköpings kommun" class="lkpg-logo-img">
+            <div>
+                <span class="platform-title">Arbetsmarknad &amp; Kompetensförsörjning</span>
+                <span class="platform-subtitle" id="headerDataStatus">Analys &amp; Utredning • Platsbanken (2016–2026 Q3), AF &amp; SCB</span>
+            </div>
+        </div>
+        <div class="nav-links">
+            <div class="export-size-pill" title="Välj bildformat när du laddar ner diagram som PNG för Word eller PowerPoint">
+                <span>Bildformat PNG:</span>
+                <select id="selExportAspect" aria-label="Bildformat för PNG-export">
+                    <option value="16:9" selected>Presentation 16:9 (1280×720)</option>
+                    <option value="4:3">Rapport / Word 4:3 (1000×700)</option>
+                </select>
+            </div>
+            <button class="nav-button" onclick="ExportUtils.exportActiveTabCSV()">⬇ Exportera aktiv vy (CSV)</button>
+            <a class="nav-button" href="https://lindahlen.github.io/Mina_Befolknings_Dashboards/index.html" target="_blank" rel="noopener">📊 Till Diagramportalen</a>
+        </div>
+    </header>
+
+    <!-- FLIKMENY (6 flikar) -->
+    <nav class="tab-menu" aria-label="Analysflikar">
+        <button class="tab-btn active" data-tab="tab-oversikt" onclick="App.openTab('tab-oversikt', this)">1. Översikt &amp; Konjunktur</button>
+        <button class="tab-btn" data-tab="tab-profil" onclick="App.openTab('tab-profil', this)">2. Arbetsmarknadsprofil</button>
+        <button class="tab-btn" data-tab="tab-matchning" onclick="App.openTab('tab-matchning', this)">3. Utbud &amp; Matchning (Arbetslösa)</button>
+        <button class="tab-btn" data-tab="tab-yrken" onclick="App.openTab('tab-yrken', this)">4. Yrken &amp; Utbildningsnivå</button>
+        <button class="tab-btn" data-tab="tab-arbetsgivare" onclick="App.openTab('tab-arbetsgivare', this)">5. Rekryterande Arbetsgivare</button>
+        <button class="tab-btn" data-tab="tab-framtid" onclick="App.openTab('tab-framtid', this)">6. Framtidsutsikter (5 år &amp; 2040)</button>
+    </nav>
+
+    <!-- GLOBAL FILTERPANEL -->
+    <section class="global-controls-wrap">
+        <div class="controls" id="globalControls">
+            <div class="control-group">
+                <label for="selKommun">Huvudkommun / Region</label>
+                <select id="selKommun" onchange="App.onFilterChange()"></select>
+            </div>
+
+            <div class="control-group">
+                <label for="selCompare">Jämförelseenhet (valfri linje)</label>
+                <select id="selCompare" onchange="App.onFilterChange()"></select>
+            </div>
+
+            <!-- Anpassad rullista utan snäv OS-scroll -->
+            <div class="control-group custom-dd-group" style="min-width: 235px;">
+                <label id="lblYrkesomrade" for="btnYrkesomrade">Yrkesområde</label>
+                <div class="custom-dd" id="ddYrkesomrade">
+                    <button type="button" class="custom-dd-btn" id="btnYrkesomrade" onclick="App.toggleFieldDropdown(event)" aria-expanded="false">
+                        <span id="txtYrkesomrade">Alla yrkesområden (Totalt)</span>
+                        <span class="custom-dd-caret">▾</span>
+                    </button>
+                    <div class="custom-dd-menu" id="menuYrkesomrade" role="listbox"></div>
+                </div>
+                <select id="selYrkesomrade" class="sr-only-select" tabindex="-1" aria-hidden="true"></select>
+            </div>
+
+            <div class="control-group">
+                <label for="selSektor">Sektor</label>
+                <select id="selSektor" onchange="App.onFilterChange()">
+                    <option value="Totalt" selected>Alla sektorer (Privat + Offentlig)</option>
+                    <option value="Privat">Privat sektor</option>
+                    <option value="Offentlig">Offentlig sektor</option>
+                    <option value="SPLIT">Jämför Privat vs. Offentlig</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="selPeriod">Tidsperiod</label>
+                <select id="selPeriod" onchange="App.onFilterChange()">
+                    <option value="ALL" selected>Hela serien (2016–2026)</option>
+                    <option value="2020">Fr.o.m. 2020 (yrkes- &amp; sektordata)</option>
+                    <option value="36M">Senaste 36 månader</option>
+                    <option value="24M">Senaste 24 månader</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="selScale">Skalning / Nämnare</label>
+                <select id="selScale" onchange="App.onFilterChange()">
+                    <option value="ABS" selected>Absolut antal</option>
+                    <option value="PER1000_INV">Per 1 000 inv (16–66 år)</option>
+                    <option value="PER1000_DAG">Per 1 000 sysselsatta (dagbef.)</option>
+                </select>
+            </div>
+
+            <button class="reset-btn" onclick="App.resetFilters()" title="Återställ alla filter till Linköping & standardvy">↺ Återställ</button>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         FLIK 1: ÖVERSIKT & KONJUNKTUR (2016–2026)
+         ========================================================= -->
+    <main id="tab-oversikt" class="tab-content active">
+        <div class="stats-container" id="kpiContainer"></div>
+
+        <!-- Kompakt, centrerad popup-minigraf för KPI-kort -->
+        <div id="kpiModal" class="kpi-modal hidden" role="dialog" aria-modal="false">
+            <div class="kpi-modal-header">
+                <div>
+                    <span class="kpi-modal-kicker" id="kpiModalKicker">Trend &amp; Jämförelse</span>
+                    <h4 id="kpiModalTitle">Utveckling</h4>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px;">
+                    <div id="kpiModalDenomSwitch" class="kpi-switch hidden">
+                        <button type="button" class="kpi-switch-btn active" id="btnDenomDag" onclick="Tab1.setModalDenom('PER1000_DAG')">Dagbefolkning</button>
+                        <button type="button" class="kpi-switch-btn" id="btnDenomInv" onclick="Tab1.setModalDenom('PER1000_INV')">Befolkning 16–66</button>
+                    </div>
+                    <button class="kpi-modal-close" onclick="Tab1.closeKpiModal()" aria-label="Stäng minigraf">✕</button>
+                </div>
+            </div>
+            <p class="kpi-modal-desc" id="kpiModalDesc"></p>
+            <div class="kpi-modal-canvas-wrap">
+                <canvas id="kpiModalCanvas"></canvas>
+            </div>
+            <div class="kpi-modal-note" id="kpiModalNote"></div>
+        </div>
+
+        <div class="main-content">
+            <div class="charts-column">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleJobsChart">Antal lediga jobb per månad samt rullande 12 månader (R12)</h3>
+                            <span class="chart-subtitle" id="subJobsChart">Efterfrågade tjänster i publicerade platsannonser</span>
+                        </div>
+                        <div class="chart-actions">
+                            <span class="badge-source" id="badgeJobsInfo">Platsbanken 2016–2026 Q3</span>
+                            <button class="btn-mini" onclick="Tab1.exportChartPNG('jobs')" title="Ladda ner diagram som PNG för Word/PPT">🖼 PNG</button>
+                            <button class="btn-mini" onclick="Tab1.exportChartCSV('jobs')" title="Ladda ner diagrammets data som CSV">⬇ CSV</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="jobsChartCanvas"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleAdsChart">Antal publicerade annonser per månad samt rullande 12 månader (R12)</h3>
+                            <span class="chart-subtitle" id="subAdsChart">Unika platsannonser per publiceringsmånad</span>
+                        </div>
+                        <div class="chart-actions">
+                            <span class="badge-source" id="badgeAdsInfo">Platsbanken 2016–2026 Q3</span>
+                            <button class="btn-mini" onclick="Tab1.exportChartPNG('ads')" title="Ladda ner diagram som PNG för Word/PPT">🖼 PNG</button>
+                            <button class="btn-mini" onclick="Tab1.exportChartCSV('ads')" title="Ladda ner diagrammets data som CSV">⬇ CSV</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="adsChartCanvas"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="guide-container">
+                <h3>Vägledning &amp; aktivt urval</h3>
+                <p id="activeSelectionSummary">Läser in urval…</p>
+
+                <div class="info-box teal-box">
+                    <strong>Så läser du diagrammen:</strong>
+                    <ul>
+                        <li><strong>R12-linjen (mörk teal):</strong> Rullande 12-månadersmedelvärde som jämnar ut säsongsvariationer.</li>
+                        <li><strong>Staplar:</strong> Faktiska månadsvärden. Välj <em>Jämförelseenhet</em> för att jämföra R12-kurvor mellan kommuner.</li>
+                        <li><strong>Lediga jobb vs. Annonser:</strong> En annons kan omfatta flera tjänster (vanligt inom vård, skola och sommarjobb).</li>
+                    </ul>
+                </div>
+
+                <div class="info-box yellow-box">
+                    <strong>Rekommenderad analysordning:</strong>
+                    <ol style="margin:6px 0 0 0; padding-left:18px;">
+                        <li>Börja med <em>Alla yrkesområden (Totalt)</em> och <em>Hela serien (2016–2026)</em> för att se det stora konjunkturläget.</li>
+                        <li>Välj <em>Jämförelseenhet</em> (t.ex. riket eller en annan kommun) och byt <em>Skalning</em> till <strong>Per 1 000 sysselsatta</strong> för en rättvis jämförelse.</li>
+                        <li>Klicka på en rad i <em>Topp 6 yrkesområden</em> nedan för att zooma in på en enskild bransch.</li>
+                    </ol>
+                </div>
+
+                <div class="info-box teal-box">
+                    <strong>Tips för export:</strong>
+                    <ul>
+                        <li><strong>Klicka på ett KPI-kort</strong> för att öppna en kompakt fördjupningsgraf.</li>
+                        <li><strong>PNG-knappen</strong> skapar en färdig bild med vit bakgrund, rubrik och källa i 16:9 eller 4:3 för Word/PPT.</li>
+                    </ul>
+                </div>
+
+                <div class="meta-footnote" id="denomFootnote"></div>
+            </aside>
+        </div>
+
+        <section class="preview-grid">
+            <div class="table-card">
+                <div class="chart-header">
+                    <div>
+                        <h3 class="chart-title" id="titleTopFields">Topp 6 yrkesområden (senaste 12 mån)</h3>
+                        <span class="chart-subtitle" id="subTopFields">Klicka på en rad för att filtrera startvyn på området</span>
+                    </div>
+                    <button class="btn-mini" onclick="Tab1.exportTopFieldsCSV()">⬇ CSV</button>
+                </div>
+                <table class="data-table" id="topFieldsTable">
+                    <thead>
+                        <tr>
+                            <th>Yrkesområde</th>
+                            <th class="num">Lediga jobb (12m)</th>
+                            <th class="num">Annonser (12m)</th>
+                            <th class="num">Andel jobb</th>
+                            <th class="num">Utv. R12 (1 år)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="topFieldsBody"></tbody>
+                </table>
+            </div>
+
+            <div class="table-card">
+                <div class="chart-header">
+                    <div>
+                        <h3 class="chart-title" id="titleTopOccupations">Topp 6 efterfrågade SSYK-yrken (senaste 12 mån)</h3>
+                        <span class="chart-subtitle" id="subTopOccupations">Inklusive SSYK-nycklad utbildningsnivå • Fördjupning i Flik 4</span>
+                    </div>
+                    <button class="btn-mini" onclick="Tab1.exportTopOccupationsCSV()">⬇ CSV</button>
+                </div>
+                <table class="data-table" id="topOccupationsTable">
+                    <thead>
+                        <tr>
+                            <th>Yrke (SSYK-4)</th>
+                            <th>Kvalifikationsnivå</th>
+                            <th class="num">Lediga jobb</th>
+                            <th class="num">Annonser</th>
+                        </tr>
+                    </thead>
+                    <tbody id="topOccupationsBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         FLIK 2: ARBETSMARKNADSPROFIL (SPINDELDIAGRAM & LQ)
+         ========================================================= -->
+    <section id="tab-profil" class="tab-content">
+        <div class="sub-controls-bar">
+            <div class="control-group">
+                <label for="selRefGroup">Referensgrupp för profil &amp; LQ</label>
+                <select id="selRefGroup" onchange="Tab2.render()">
+                    <option value="TOP9_EX_BIG3" selected>9 större städer (Topp 12 exkl. Sthlm, Gbg, Malmö)</option>
+                    <option value="TOP12">Sveriges 12 största kommuner</option>
+                    <option value="RIKET">Hela riket (290 kommuner)</option>
+                    <option value="LAN05">Östergötlands län</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="selProfileBasis">Underlag i spindeldiagrammet</label>
+                <select id="selProfileBasis" onchange="Tab2.render()">
+                    <option value="EMP_SSYK3" selected>Faktiskt anställda per yrkesområde (SCB BAS SSYK-3)</option>
+                    <option value="JOBS_12M">Lediga jobb senaste 12 mån (Platsbanken)</option>
+                    <option value="ADS_12M">Antal annonser senaste 12 mån (Platsbanken)</option>
+                </select>
+            </div>
+
+            <div class="control-group" style="min-width: 225px;">
+                <label for="selReverseField">Omvänd vy: Tyngsta kommuner inom område</label>
+                <select id="selReverseField" onchange="Tab2.render()"></select>
+            </div>
+
+            <div class="control-group" style="min-width: 185px;">
+                <label for="selReverseMetric">Mått i omvänd spindel</label>
+                <select id="selReverseMetric" onchange="Tab2.render()">
+                    <option value="SHARE" selected>Andel av kommunens total (%)</option>
+                    <option value="LQ">Specialiseringskvot (LQ)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="charts-column">
+                <!-- Spindeldiagram 1: Kommunens profil -->
+                <div class="chart-card tall-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleRadarMunicipality">Arbetsmarknadsprofil (Spindel)</h3>
+                            <span class="chart-subtitle" id="subRadarMunicipality">Vald kommun vs. referensgrupp (andel av totalen, %)</span>
+                        </div>
+                        <div class="chart-actions">
+                            <span class="badge-source" id="badgeRadarMun">ECharts Spindel</span>
+                            <button class="btn-mini" onclick="Tab2.exportRadarMunPNG()">🖼 PNG</button>
+                            <button class="btn-mini" onclick="Tab2.exportProfileCSV()">⬇ CSV</button>
+                        </div>
+                    </div>
+                    <div id="radarMunicipalityEChart" class="echarts-box"></div>
+                </div>
+
+                <!-- Spindeldiagram 2: Omvänd profil (Yrkesområde -> Kommuner) -->
+                <div class="chart-card tall-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleRadarReverse">Omvänd profil: Kommunernas tyngd i valt yrkesområde</h3>
+                            <span class="chart-subtitle" id="subRadarReverse">Jämför andel av respektive kommuns arbetsmarknad (%)</span>
+                        </div>
+                        <div class="chart-actions">
+                            <span class="badge-source">Kommunjämförelse</span>
+                            <button class="btn-mini" onclick="Tab2.exportRadarReversePNG()">🖼 PNG</button>
+                        </div>
+                    </div>
+                    <div id="radarReverseEChart" class="echarts-box"></div>
+                </div>
+
+                <!-- Fullständig LQ-rankning (alla yrkesområden) -->
+                <div class="chart-card tall-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleLQBar">Specialiseringsindex (Location Quotient, LQ) — alla yrkesområden</h3>
+                            <span class="chart-subtitle" id="subLQBar">LQ &gt; 1,0 innebär högre relativ koncentration än referensgruppen</span>
+                        </div>
+                        <div class="chart-actions">
+                            <button class="btn-mini" onclick="Tab2.exportLQPNG()">🖼 PNG</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="lqChartCanvas"></canvas>
+                    </div>
+                </div>
+
+                <!-- SNI Specialiseringskvoter (bransch-LQ) -->
+                <div class="chart-card tall-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleSniLQ">Specialiseringskvoter per bransch (SNI)</h3>
+                            <span class="chart-subtitle" id="subSniLQ">Branschens andel av sysselsatta i kommunen delat med referensgruppen (SCB SNI dagbef.)</span>
+                        </div>
+                        <div class="chart-actions">
+                            <span class="badge-source" id="badgeSniYear">SCB SNI</span>
+                            <button class="btn-mini" onclick="Tab2.exportSniLQPNG()">🖼 PNG</button>
+                            <button class="btn-mini" onclick="Tab2.exportSniCSV()">⬇ CSV</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="sniLqChartCanvas"></canvas>
+                    </div>
+                </div>
+
+                <!-- Krugmanindex (sammantagen strukturell avvikelse mot riket) -->
+                <div class="chart-card tall-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleKrugman">Arbetsmarknadens specialiseringsgrad (Krugmanindex)</h3>
+                            <span class="chart-subtitle" id="subKrugman">Sammantagen avvikelse från riket (0 = identisk branschstruktur med riket)</span>
+                        </div>
+                        <div class="chart-actions">
+                            <select id="selKrugmanYears" class="mini-select" onchange="Tab2.render()">
+                                <option value="COMPARE_YEARS" selected>Jämför startår vs. senaste år</option>
+                                <option value="LATEST_ONLY">Endast senaste år</option>
+                            </select>
+                            <button class="btn-mini" onclick="Tab2.exportKrugmanPNG()">🖼 PNG</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="krugmanChartCanvas"></canvas>
+                    </div>
+                </div>
+
+            </div>
+
+            <aside class="guide-container">
+                <h3>Så tolkar du spindlar &amp; specialisering (LQ)</h3>
+                <p id="profileGuideSummary">Välj referensgrupp och underlag ovan.</p>
+
+                <div class="info-box teal-box">
+                    <strong>Varför jämföra mot "9 större städer (exkl. storstäder)"?</strong>
+                    <ul>
+                        <li>Stockholm, Göteborg och Malmö har stark storstadseffekt och centrala huvudkontor.</li>
+                        <li>Genom att jämföra Linköping mot övriga större kunskaps- och universitetsstäder (som Uppsala, Lund, Västerås, Örebro, Norrköping och Jönköping) syns var Linköpings näringsliv och kompetensbas sticker ut på riktigt.</li>
+                    </ul>
+                </div>
+
+                <div class="info-box yellow-box">
+                    <strong>Rekommenderad analysordning:</strong>
+                    <ol style="margin:6px 0 0 0; padding-left:18px;">
+                        <li>Välj först <strong>Underlag: Faktiskt anställda (SCB BAS)</strong> för att se den långsiktiga strukturen – växla sedan till <em>Lediga jobb (12m)</em> för att se var nyrekryteringen är stark just nu.</li>
+                        <li>Läs av <strong>LQ-staplarna</strong>: värden över 1,0 betyder att kommunen har en större andel än referensgruppen (t.ex. 1,5 = 50 % högre andel).</li>
+                        <li>Använd <strong>Omvänd profil</strong> för att se hur kommunen står sig mot jämförelsekommunerna inom ett specifikt yrkesområde.</li>
+                    </ol>
+                </div>
+
+                <div class="meta-footnote" id="profileFootnote"></div>
+            </aside>
+        </div>
+
+        <section class="table-card" style="margin-top: 18px;">
+            <div class="chart-header">
+                <div>
+                    <h3 class="chart-title" id="titleLQTable">Specialiseringstabell per yrkesområde</h3>
+                    <span class="chart-subtitle">Sorterad efter högst specialiseringsindex (LQ)</span>
+                </div>
+                <button class="btn-mini" onclick="Tab2.exportProfileCSV()">⬇ CSV</button>
+            </div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Yrkesområde</th>
+                        <th class="num">Volym vald kommun</th>
+                        <th class="num">Andel vald kommun</th>
+                        <th class="num">Andel referensgrupp</th>
+                        <th class="num">Specialiseringsindex (LQ)</th>
+                    </tr>
+                </thead>
+                <tbody id="lqTableBody"></tbody>
+            </table>
+        </section>
+
+        <section class="table-card" style="margin-top: 18px;">
+            <div class="chart-header">
+                <div>
+                    <h3 class="chart-title" id="titleSniTable">Branschstruktur &amp; specialiseringskvoter (SNI)</h3>
+                    <span class="chart-subtitle" id="subSniTable">Sysselsatta i dagbefolkningen (SCB SNI) samt Krugmanindex mot riket</span>
+                </div>
+                <button class="btn-mini" onclick="Tab2.exportSniCSV()">⬇ CSV</button>
+            </div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Bransch (SNI)</th>
+                        <th class="num">Sysselsatta vald kommun</th>
+                        <th class="num">Andel kommun</th>
+                        <th class="num">Andel referensgrupp</th>
+                        <th class="num">Specialiseringskvot (LQ)</th>
+                    </tr>
+                </thead>
+                <tbody id="sniTableBody"></tbody>
+            </table>
+        </section>
+
+    </section>
+
+    <!-- =========================================================
+         FLIK 3: UTBUD & MATCHNING (INSKRIVNA ARBETSLÖSA)
+         ========================================================= -->
+    <section id="tab-matchning" class="tab-content">
+        <div class="sub-controls-bar">
+            <div class="control-group" style="min-width: 220px;">
+                <label for="selMatchMonth">Referensmånad (barometer / jämförelse)</label>
+                <select id="selMatchMonth" onchange="Tab3.render()"></select>
+            </div>
+        </div>
+
+        <!-- Flaggade förändringskort: Störst ökning & minskning senaste 12 mån -->
+        <div class="flag-grid" id="unempFlagGrid"></div>
+
+        <div class="main-content">
+            <div class="charts-column">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleUnempSeries">Inskrivna arbetslösa per månad samt R12</h3>
+                            <span class="chart-subtitle" id="subUnempSeries">Arbetsförmedlingens månadsstatistik (inkl. senaste publicerade månad)</span>
+                        </div>
+                        <div class="chart-actions">
+                            <span class="badge-source" id="badgeUnempAxisCap">Y-axel: Kappad</span>
+                            <button type="button" class="btn-mini" id="btnToggleUnempCap" onclick="Tab3.toggleAxisCap()">📏 Visa från 0</button>
+                            <span class="badge-source" id="badgeUnempMonth">AF t.o.m. 2026-11</span>
+                            <button class="btn-mini" onclick="Tab3.exportUnempSeriesPNG()">🖼 PNG</button>
+                            <button class="btn-mini" onclick="Tab3.exportUnempSeriesCSV()">⬇ CSV</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="unempSeriesCanvas"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card tall-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleMatchingBar">Utbud (inskrivna arbetslösa) vs. Efterfrågan (lediga jobb) per yrkesområde</h3>
+                            <span class="chart-subtitle" id="subMatchingBar">Jämfört i gemensam tidsperiod så att datapubliceringar inte snedvrider bilden</span>
+                        </div>
+                        <div class="chart-actions">
+                            <span class="badge-source" id="badgeMatchPeriod">Gemensam period</span>
+                            <button class="btn-mini" onclick="Tab3.exportMatchingPNG()">🖼 PNG</button>
+                            <button class="btn-mini" onclick="Tab3.exportMatchingCSV()">⬇ CSV</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="matchingChartCanvas"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="guide-container">
+                <h3>Utbud, efterfrågan &amp; publiceringstider</h3>
+                <p id="matchGuideSummary">Jämför registrerade arbetslösa mot utannonserade jobb per yrkesområde.</p>
+
+                <div class="info-box teal-box">
+                    <strong>Viktigt om publiceringsrytm:</strong>
+                    <ul>
+                        <li>Arbetsförmedlingens statistik över <strong>inskrivna arbetslösa</strong> släpps varje månad och ligger därför ofta ett par månader före den kompletta kvartalsserien för <strong>lediga jobb</strong>.</li>
+                        <li>I det övre tidsseriediagrammet visas därför samtliga publicerade arbetslöshetsmånader, medan matchningsdiagrammet jämför på gemensam tidsbas.</li>
+                    </ul>
+                </div>
+
+                <div class="info-box yellow-box">
+                    <strong>Rekommenderad analysordning:</strong>
+                    <ol style="margin:6px 0 0 0; padding-left:18px;">
+                        <li>Titta först på <strong>flaggkorten överst</strong> för att direkt fånga vilka yrkesområden som ökar eller minskar mest senaste 12 månaderna.</li>
+                        <li>Klicka på ett område för att se dess kurva – använd knappen <em>Visa från 0</em> om du vill bedöma nivåer snarare än kortsiktiga svängningar.</li>
+                        <li>Jämför kolumnen <strong>Arb.lösa per 100 jobb</strong> i tabellen nedan: lågt tal tyder på brist/matchningsutmaning, högt tal på stort utbud.</li>
+                    </ol>
+                </div>
+
+                <div class="info-box teal-box">
+                    <strong>"Okänt / ej yrkesbestämt":</strong>
+                    <ul>
+                        <li>Avser inskrivna som ännu saknar fastställt yrkesområde (t.ex. nyinskrivna). Kategorin visas så att totalen alltid stämmer mot AF:s kommunsumma.</li>
+                    </ul>
+                </div>
+
+                <div class="meta-footnote" id="matchFootnote"></div>
+            </aside>
+        </div>
+
+        <section class="table-card" style="margin-top: 18px;">
+            <div class="chart-header">
+                <div>
+                    <h3 class="chart-title" id="titleMatchTable">Matchningstabell per yrkesområde</h3>
+                    <span class="chart-subtitle">Visar senaste arbetslöshetsmånad, förändring på 12 månader samt antal lediga jobb (senaste 12 mån)</span>
+                </div>
+                <button class="btn-mini" onclick="Tab3.exportMatchingCSV()">⬇ CSV</button>
+            </div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Yrkesområde</th>
+                        <th class="num">Arbetslösa (senaste mån)</th>
+                        <th class="num">Förändring 12m (antal)</th>
+                        <th class="num">Förändring 12m (%)</th>
+                        <th class="num">Lediga jobb (12m)</th>
+                        <th class="num">Arb.lösa per 100 jobb (12m)</th>
+                    </tr>
+                </thead>
+                <tbody id="matchTableBody"></tbody>
+            </table>
+        </section>
+    </section>
+
+    <!-- =========================================================
+         FLIK 4: YRKEN & UTBILDNINGSNIVÅ (SSYK-4 & SSYK-3 ANSTÄLLDA)
+         ========================================================= -->
+    <section id="tab-yrken" class="tab-content">
+        <div class="sub-controls-bar">
+            <div class="control-group" style="min-width: 310px;">
+                <label for="selOccCode">Välj enskilt SSYK-4-yrke (uppdaterar yrkesområde &amp; vyer)</label>
+                <select id="selOccCode" onchange="Tab4.onOccSelectChange(this.value)"></select>
+            </div>
+
+            <div class="control-group">
+                <label for="selEmpYear">År för SCB Yrkesregistret (anställda)</label>
+                <select id="selEmpYear" onchange="Tab4.render()"></select>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="charts-column">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleOccSeries">Tidsserie för valt SSYK-4-yrke (2020–2026 Q3)</h3>
+                            <span class="chart-subtitle" id="subOccSeries">Månadsvärden &amp; R12 • Lazy-loadad yrkesserie</span>
+                        </div>
+                        <div class="chart-actions">
+                            <span class="badge-source" id="badgeOccLazy">SSYK-4</span>
+                            <button class="btn-mini" onclick="Tab4.exportOccSeriesPNG()">🖼 PNG</button>
+                            <button class="btn-mini" onclick="Tab4.exportOccSeriesCSV()">⬇ CSV</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="occSeriesCanvas"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleEduChart">Efterfrågan per SSYK-kvalifikationsnivå</h3>
+                            <span class="chart-subtitle" id="subEduChart">Kvalifikationsnivå härledd från SSYK 2012 (100 % täckning)</span>
+                        </div>
+                        <div class="chart-actions">
+                            <button class="btn-mini" onclick="Tab4.exportEduPNG()">🖼 PNG</button>
+                            <button class="btn-mini" onclick="Tab4.exportEduCSV()">⬇ CSV</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="eduChartCanvas"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="guide-container">
+                <h3>SSYK-kvalifikationsnivå &amp; sysselsatt bas</h3>
+                <p id="occGuideSummary">Fördjupning i enskilda yrken, utbildningsnivåer och rekryteringstryck mot anställda.</p>
+
+                <div class="info-box teal-box">
+                    <strong>SSYK-nyckling till utbildningsnivå:</strong>
+                    <ul>
+                        <li><strong>Eftergymnasial ≥ 3 år:</strong> SSYK-huvudgrupp <code>2</code> (samt <code>1</code> chefer som vanligen kräver högre/specialiserad kompetens).</li>
+                        <li><strong>Eftergymnasial &lt; 3 år:</strong> SSYK-huvudgrupp <code>3</code> (t.ex. YH och kortare eftergymnasiala utbildningar).</li>
+                        <li><strong>Gymnasial:</strong> SSYK <code>4–8</code> (samt <code>0</code> militära yrken).</li>
+                        <li><strong>Förgymnasial / kort intro:</strong> SSYK <code>9</code>.</li>
+                    </ul>
+                </div>
+
+                <div class="info-box yellow-box">
+                    <strong>Rekommenderad analysordning:</strong>
+                    <ol style="margin:6px 0 0 0; padding-left:18px;">
+                        <li>Filtrera först på ett <strong>yrkesområde</strong> i toppmenyn – då uppdateras både utbildningsnivåfördelningen och listan med enskilda SSYK-4-yrken.</li>
+                        <li>Klicka på en rad i <strong>Yrkeslistan (SSYK-4)</strong> för att se om efterfrågan på just det yrket är säsongsbetonad, stigande eller fallande.</li>
+                        <li>Använd <strong>Jobb per 100 anställda</strong> i den nedre tabellen (SSYK-3) för att hitta yrkesgrupper med högst personalomsättning eller rekryteringstryck.</li>
+                    </ol>
+                </div>
+
+                <div class="meta-footnote" id="occFootnote"></div>
+            </aside>
+        </div>
+
+        <section class="table-card" style="margin-top: 18px;">
+            <div class="chart-header">
+                <div>
+                    <h3 class="chart-title" id="titleOccTable">Yrkeslista (SSYK-4) – senaste 12 månader</h3>
+                    <span class="chart-subtitle">Klicka på en yrkesrad för att visa dess månadstidsserie i diagrammet ovan</span>
+                </div>
+                <button class="btn-mini" onclick="Tab4.exportOccTableCSV()">⬇ CSV</button>
+            </div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>SSYK-4</th>
+                        <th>Yrke</th>
+                        <th>Yrkesområde</th>
+                        <th>Kvalifikationsnivå</th>
+                        <th class="num">Lediga jobb (12m)</th>
+                        <th class="num">Annonser (12m)</th>
+                    </tr>
+                </thead>
+                <tbody id="occTableBody"></tbody>
+            </table>
+        </section>
+
+        <section class="table-card" style="margin-top: 18px;">
+            <div class="chart-header">
+                <div>
+                    <h3 class="chart-title" id="titleEmpSsyk3Table">Anställda (dagbefolkning, SCB BAS) &amp; lediga jobb per 3-siffrig SSYK</h3>
+                    <span class="chart-subtitle">Visar faktisk yrkesbas i kommunen (SSYK-3) ställt mot utannonserade jobb senaste 12 mån</span>
+                </div>
+                <button class="btn-mini" onclick="Tab4.exportEmpSsyk3CSV()">⬇ CSV</button>
+            </div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>SSYK-3</th>
+                        <th>Yrkesgrupp (SCB BAS)</th>
+                        <th>Yrkesområde</th>
+                        <th class="num">Anställda (dagbef.)</th>
+                        <th class="num">Lediga jobb (12m)</th>
+                        <th class="num">Jobb per 100 anställda</th>
+                    </tr>
+                </thead>
+                <tbody id="empSsyk3Body"></tbody>
+            </table>
+        </section>
+    </section>
+
+    <!-- =========================================================
+         FLIK 5: REKRYTERANDE ARBETSGIVARE (MED SOMMARJOBBSFILTER)
+         ========================================================= -->
+    <section id="tab-arbetsgivare" class="tab-content">
+        <div class="sub-controls-bar">
+            <div class="control-group" style="min-width: 150px;">
+                <label for="selAgPeriod">Period (år)</label>
+                <select id="selAgPeriod" onchange="Tab5.render()"></select>
+            </div>
+            <div class="control-group" style="min-width: 185px;">
+                <label for="selAgSektor">Sektor</label>
+                <select id="selAgSektor" onchange="Tab5.render()"></select>
+            </div>
+            <div class="control-group" style="min-width: 195px;">
+                <label for="selAgSommar">Sommarjobb</label>
+                <select id="selAgSommar" onchange="Tab5.render()">
+                    <option value="ALL" selected>Alla jobb (inkl. sommarjobb)</option>
+                    <option value="NO_SUMMER">Exkludera sommarjobb</option>
+                    <option value="ONLY_SUMMER">Endast sommarjobb</option>
+                </select>
+            </div>
+            <div class="control-group" style="min-width: 240px;">
+                <label for="inpAgSearch">Sök arbetsgivare eller detaljerad sektor</label>
+                <input type="text" id="inpAgSearch" oninput="Tab5.render()" placeholder="t.ex. Saab, kommun, region, Privat – Namnklassad…" style="padding:8px 10px; border:1px solid #bfd0d4; border-radius:5px; font-size:13px;">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="charts-column">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleAgSector">Lediga jobb per detaljerad sektor</h3>
+                            <span class="chart-subtitle" id="subAgSector">Fördelning på sektor_detalj</span>
+                        </div>
+                        <div class="chart-actions">
+                            <span class="badge-source" id="badgeAgStatus">Platsbanken</span>
+                            <button class="btn-mini" onclick="Tab5.exportCSV()">⬇ CSV</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="agSectorCanvas"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card tall-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleAgTopChart">Topp 12 rekryterande arbetsgivare</h3>
+                            <span class="chart-subtitle" id="subAgTopChart">Sorterat efter antal lediga jobb</span>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="agTopCanvas"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="guide-container">
+                <h3>Rekryterande arbetsgivare</h3>
+                <p id="agGuideSummary">Laddar arbetsgivardata (lazy-load)…</p>
+                <div class="info-box teal-box">
+                    <strong>Bra att veta:</strong>
+                    <ul>
+                        <li>Filen <code>data_arbetsgivare.csv</code> laddas först när du öppnar Flik 5 för att hålla dashboardens starttid snabb.</li>
+                        <li>En annons kan innehålla flera lediga jobb – särskilt vanligt för kommuner, regioner och bemanningsbolag vid vikariat eller sommarjobb.</li>
+                        <li>Olika stavningar av samma arbetsgivare (t.ex. <em>SAAB AB</em> / <em>SAAB AKTIEBOLAG</em>, <em>Linköpings kommun</em> / <em>LINKÖPINGS KOMMUN</em>) slås nu ihop automatiskt.</li>
+                    </ul>
+                </div>
+
+                <div class="info-box yellow-box">
+                    <strong>Rekommenderad analysordning:</strong>
+                    <ol style="margin:6px 0 0 0; padding-left:18px;">
+                        <li>Börja med perioden <strong>R12</strong> och <em>Alla yrkesområden</em> för att se vilka arbetsgivare som driver volymen i kommunen just nu.</li>
+                        <li>Växla <strong>Sommarjobb</strong> till <em>Exkludera sommarjobb</em> för att se den löpande rekryteringen utan säsongstoppar.</li>
+                        <li>Filtrera sedan på ett specifikt <strong>yrkesområde</strong> eller <strong>sektor</strong> (t.ex. Privat) för att se vilka bolag som konkurrerar om samma kompetens.</li>
+                    </ol>
+                </div>
+            </aside>
+        </div>
+
+        <section class="table-card" style="margin-top: 18px;">
+            <div class="chart-header">
+                <div>
+                    <h3 class="chart-title">Topp 50 rekryterande arbetsgivare</h3>
+                    <span class="chart-subtitle">Klicka på kolumnrubrikerna för att sortera tabellen</span>
+                </div>
+                <button class="btn-mini" onclick="Tab5.exportCSV()">⬇ CSV</button>
+            </div>
+            <table class="data-table">
+                <thead id="agTableHead"></thead>
+                <tbody id="agTableBody"></tbody>
+            </table>
+        </section>
+    </section>
+
+    <!-- =========================================================
+         FLIK 6: FRAMTIDSUTSIKTER (5 ÅR & 2040)
+         ========================================================= -->
+    <section id="tab-framtid" class="tab-content">
+        <div class="stats-container" id="framtidDialogGrid"></div>
+
+        <div class="sub-controls-bar">
+            <div class="control-group" style="min-width: 320px;">
+                <label for="selScbEduGroup">Välj utbildningsgrupp för komponenter (2023–2040)</label>
+                <select id="selScbEduGroup" onchange="Tab6.render()"></select>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="charts-column">
+                <div class="chart-card tall-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleProg2040">SCB Prognos 2040: Balanstal (%) per utbildningsgrupp</h3>
+                            <span class="chart-subtitle" id="subProg2040">Negativt värde = brist • Positivt = överskott</span>
+                        </div>
+                        <div class="chart-actions">
+                            <select id="selProgBalanceFilter" class="mini-select" onchange="Tab6.render()">
+                                <option value="ALL" selected>Alla (störst brist &amp; överskott)</option>
+                                <option value="DEFICIT">Endast brist (&lt; −2 %)</option>
+                                <option value="BALANCE">Balans (−2 % till +2 %)</option>
+                                <option value="SURPLUS">Endast överskott (&gt; +2 %)</option>
+                            </select>
+                            <span class="badge-source">SCB Prognos 2040</span>
+                            <button class="btn-mini" onclick="Tab6.exportCSV()">⬇ CSV</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="prog2040Canvas"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3 class="chart-title" id="titleComp2040">Tillgångskomponenter 2023–2040</h3>
+                            <span class="chart-subtitle" id="subComp2040">Examination, flyttnetto, migration, vidareutbildning &amp; avgångar</span>
+                        </div>
+                        <div class="kpi-switch">
+                            <button type="button" class="kpi-switch-btn active" id="btnCompBoth" onclick="Tab6.setCompMode('BOTH')">Samlat</button>
+                            <button type="button" class="kpi-switch-btn" id="btnCompSupply" onclick="Tab6.setCompMode('SUPPLY')">Tillgång (detaljer)</button>
+                            <button type="button" class="kpi-switch-btn" id="btnCompDemand" onclick="Tab6.setCompMode('DEMAND')">Efterfrågan (detaljer)</button>
+                        </div>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="comp2040Canvas"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="guide-container">
+                <h3>Om prognoser &amp; tidshorisonter</h3>
+                <p>Här knyter vi ihop nuläget (Platsbanken senaste 12 mån) med Arbetsförmedlingens 5-årsbedömning och SCB:s långsiktiga prognos till 2040.</p>
+                <div class="info-box yellow-box">
+                    <strong>Rekommenderad analysordning:</strong>
+                    <ol style="margin:6px 0 0 0; padding-left:18px;">
+                        <li>Börja i <strong>Dialogkortet</strong> överst för att snabbt få hela kedjan från nuläge (12m) → 5 år (AF) → 2040 (SCB).</li>
+                        <li>Välj ett <strong>yrkesområde</strong> i toppmenyn för att smalna av både balanstal-diagrammet och utbildningsgrupperna.</li>
+                        <li>Granska <strong>Samlat</strong>-läget i komponentdiagrammet för att se om det blir brist eller överskott 2040 – klicka sedan på <em>Tillgång (detaljer)</em> och <em>Efterfrågan (detaljer)</em> för att förstå <strong>varför</strong>.</li>
+                    </ol>
+                </div>
+
+                <div class="info-box teal-box">
+                    <strong>Vad betyder komponenterna (SCB 2023–2040)?</strong>
+                    <ul>
+                        <li><strong>Examination:</strong> Personer som tar examen och fyller på arbetskraften.</li>
+                        <li><strong>Inrikes flyttnetto:</strong> Skillnaden mellan hur många som flyttar in till länet och ut ur länet.</li>
+                        <li><strong>Migrationsnetto:</strong> Invandring minus utvandring från utlandet.</li>
+                        <li><strong>Vidareutbildning:</strong> Personer som byter utbildningsgrupp genom fortsatta studier.</li>
+                        <li><strong>Lämnar arb.kraften:</strong> Pensionsavgångar, dödlighet och andra utträden.</li>
+                        <li><strong>Näringsgren:</strong> Hur efterfrågan ändras för att olika branscher växer eller krymper.</li>
+                        <li><strong>Yrkesstruktur &amp; utbildningsväxling:</strong> Förändrade kompetenskrav inom befintliga branscher.</li>
+                        <li><strong>Samspelseffekt:</strong> Kombinerad effekt när förändringar i branschstorlek, yrkesstruktur och utbildningskrav sker samtidigt (en matematisk restterm så att komponenterna summerar exakt till total efterfrågeförändring).</li>
+                    </ul>
+                </div>
+
+                <div class="info-box teal-box">
+                    <strong>Regional nivå &amp; lokal skattning:</strong>
+                    <ul>
+                        <li>SCB:s 2040-prognos och AF:s Yrkesbarometer publiceras på <strong>län</strong> eller <strong>riket</strong> – om kommunrad saknas visas Östergötlands län eller Riket automatiskt.</li>
+                        <li>Den lokala personskattningen fördelar länets gap efter kommunens andel av länets sysselsatta i området (<em>indikator – pendlingsberoende</em>).</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
+        <section class="table-card" style="margin-top: 18px;">
+            <div class="chart-header">
+                <div>
+                    <h3 class="chart-title" id="titleYbTable">Arbetsförmedlingens Yrkesbarometer (5 år)</h3>
+                    <span class="chart-subtitle">Jobbmöjligheter nuläge, rekryteringsläge och 5-årsprognos</span>
+                </div>
+            </div>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>SSYK</th>
+                        <th>Yrke</th>
+                        <th>Yrkesområde</th>
+                        <th>Jobbmöjligheter nuläge</th>
+                        <th>Rekryteringsläge</th>
+                        <th>Prognos 5 år</th>
+                        <th>Omgång</th>
+                    </tr>
+                </thead>
+                <tbody id="ybTableBody"></tbody>
+            </table>
+        </section>
+    </section>
+
+    <!-- JAVASCRIPT-MODULER -->
+    <script src="js/config_data.js"></script>
+    <script src="js/export_utils.js"></script>
+    <script src="js/tab1_oversikt.js"></script>
+    <script src="js/tab2_profil.js"></script>
+    <script src="js/tab3_matchning.js"></script>
+    <script src="js/tab4_yrken_utb.js"></script>
+    <script src="js/tab5_arbetsgivare.js"></script>
+    <script src="js/tab6_framtid.js"></script>
+</body>
+</html>

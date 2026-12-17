@@ -1,0 +1,2401 @@
+﻿ar;kommun_kod;kommun_namn;sni_bransch;sysselsatta_dagbef
+2020;0000;Riket;Vård och omsorg;806502
+2020;0000;Riket;Företagstjänster;601234
+2020;0000;Riket;Handel;588090
+2020;0000;Riket;Utbildning;543868
+2020;0000;Riket;Tillverkning och utvinning;538041
+2020;0000;Riket;Byggverksamhet;364992
+2020;0000;Riket;Offentlig förvaltning;321152
+2020;0000;Riket;Transport;225247
+2020;0000;Riket;Personliga och kulturella tjänster;219698
+2020;0000;Riket;Information och kommunikation;219468
+2020;0000;Riket;Hotell och restauranger;160435
+2020;0000;Riket;Kreditinstitut och försäkringsbolag;98490
+2020;0000;Riket;Jordbruk, skogsbruk och fiske;95964
+2020;0000;Riket;Fastighet;87520
+2020;0000;Riket;Uppgift saknas;68831
+2020;0000;Riket;Energi och miljö;53783
+2021;0000;Riket;Vård och omsorg;819504
+2021;0000;Riket;Företagstjänster;637382
+2021;0000;Riket;Handel;599314
+2021;0000;Riket;Tillverkning och utvinning;549524
+2021;0000;Riket;Utbildning;548216
+2021;0000;Riket;Byggverksamhet;373906
+2021;0000;Riket;Offentlig förvaltning;326854
+2021;0000;Riket;Information och kommunikation;232098
+2021;0000;Riket;Transport;230385
+2021;0000;Riket;Personliga och kulturella tjänster;228505
+2021;0000;Riket;Hotell och restauranger;178068
+2021;0000;Riket;Kreditinstitut och försäkringsbolag;101037
+2021;0000;Riket;Jordbruk, skogsbruk och fiske;93959
+2021;0000;Riket;Fastighet;88634
+2021;0000;Riket;Uppgift saknas;67574
+2021;0000;Riket;Energi och miljö;55373
+2022;0000;Riket;Vård och omsorg;821795
+2022;0000;Riket;Företagstjänster;670284
+2022;0000;Riket;Handel;610967
+2022;0000;Riket;Tillverkning och utvinning;559990
+2022;0000;Riket;Utbildning;551466
+2022;0000;Riket;Byggverksamhet;387652
+2022;0000;Riket;Offentlig förvaltning;334793
+2022;0000;Riket;Information och kommunikation;245656
+2022;0000;Riket;Personliga och kulturella tjänster;234350
+2022;0000;Riket;Transport;229384
+2022;0000;Riket;Hotell och restauranger;194395
+2022;0000;Riket;Kreditinstitut och försäkringsbolag;106342
+2022;0000;Riket;Jordbruk, skogsbruk och fiske;92860
+2022;0000;Riket;Fastighet;89131
+2022;0000;Riket;Uppgift saknas;66923
+2022;0000;Riket;Energi och miljö;55822
+2023;0000;Riket;Vård och omsorg;833323
+2023;0000;Riket;Företagstjänster;673176
+2023;0000;Riket;Handel;610152
+2023;0000;Riket;Tillverkning och utvinning;560035
+2023;0000;Riket;Utbildning;551598
+2023;0000;Riket;Byggverksamhet;382587
+2023;0000;Riket;Offentlig förvaltning;343559
+2023;0000;Riket;Information och kommunikation;250019
+2023;0000;Riket;Personliga och kulturella tjänster;237058
+2023;0000;Riket;Transport;230433
+2023;0000;Riket;Hotell och restauranger;195905
+2023;0000;Riket;Kreditinstitut och försäkringsbolag;109653
+2023;0000;Riket;Jordbruk, skogsbruk och fiske;91153
+2023;0000;Riket;Fastighet;88719
+2023;0000;Riket;Uppgift saknas;67764
+2023;0000;Riket;Energi och miljö;58996
+2024;0000;Riket;Vård och omsorg;861382
+2024;0000;Riket;Företagstjänster;676430
+2024;0000;Riket;Handel;607439
+2024;0000;Riket;Tillverkning och utvinning;561855
+2024;0000;Riket;Utbildning;551049
+2024;0000;Riket;Byggverksamhet;371771
+2024;0000;Riket;Offentlig förvaltning;350797
+2024;0000;Riket;Information och kommunikation;245818
+2024;0000;Riket;Personliga och kulturella tjänster;237753
+2024;0000;Riket;Transport;232330
+2024;0000;Riket;Hotell och restauranger;197298
+2024;0000;Riket;Kreditinstitut och försäkringsbolag;112059
+2024;0000;Riket;Jordbruk, skogsbruk och fiske;92461
+2024;0000;Riket;Fastighet;88588
+2024;0000;Riket;Energi och miljö;61234
+2024;0000;Riket;Uppgift saknas;12398
+2025;0000;Riket;Vård och omsorg;859194
+2025;0000;Riket;Företagstjänster;679665
+2025;0000;Riket;Handel;606458
+2025;0000;Riket;Tillverkning och utvinning;551535
+2025;0000;Riket;Utbildning;546092
+2025;0000;Riket;Byggverksamhet;371882
+2025;0000;Riket;Offentlig förvaltning;364414
+2025;0000;Riket;Information och kommunikation;244452
+2025;0000;Riket;Personliga och kulturella tjänster;239748
+2025;0000;Riket;Transport;231989
+2025;0000;Riket;Hotell och restauranger;201715
+2025;0000;Riket;Kreditinstitut och försäkringsbolag;112682
+2025;0000;Riket;Jordbruk, skogsbruk och fiske;92935
+2025;0000;Riket;Fastighet;88806
+2025;0000;Riket;Energi och miljö;62257
+2025;0000;Riket;Uppgift saknas;12475
+2020;0180;Stockholm;Företagstjänster;139661
+2020;0180;Stockholm;Information och kommunikation;91753
+2020;0180;Stockholm;Handel;79561
+2020;0180;Stockholm;Vård och omsorg;67032
+2020;0180;Stockholm;Utbildning;59996
+2020;0180;Stockholm;Personliga och kulturella tjänster;45394
+2020;0180;Stockholm;Kreditinstitut och försäkringsbolag;43553
+2020;0180;Stockholm;Offentlig förvaltning;43265
+2020;0180;Stockholm;Byggverksamhet;29865
+2020;0180;Stockholm;Hotell och restauranger;28819
+2020;0180;Stockholm;Transport;25036
+2020;0180;Stockholm;Tillverkning och utvinning;16407
+2020;0180;Stockholm;Fastighet;13933
+2020;0180;Stockholm;Uppgift saknas;3247
+2020;0180;Stockholm;Energi och miljö;3087
+2020;0180;Stockholm;Jordbruk, skogsbruk och fiske;1110
+2021;0180;Stockholm;Företagstjänster;147413
+2021;0180;Stockholm;Information och kommunikation;97480
+2021;0180;Stockholm;Handel;81641
+2021;0180;Stockholm;Vård och omsorg;68312
+2021;0180;Stockholm;Utbildning;60985
+2021;0180;Stockholm;Personliga och kulturella tjänster;47860
+2021;0180;Stockholm;Kreditinstitut och försäkringsbolag;45508
+2021;0180;Stockholm;Offentlig förvaltning;43366
+2021;0180;Stockholm;Hotell och restauranger;33069
+2021;0180;Stockholm;Byggverksamhet;30368
+2021;0180;Stockholm;Transport;24911
+2021;0180;Stockholm;Tillverkning och utvinning;16955
+2021;0180;Stockholm;Fastighet;14182
+2021;0180;Stockholm;Uppgift saknas;3263
+2021;0180;Stockholm;Energi och miljö;3262
+2021;0180;Stockholm;Jordbruk, skogsbruk och fiske;1102
+2022;0180;Stockholm;Företagstjänster;155670
+2022;0180;Stockholm;Information och kommunikation;102012
+2022;0180;Stockholm;Handel;85682
+2022;0180;Stockholm;Vård och omsorg;67921
+2022;0180;Stockholm;Utbildning;59604
+2022;0180;Stockholm;Personliga och kulturella tjänster;49909
+2022;0180;Stockholm;Kreditinstitut och försäkringsbolag;49170
+2022;0180;Stockholm;Offentlig förvaltning;43359
+2022;0180;Stockholm;Hotell och restauranger;37604
+2022;0180;Stockholm;Byggverksamhet;31421
+2022;0180;Stockholm;Transport;25032
+2022;0180;Stockholm;Tillverkning och utvinning;17731
+2022;0180;Stockholm;Fastighet;14950
+2022;0180;Stockholm;Uppgift saknas;3884
+2022;0180;Stockholm;Energi och miljö;3433
+2022;0180;Stockholm;Jordbruk, skogsbruk och fiske;1156
+2023;0180;Stockholm;Företagstjänster;155575
+2023;0180;Stockholm;Information och kommunikation;101759
+2023;0180;Stockholm;Handel;83881
+2023;0180;Stockholm;Vård och omsorg;68228
+2023;0180;Stockholm;Utbildning;59606
+2023;0180;Stockholm;Personliga och kulturella tjänster;50683
+2023;0180;Stockholm;Kreditinstitut och försäkringsbolag;49989
+2023;0180;Stockholm;Offentlig förvaltning;43941
+2023;0180;Stockholm;Hotell och restauranger;37763
+2023;0180;Stockholm;Byggverksamhet;31259
+2023;0180;Stockholm;Transport;25472
+2023;0180;Stockholm;Tillverkning och utvinning;17927
+2023;0180;Stockholm;Fastighet;14588
+2023;0180;Stockholm;Uppgift saknas;4992
+2023;0180;Stockholm;Energi och miljö;3672
+2023;0180;Stockholm;Jordbruk, skogsbruk och fiske;1140
+2024;0180;Stockholm;Företagstjänster;154154
+2024;0180;Stockholm;Information och kommunikation;100101
+2024;0180;Stockholm;Handel;83165
+2024;0180;Stockholm;Vård och omsorg;70112
+2024;0180;Stockholm;Utbildning;60591
+2024;0180;Stockholm;Kreditinstitut och försäkringsbolag;50910
+2024;0180;Stockholm;Personliga och kulturella tjänster;50511
+2024;0180;Stockholm;Offentlig förvaltning;45656
+2024;0180;Stockholm;Hotell och restauranger;38474
+2024;0180;Stockholm;Byggverksamhet;30266
+2024;0180;Stockholm;Transport;25646
+2024;0180;Stockholm;Tillverkning och utvinning;16821
+2024;0180;Stockholm;Fastighet;14619
+2024;0180;Stockholm;Energi och miljö;4060
+2024;0180;Stockholm;Uppgift saknas;1164
+2024;0180;Stockholm;Jordbruk, skogsbruk och fiske;1159
+2025;0180;Stockholm;Företagstjänster;153503
+2025;0180;Stockholm;Information och kommunikation;100269
+2025;0180;Stockholm;Handel;81559
+2025;0180;Stockholm;Vård och omsorg;71380
+2025;0180;Stockholm;Utbildning;61624
+2025;0180;Stockholm;Kreditinstitut och försäkringsbolag;51728
+2025;0180;Stockholm;Personliga och kulturella tjänster;51530
+2025;0180;Stockholm;Offentlig förvaltning;47562
+2025;0180;Stockholm;Hotell och restauranger;39389
+2025;0180;Stockholm;Byggverksamhet;30636
+2025;0180;Stockholm;Transport;26927
+2025;0180;Stockholm;Tillverkning och utvinning;16796
+2025;0180;Stockholm;Fastighet;14564
+2025;0180;Stockholm;Energi och miljö;4082
+2025;0180;Stockholm;Jordbruk, skogsbruk och fiske;1180
+2025;0180;Stockholm;Uppgift saknas;1073
+2020;0380;Uppsala;Vård och omsorg;22334
+2020;0380;Uppsala;Utbildning;16558
+2020;0380;Uppsala;Företagstjänster;16467
+2020;0380;Uppsala;Handel;10506
+2020;0380;Uppsala;Offentlig förvaltning;8716
+2020;0380;Uppsala;Byggverksamhet;7733
+2020;0380;Uppsala;Tillverkning och utvinning;6009
+2020;0380;Uppsala;Personliga och kulturella tjänster;5443
+2020;0380;Uppsala;Information och kommunikation;3900
+2020;0380;Uppsala;Hotell och restauranger;3465
+2020;0380;Uppsala;Transport;3243
+2020;0380;Uppsala;Fastighet;2254
+2020;0380;Uppsala;Jordbruk, skogsbruk och fiske;1273
+2020;0380;Uppsala;Uppgift saknas;1215
+2020;0380;Uppsala;Kreditinstitut och försäkringsbolag;1191
+2020;0380;Uppsala;Energi och miljö;681
+2021;0380;Uppsala;Vård och omsorg;22623
+2021;0380;Uppsala;Företagstjänster;17075
+2021;0380;Uppsala;Utbildning;16776
+2021;0380;Uppsala;Handel;10617
+2021;0380;Uppsala;Offentlig förvaltning;9133
+2021;0380;Uppsala;Byggverksamhet;7864
+2021;0380;Uppsala;Tillverkning och utvinning;6309
+2021;0380;Uppsala;Personliga och kulturella tjänster;5753
+2021;0380;Uppsala;Hotell och restauranger;4000
+2021;0380;Uppsala;Information och kommunikation;3896
+2021;0380;Uppsala;Transport;3279
+2021;0380;Uppsala;Fastighet;2362
+2021;0380;Uppsala;Uppgift saknas;1298
+2021;0380;Uppsala;Jordbruk, skogsbruk och fiske;1240
+2021;0380;Uppsala;Kreditinstitut och försäkringsbolag;1116
+2021;0380;Uppsala;Energi och miljö;866
+2022;0380;Uppsala;Vård och omsorg;22724
+2022;0380;Uppsala;Företagstjänster;18288
+2022;0380;Uppsala;Utbildning;16900
+2022;0380;Uppsala;Handel;10726
+2022;0380;Uppsala;Offentlig förvaltning;9509
+2022;0380;Uppsala;Byggverksamhet;8199
+2022;0380;Uppsala;Tillverkning och utvinning;6591
+2022;0380;Uppsala;Personliga och kulturella tjänster;6005
+2022;0380;Uppsala;Hotell och restauranger;4331
+2022;0380;Uppsala;Information och kommunikation;4097
+2022;0380;Uppsala;Transport;3438
+2022;0380;Uppsala;Fastighet;2362
+2022;0380;Uppsala;Uppgift saknas;1270
+2022;0380;Uppsala;Jordbruk, skogsbruk och fiske;1251
+2022;0380;Uppsala;Kreditinstitut och försäkringsbolag;1144
+2022;0380;Uppsala;Energi och miljö;685
+2023;0380;Uppsala;Vård och omsorg;23449
+2023;0380;Uppsala;Företagstjänster;18233
+2023;0380;Uppsala;Utbildning;16775
+2023;0380;Uppsala;Handel;10770
+2023;0380;Uppsala;Offentlig förvaltning;9781
+2023;0380;Uppsala;Byggverksamhet;8138
+2023;0380;Uppsala;Tillverkning och utvinning;6418
+2023;0380;Uppsala;Personliga och kulturella tjänster;6140
+2023;0380;Uppsala;Hotell och restauranger;4273
+2023;0380;Uppsala;Information och kommunikation;4230
+2023;0380;Uppsala;Transport;3488
+2023;0380;Uppsala;Fastighet;2309
+2023;0380;Uppsala;Uppgift saknas;1289
+2023;0380;Uppsala;Jordbruk, skogsbruk och fiske;1260
+2023;0380;Uppsala;Kreditinstitut och försäkringsbolag;1168
+2023;0380;Uppsala;Energi och miljö;765
+2024;0380;Uppsala;Vård och omsorg;24567
+2024;0380;Uppsala;Företagstjänster;18253
+2024;0380;Uppsala;Utbildning;16969
+2024;0380;Uppsala;Handel;10735
+2024;0380;Uppsala;Offentlig förvaltning;10296
+2024;0380;Uppsala;Byggverksamhet;7963
+2024;0380;Uppsala;Tillverkning och utvinning;6428
+2024;0380;Uppsala;Personliga och kulturella tjänster;6182
+2024;0380;Uppsala;Hotell och restauranger;4396
+2024;0380;Uppsala;Information och kommunikation;4251
+2024;0380;Uppsala;Transport;3473
+2024;0380;Uppsala;Fastighet;2271
+2024;0380;Uppsala;Jordbruk, skogsbruk och fiske;1255
+2024;0380;Uppsala;Kreditinstitut och försäkringsbolag;1102
+2024;0380;Uppsala;Energi och miljö;814
+2024;0380;Uppsala;Uppgift saknas;154
+2025;0380;Uppsala;Vård och omsorg;23837
+2025;0380;Uppsala;Företagstjänster;17865
+2025;0380;Uppsala;Utbildning;17149
+2025;0380;Uppsala;Offentlig förvaltning;11029
+2025;0380;Uppsala;Handel;10494
+2025;0380;Uppsala;Byggverksamhet;7884
+2025;0380;Uppsala;Tillverkning och utvinning;6621
+2025;0380;Uppsala;Personliga och kulturella tjänster;6275
+2025;0380;Uppsala;Hotell och restauranger;4369
+2025;0380;Uppsala;Information och kommunikation;4227
+2025;0380;Uppsala;Transport;3492
+2025;0380;Uppsala;Fastighet;2296
+2025;0380;Uppsala;Jordbruk, skogsbruk och fiske;1221
+2025;0380;Uppsala;Kreditinstitut och försäkringsbolag;1132
+2025;0380;Uppsala;Energi och miljö;827
+2025;0380;Uppsala;Uppgift saknas;216
+2020;05;Östergötlands län;Vård och omsorg;37910
+2020;05;Östergötlands län;Tillverkning och utvinning;29821
+2020;05;Östergötlands län;Utbildning;25672
+2020;05;Östergötlands län;Företagstjänster;24995
+2020;05;Östergötlands län;Handel;21717
+2020;05;Östergötlands län;Byggverksamhet;15219
+2020;05;Östergötlands län;Offentlig förvaltning;14823
+2020;05;Östergötlands län;Transport;9667
+2020;05;Östergötlands län;Personliga och kulturella tjänster;8709
+2020;05;Östergötlands län;Information och kommunikation;8348
+2020;05;Östergötlands län;Hotell och restauranger;6765
+2020;05;Östergötlands län;Jordbruk, skogsbruk och fiske;5014
+2020;05;Östergötlands län;Fastighet;3867
+2020;05;Östergötlands län;Energi och miljö;2459
+2020;05;Östergötlands län;Kreditinstitut och försäkringsbolag;2158
+2020;05;Östergötlands län;Uppgift saknas;2045
+2021;05;Östergötlands län;Vård och omsorg;39107
+2021;05;Östergötlands län;Tillverkning och utvinning;30155
+2021;05;Östergötlands län;Företagstjänster;29089
+2021;05;Östergötlands län;Utbildning;23209
+2021;05;Östergötlands län;Handel;22247
+2021;05;Östergötlands län;Byggverksamhet;15404
+2021;05;Östergötlands län;Offentlig förvaltning;14439
+2021;05;Östergötlands län;Transport;9829
+2021;05;Östergötlands län;Personliga och kulturella tjänster;9143
+2021;05;Östergötlands län;Information och kommunikation;8981
+2021;05;Östergötlands län;Hotell och restauranger;7430
+2021;05;Östergötlands län;Jordbruk, skogsbruk och fiske;4940
+2021;05;Östergötlands län;Fastighet;4129
+2021;05;Östergötlands län;Energi och miljö;2556
+2021;05;Östergötlands län;Kreditinstitut och försäkringsbolag;2164
+2021;05;Östergötlands län;Uppgift saknas;2009
+2022;05;Östergötlands län;Vård och omsorg;39434
+2022;05;Östergötlands län;Tillverkning och utvinning;30956
+2022;05;Östergötlands län;Företagstjänster;29785
+2022;05;Östergötlands län;Utbildning;23096
+2022;05;Östergötlands län;Handel;22881
+2022;05;Östergötlands län;Byggverksamhet;15887
+2022;05;Östergötlands län;Offentlig förvaltning;15099
+2022;05;Östergötlands län;Transport;9451
+2022;05;Östergötlands län;Personliga och kulturella tjänster;9414
+2022;05;Östergötlands län;Information och kommunikation;9248
+2022;05;Östergötlands län;Hotell och restauranger;7722
+2022;05;Östergötlands län;Jordbruk, skogsbruk och fiske;4940
+2022;05;Östergötlands län;Fastighet;4074
+2022;05;Östergötlands län;Energi och miljö;2522
+2022;05;Östergötlands län;Kreditinstitut och försäkringsbolag;2202
+2022;05;Östergötlands län;Uppgift saknas;1925
+2023;05;Östergötlands län;Vård och omsorg;40110
+2023;05;Östergötlands län;Tillverkning och utvinning;31095
+2023;05;Östergötlands län;Företagstjänster;29952
+2023;05;Östergötlands län;Handel;23046
+2023;05;Östergötlands län;Utbildning;22834
+2023;05;Östergötlands län;Byggverksamhet;15666
+2023;05;Östergötlands län;Offentlig förvaltning;15635
+2023;05;Östergötlands län;Information och kommunikation;9814
+2023;05;Östergötlands län;Transport;9377
+2023;05;Östergötlands län;Personliga och kulturella tjänster;9324
+2023;05;Östergötlands län;Hotell och restauranger;7663
+2023;05;Östergötlands län;Jordbruk, skogsbruk och fiske;4930
+2023;05;Östergötlands län;Fastighet;4110
+2023;05;Östergötlands län;Energi och miljö;2619
+2023;05;Östergötlands län;Kreditinstitut och försäkringsbolag;2278
+2023;05;Östergötlands län;Uppgift saknas;1788
+2024;05;Östergötlands län;Vård och omsorg;40053
+2024;05;Östergötlands län;Tillverkning och utvinning;31923
+2024;05;Östergötlands län;Företagstjänster;30319
+2024;05;Östergötlands län;Handel;22938
+2024;05;Östergötlands län;Utbildning;22096
+2024;05;Östergötlands län;Offentlig förvaltning;16619
+2024;05;Östergötlands län;Byggverksamhet;15104
+2024;05;Östergötlands län;Information och kommunikation;9599
+2024;05;Östergötlands län;Transport;9349
+2024;05;Östergötlands län;Personliga och kulturella tjänster;9264
+2024;05;Östergötlands län;Hotell och restauranger;7693
+2024;05;Östergötlands län;Jordbruk, skogsbruk och fiske;4981
+2024;05;Östergötlands län;Fastighet;3927
+2024;05;Östergötlands län;Energi och miljö;2704
+2024;05;Östergötlands län;Kreditinstitut och försäkringsbolag;2312
+2024;05;Östergötlands län;Uppgift saknas;453
+2025;05;Östergötlands län;Vård och omsorg;40193
+2025;05;Östergötlands län;Tillverkning och utvinning;32566
+2025;05;Östergötlands län;Företagstjänster;29870
+2025;05;Östergötlands län;Handel;22939
+2025;05;Östergötlands län;Utbildning;22202
+2025;05;Östergötlands län;Offentlig förvaltning;16742
+2025;05;Östergötlands län;Byggverksamhet;15026
+2025;05;Östergötlands län;Information och kommunikation;9530
+2025;05;Östergötlands län;Transport;9259
+2025;05;Östergötlands län;Personliga och kulturella tjänster;9246
+2025;05;Östergötlands län;Hotell och restauranger;7746
+2025;05;Östergötlands län;Jordbruk, skogsbruk och fiske;4965
+2025;05;Östergötlands län;Fastighet;3980
+2025;05;Östergötlands län;Energi och miljö;2921
+2025;05;Östergötlands län;Kreditinstitut och försäkringsbolag;2299
+2025;05;Östergötlands län;Uppgift saknas;423
+2020;0509;Ödeshög;Vård och omsorg;289
+2020;0509;Ödeshög;Tillverkning och utvinning;236
+2020;0509;Ödeshög;Utbildning;194
+2020;0509;Ödeshög;Handel;190
+2020;0509;Ödeshög;Jordbruk, skogsbruk och fiske;180
+2020;0509;Ödeshög;Byggverksamhet;178
+2020;0509;Ödeshög;Hotell och restauranger;110
+2020;0509;Ödeshög;Personliga och kulturella tjänster;91
+2020;0509;Ödeshög;Företagstjänster;68
+2020;0509;Ödeshög;Transport;57
+2020;0509;Ödeshög;Offentlig förvaltning;52
+2020;0509;Ödeshög;Uppgift saknas;50
+2020;0509;Ödeshög;Fastighet;28
+2020;0509;Ödeshög;Kreditinstitut och försäkringsbolag;3
+2020;0509;Ödeshög;Energi och miljö;0
+2020;0509;Ödeshög;Information och kommunikation;0
+2021;0509;Ödeshög;Vård och omsorg;287
+2021;0509;Ödeshög;Tillverkning och utvinning;241
+2021;0509;Ödeshög;Jordbruk, skogsbruk och fiske;192
+2021;0509;Ödeshög;Handel;189
+2021;0509;Ödeshög;Byggverksamhet;186
+2021;0509;Ödeshög;Utbildning;171
+2021;0509;Ödeshög;Personliga och kulturella tjänster;108
+2021;0509;Ödeshög;Hotell och restauranger;100
+2021;0509;Ödeshög;Företagstjänster;85
+2021;0509;Ödeshög;Transport;59
+2021;0509;Ödeshög;Offentlig förvaltning;58
+2021;0509;Ödeshög;Uppgift saknas;51
+2021;0509;Ödeshög;Fastighet;25
+2021;0509;Ödeshög;Information och kommunikation;7
+2021;0509;Ödeshög;Energi och miljö;3
+2021;0509;Ödeshög;Kreditinstitut och försäkringsbolag;0
+2022;0509;Ödeshög;Tillverkning och utvinning;284
+2022;0509;Ödeshög;Vård och omsorg;270
+2022;0509;Ödeshög;Handel;201
+2022;0509;Ödeshög;Utbildning;193
+2022;0509;Ödeshög;Byggverksamhet;190
+2022;0509;Ödeshög;Jordbruk, skogsbruk och fiske;180
+2022;0509;Ödeshög;Hotell och restauranger;100
+2022;0509;Ödeshög;Personliga och kulturella tjänster;96
+2022;0509;Ödeshög;Företagstjänster;79
+2022;0509;Ödeshög;Transport;63
+2022;0509;Ödeshög;Offentlig förvaltning;60
+2022;0509;Ödeshög;Uppgift saknas;58
+2022;0509;Ödeshög;Fastighet;20
+2022;0509;Ödeshög;Information och kommunikation;3
+2022;0509;Ödeshög;Energi och miljö;0
+2022;0509;Ödeshög;Kreditinstitut och försäkringsbolag;0
+2023;0509;Ödeshög;Vård och omsorg;312
+2023;0509;Ödeshög;Tillverkning och utvinning;288
+2023;0509;Ödeshög;Utbildning;187
+2023;0509;Ödeshög;Handel;186
+2023;0509;Ödeshög;Jordbruk, skogsbruk och fiske;172
+2023;0509;Ödeshög;Byggverksamhet;167
+2023;0509;Ödeshög;Hotell och restauranger;130
+2023;0509;Ödeshög;Personliga och kulturella tjänster;111
+2023;0509;Ödeshög;Företagstjänster;72
+2023;0509;Ödeshög;Transport;57
+2023;0509;Ödeshög;Offentlig förvaltning;55
+2023;0509;Ödeshög;Uppgift saknas;43
+2023;0509;Ödeshög;Fastighet;20
+2023;0509;Ödeshög;Information och kommunikation;9
+2023;0509;Ödeshög;Energi och miljö;3
+2023;0509;Ödeshög;Kreditinstitut och försäkringsbolag;0
+2024;0509;Ödeshög;Vård och omsorg;346
+2024;0509;Ödeshög;Tillverkning och utvinning;317
+2024;0509;Ödeshög;Handel;185
+2024;0509;Ödeshög;Utbildning;181
+2024;0509;Ödeshög;Jordbruk, skogsbruk och fiske;168
+2024;0509;Ödeshög;Byggverksamhet;164
+2024;0509;Ödeshög;Hotell och restauranger;135
+2024;0509;Ödeshög;Personliga och kulturella tjänster;90
+2024;0509;Ödeshög;Företagstjänster;85
+2024;0509;Ödeshög;Transport;70
+2024;0509;Ödeshög;Offentlig förvaltning;44
+2024;0509;Ödeshög;Fastighet;26
+2024;0509;Ödeshög;Uppgift saknas;10
+2024;0509;Ödeshög;Energi och miljö;3
+2024;0509;Ödeshög;Information och kommunikation;3
+2024;0509;Ödeshög;Kreditinstitut och försäkringsbolag;0
+2025;0509;Ödeshög;Vård och omsorg;352
+2025;0509;Ödeshög;Tillverkning och utvinning;292
+2025;0509;Ödeshög;Utbildning;179
+2025;0509;Ödeshög;Handel;178
+2025;0509;Ödeshög;Jordbruk, skogsbruk och fiske;173
+2025;0509;Ödeshög;Byggverksamhet;166
+2025;0509;Ödeshög;Hotell och restauranger;123
+2025;0509;Ödeshög;Personliga och kulturella tjänster;116
+2025;0509;Ödeshög;Företagstjänster;90
+2025;0509;Ödeshög;Offentlig förvaltning;77
+2025;0509;Ödeshög;Transport;57
+2025;0509;Ödeshög;Fastighet;22
+2025;0509;Ödeshög;Uppgift saknas;13
+2025;0509;Ödeshög;Information och kommunikation;3
+2025;0509;Ödeshög;Energi och miljö;0
+2025;0509;Ödeshög;Kreditinstitut och försäkringsbolag;0
+2020;0512;Ydre;Tillverkning och utvinning;245
+2020;0512;Ydre;Jordbruk, skogsbruk och fiske;213
+2020;0512;Ydre;Vård och omsorg;201
+2020;0512;Ydre;Utbildning;158
+2020;0512;Ydre;Handel;82
+2020;0512;Ydre;Byggverksamhet;69
+2020;0512;Ydre;Transport;54
+2020;0512;Ydre;Personliga och kulturella tjänster;48
+2020;0512;Ydre;Offentlig förvaltning;46
+2020;0512;Ydre;Uppgift saknas;42
+2020;0512;Ydre;Företagstjänster;39
+2020;0512;Ydre;Hotell och restauranger;19
+2020;0512;Ydre;Fastighet;11
+2020;0512;Ydre;Energi och miljö;3
+2020;0512;Ydre;Information och kommunikation;3
+2020;0512;Ydre;Kreditinstitut och försäkringsbolag;3
+2021;0512;Ydre;Tillverkning och utvinning;246
+2021;0512;Ydre;Jordbruk, skogsbruk och fiske;216
+2021;0512;Ydre;Vård och omsorg;206
+2021;0512;Ydre;Utbildning;156
+2021;0512;Ydre;Handel;80
+2021;0512;Ydre;Byggverksamhet;62
+2021;0512;Ydre;Transport;50
+2021;0512;Ydre;Uppgift saknas;45
+2021;0512;Ydre;Personliga och kulturella tjänster;43
+2021;0512;Ydre;Offentlig förvaltning;42
+2021;0512;Ydre;Företagstjänster;38
+2021;0512;Ydre;Energi och miljö;22
+2021;0512;Ydre;Hotell och restauranger;13
+2021;0512;Ydre;Fastighet;7
+2021;0512;Ydre;Kreditinstitut och försäkringsbolag;3
+2021;0512;Ydre;Information och kommunikation;0
+2022;0512;Ydre;Tillverkning och utvinning;245
+2022;0512;Ydre;Vård och omsorg;202
+2022;0512;Ydre;Jordbruk, skogsbruk och fiske;196
+2022;0512;Ydre;Utbildning;135
+2022;0512;Ydre;Handel;81
+2022;0512;Ydre;Byggverksamhet;70
+2022;0512;Ydre;Transport;61
+2022;0512;Ydre;Offentlig förvaltning;51
+2022;0512;Ydre;Företagstjänster;44
+2022;0512;Ydre;Personliga och kulturella tjänster;41
+2022;0512;Ydre;Uppgift saknas;40
+2022;0512;Ydre;Energi och miljö;25
+2022;0512;Ydre;Hotell och restauranger;15
+2022;0512;Ydre;Kreditinstitut och försäkringsbolag;6
+2022;0512;Ydre;Fastighet;5
+2022;0512;Ydre;Information och kommunikation;0
+2023;0512;Ydre;Tillverkning och utvinning;241
+2023;0512;Ydre;Vård och omsorg;208
+2023;0512;Ydre;Jordbruk, skogsbruk och fiske;196
+2023;0512;Ydre;Utbildning;138
+2023;0512;Ydre;Handel;86
+2023;0512;Ydre;Byggverksamhet;73
+2023;0512;Ydre;Offentlig förvaltning;62
+2023;0512;Ydre;Transport;53
+2023;0512;Ydre;Personliga och kulturella tjänster;46
+2023;0512;Ydre;Uppgift saknas;38
+2023;0512;Ydre;Företagstjänster;35
+2023;0512;Ydre;Energi och miljö;28
+2023;0512;Ydre;Hotell och restauranger;22
+2023;0512;Ydre;Fastighet;4
+2023;0512;Ydre;Information och kommunikation;0
+2023;0512;Ydre;Kreditinstitut och försäkringsbolag;0
+2024;0512;Ydre;Tillverkning och utvinning;231
+2024;0512;Ydre;Jordbruk, skogsbruk och fiske;220
+2024;0512;Ydre;Vård och omsorg;219
+2024;0512;Ydre;Utbildning;124
+2024;0512;Ydre;Handel;94
+2024;0512;Ydre;Offentlig förvaltning;79
+2024;0512;Ydre;Byggverksamhet;70
+2024;0512;Ydre;Personliga och kulturella tjänster;50
+2024;0512;Ydre;Transport;48
+2024;0512;Ydre;Företagstjänster;43
+2024;0512;Ydre;Uppgift saknas;21
+2024;0512;Ydre;Energi och miljö;20
+2024;0512;Ydre;Hotell och restauranger;19
+2024;0512;Ydre;Fastighet;12
+2024;0512;Ydre;Kreditinstitut och försäkringsbolag;5
+2024;0512;Ydre;Information och kommunikation;0
+2025;0512;Ydre;Tillverkning och utvinning;244
+2025;0512;Ydre;Jordbruk, skogsbruk och fiske;191
+2025;0512;Ydre;Vård och omsorg;174
+2025;0512;Ydre;Utbildning;148
+2025;0512;Ydre;Handel;84
+2025;0512;Ydre;Offentlig förvaltning;68
+2025;0512;Ydre;Byggverksamhet;65
+2025;0512;Ydre;Transport;50
+2025;0512;Ydre;Personliga och kulturella tjänster;47
+2025;0512;Ydre;Företagstjänster;45
+2025;0512;Ydre;Uppgift saknas;22
+2025;0512;Ydre;Energi och miljö;19
+2025;0512;Ydre;Hotell och restauranger;11
+2025;0512;Ydre;Kreditinstitut och försäkringsbolag;10
+2025;0512;Ydre;Fastighet;10
+2025;0512;Ydre;Information och kommunikation;3
+2020;0513;Kinda;Tillverkning och utvinning;770
+2020;0513;Kinda;Vård och omsorg;600
+2020;0513;Kinda;Utbildning;435
+2020;0513;Kinda;Handel;365
+2020;0513;Kinda;Jordbruk, skogsbruk och fiske;356
+2020;0513;Kinda;Byggverksamhet;279
+2020;0513;Kinda;Offentlig förvaltning;186
+2020;0513;Kinda;Företagstjänster;174
+2020;0513;Kinda;Personliga och kulturella tjänster;136
+2020;0513;Kinda;Transport;108
+2020;0513;Kinda;Uppgift saknas;96
+2020;0513;Kinda;Hotell och restauranger;63
+2020;0513;Kinda;Fastighet;48
+2020;0513;Kinda;Kreditinstitut och försäkringsbolag;37
+2020;0513;Kinda;Information och kommunikation;19
+2020;0513;Kinda;Energi och miljö;12
+2021;0513;Kinda;Tillverkning och utvinning;806
+2021;0513;Kinda;Vård och omsorg;601
+2021;0513;Kinda;Utbildning;439
+2021;0513;Kinda;Jordbruk, skogsbruk och fiske;362
+2021;0513;Kinda;Handel;361
+2021;0513;Kinda;Byggverksamhet;278
+2021;0513;Kinda;Offentlig förvaltning;197
+2021;0513;Kinda;Företagstjänster;159
+2021;0513;Kinda;Personliga och kulturella tjänster;146
+2021;0513;Kinda;Transport;105
+2021;0513;Kinda;Uppgift saknas;99
+2021;0513;Kinda;Hotell och restauranger;70
+2021;0513;Kinda;Fastighet;37
+2021;0513;Kinda;Kreditinstitut och försäkringsbolag;32
+2021;0513;Kinda;Information och kommunikation;19
+2021;0513;Kinda;Energi och miljö;16
+2022;0513;Kinda;Tillverkning och utvinning;791
+2022;0513;Kinda;Vård och omsorg;588
+2022;0513;Kinda;Utbildning;449
+2022;0513;Kinda;Handel;369
+2022;0513;Kinda;Jordbruk, skogsbruk och fiske;356
+2022;0513;Kinda;Byggverksamhet;252
+2022;0513;Kinda;Offentlig förvaltning;228
+2022;0513;Kinda;Företagstjänster;171
+2022;0513;Kinda;Personliga och kulturella tjänster;140
+2022;0513;Kinda;Transport;109
+2022;0513;Kinda;Uppgift saknas;92
+2022;0513;Kinda;Hotell och restauranger;62
+2022;0513;Kinda;Fastighet;45
+2022;0513;Kinda;Kreditinstitut och försäkringsbolag;35
+2022;0513;Kinda;Information och kommunikation;19
+2022;0513;Kinda;Energi och miljö;14
+2023;0513;Kinda;Tillverkning och utvinning;808
+2023;0513;Kinda;Vård och omsorg;716
+2023;0513;Kinda;Utbildning;455
+2023;0513;Kinda;Handel;406
+2023;0513;Kinda;Jordbruk, skogsbruk och fiske;365
+2023;0513;Kinda;Byggverksamhet;256
+2023;0513;Kinda;Företagstjänster;187
+2023;0513;Kinda;Offentlig förvaltning;155
+2023;0513;Kinda;Personliga och kulturella tjänster;144
+2023;0513;Kinda;Transport;101
+2023;0513;Kinda;Hotell och restauranger;90
+2023;0513;Kinda;Uppgift saknas;88
+2023;0513;Kinda;Fastighet;49
+2023;0513;Kinda;Kreditinstitut och försäkringsbolag;23
+2023;0513;Kinda;Information och kommunikation;18
+2023;0513;Kinda;Energi och miljö;14
+2024;0513;Kinda;Tillverkning och utvinning;834
+2024;0513;Kinda;Vård och omsorg;735
+2024;0513;Kinda;Utbildning;410
+2024;0513;Kinda;Handel;401
+2024;0513;Kinda;Jordbruk, skogsbruk och fiske;351
+2024;0513;Kinda;Byggverksamhet;255
+2024;0513;Kinda;Företagstjänster;201
+2024;0513;Kinda;Offentlig förvaltning;188
+2024;0513;Kinda;Personliga och kulturella tjänster;155
+2024;0513;Kinda;Transport;115
+2024;0513;Kinda;Hotell och restauranger;91
+2024;0513;Kinda;Uppgift saknas;35
+2024;0513;Kinda;Fastighet;34
+2024;0513;Kinda;Kreditinstitut och försäkringsbolag;27
+2024;0513;Kinda;Information och kommunikation;22
+2024;0513;Kinda;Energi och miljö;21
+2025;0513;Kinda;Tillverkning och utvinning;842
+2025;0513;Kinda;Vård och omsorg;663
+2025;0513;Kinda;Utbildning;465
+2025;0513;Kinda;Handel;384
+2025;0513;Kinda;Jordbruk, skogsbruk och fiske;359
+2025;0513;Kinda;Offentlig förvaltning;259
+2025;0513;Kinda;Byggverksamhet;241
+2025;0513;Kinda;Företagstjänster;231
+2025;0513;Kinda;Transport;127
+2025;0513;Kinda;Personliga och kulturella tjänster;101
+2025;0513;Kinda;Hotell och restauranger;86
+2025;0513;Kinda;Uppgift saknas;35
+2025;0513;Kinda;Kreditinstitut och försäkringsbolag;34
+2025;0513;Kinda;Fastighet;27
+2025;0513;Kinda;Information och kommunikation;23
+2025;0513;Kinda;Energi och miljö;13
+2020;0560;Boxholm;Tillverkning och utvinning;641
+2020;0560;Boxholm;Vård och omsorg;308
+2020;0560;Boxholm;Utbildning;199
+2020;0560;Boxholm;Handel;117
+2020;0560;Boxholm;Jordbruk, skogsbruk och fiske;115
+2020;0560;Boxholm;Byggverksamhet;102
+2020;0560;Boxholm;Företagstjänster;91
+2020;0560;Boxholm;Personliga och kulturella tjänster;68
+2020;0560;Boxholm;Offentlig förvaltning;51
+2020;0560;Boxholm;Transport;35
+2020;0560;Boxholm;Hotell och restauranger;30
+2020;0560;Boxholm;Uppgift saknas;30
+2020;0560;Boxholm;Fastighet;24
+2020;0560;Boxholm;Information och kommunikation;20
+2020;0560;Boxholm;Energi och miljö;3
+2020;0560;Boxholm;Kreditinstitut och försäkringsbolag;0
+2021;0560;Boxholm;Tillverkning och utvinning;638
+2021;0560;Boxholm;Vård och omsorg;318
+2021;0560;Boxholm;Utbildning;184
+2021;0560;Boxholm;Handel;128
+2021;0560;Boxholm;Jordbruk, skogsbruk och fiske;114
+2021;0560;Boxholm;Byggverksamhet;112
+2021;0560;Boxholm;Företagstjänster;86
+2021;0560;Boxholm;Personliga och kulturella tjänster;70
+2021;0560;Boxholm;Offentlig förvaltning;49
+2021;0560;Boxholm;Transport;48
+2021;0560;Boxholm;Uppgift saknas;38
+2021;0560;Boxholm;Hotell och restauranger;35
+2021;0560;Boxholm;Fastighet;26
+2021;0560;Boxholm;Information och kommunikation;21
+2021;0560;Boxholm;Energi och miljö;3
+2021;0560;Boxholm;Kreditinstitut och försäkringsbolag;0
+2022;0560;Boxholm;Tillverkning och utvinning;647
+2022;0560;Boxholm;Vård och omsorg;314
+2022;0560;Boxholm;Utbildning;188
+2022;0560;Boxholm;Handel;128
+2022;0560;Boxholm;Jordbruk, skogsbruk och fiske;126
+2022;0560;Boxholm;Byggverksamhet;119
+2022;0560;Boxholm;Personliga och kulturella tjänster;80
+2022;0560;Boxholm;Företagstjänster;77
+2022;0560;Boxholm;Offentlig förvaltning;63
+2022;0560;Boxholm;Uppgift saknas;54
+2022;0560;Boxholm;Transport;50
+2022;0560;Boxholm;Hotell och restauranger;25
+2022;0560;Boxholm;Fastighet;17
+2022;0560;Boxholm;Information och kommunikation;13
+2022;0560;Boxholm;Energi och miljö;3
+2022;0560;Boxholm;Kreditinstitut och försäkringsbolag;0
+2023;0560;Boxholm;Tillverkning och utvinning;642
+2023;0560;Boxholm;Vård och omsorg;311
+2023;0560;Boxholm;Utbildning;178
+2023;0560;Boxholm;Handel;138
+2023;0560;Boxholm;Jordbruk, skogsbruk och fiske;133
+2023;0560;Boxholm;Byggverksamhet;117
+2023;0560;Boxholm;Företagstjänster;90
+2023;0560;Boxholm;Personliga och kulturella tjänster;72
+2023;0560;Boxholm;Offentlig förvaltning;62
+2023;0560;Boxholm;Transport;44
+2023;0560;Boxholm;Uppgift saknas;30
+2023;0560;Boxholm;Hotell och restauranger;25
+2023;0560;Boxholm;Information och kommunikation;16
+2023;0560;Boxholm;Fastighet;12
+2023;0560;Boxholm;Energi och miljö;5
+2023;0560;Boxholm;Kreditinstitut och försäkringsbolag;0
+2024;0560;Boxholm;Tillverkning och utvinning;647
+2024;0560;Boxholm;Vård och omsorg;348
+2024;0560;Boxholm;Utbildning;192
+2024;0560;Boxholm;Handel;145
+2024;0560;Boxholm;Jordbruk, skogsbruk och fiske;135
+2024;0560;Boxholm;Byggverksamhet;110
+2024;0560;Boxholm;Företagstjänster;92
+2024;0560;Boxholm;Personliga och kulturella tjänster;57
+2024;0560;Boxholm;Offentlig förvaltning;44
+2024;0560;Boxholm;Transport;40
+2024;0560;Boxholm;Fastighet;24
+2024;0560;Boxholm;Hotell och restauranger;23
+2024;0560;Boxholm;Information och kommunikation;20
+2024;0560;Boxholm;Energi och miljö;19
+2024;0560;Boxholm;Uppgift saknas;12
+2024;0560;Boxholm;Kreditinstitut och försäkringsbolag;3
+2025;0560;Boxholm;Tillverkning och utvinning;617
+2025;0560;Boxholm;Vård och omsorg;353
+2025;0560;Boxholm;Utbildning;183
+2025;0560;Boxholm;Jordbruk, skogsbruk och fiske;152
+2025;0560;Boxholm;Byggverksamhet;124
+2025;0560;Boxholm;Handel;121
+2025;0560;Boxholm;Företagstjänster;92
+2025;0560;Boxholm;Transport;58
+2025;0560;Boxholm;Personliga och kulturella tjänster;56
+2025;0560;Boxholm;Offentlig förvaltning;36
+2025;0560;Boxholm;Hotell och restauranger;24
+2025;0560;Boxholm;Information och kommunikation;21
+2025;0560;Boxholm;Fastighet;19
+2025;0560;Boxholm;Energi och miljö;15
+2025;0560;Boxholm;Uppgift saknas;11
+2025;0560;Boxholm;Kreditinstitut och försäkringsbolag;0
+2020;0561;Åtvidaberg;Tillverkning och utvinning;645
+2020;0561;Åtvidaberg;Vård och omsorg;600
+2020;0561;Åtvidaberg;Utbildning;490
+2020;0561;Åtvidaberg;Byggverksamhet;463
+2020;0561;Åtvidaberg;Handel;319
+2020;0561;Åtvidaberg;Jordbruk, skogsbruk och fiske;234
+2020;0561;Åtvidaberg;Företagstjänster;175
+2020;0561;Åtvidaberg;Offentlig förvaltning;125
+2020;0561;Åtvidaberg;Personliga och kulturella tjänster;113
+2020;0561;Åtvidaberg;Uppgift saknas;102
+2020;0561;Åtvidaberg;Hotell och restauranger;84
+2020;0561;Åtvidaberg;Fastighet;58
+2020;0561;Åtvidaberg;Transport;49
+2020;0561;Åtvidaberg;Information och kommunikation;35
+2020;0561;Åtvidaberg;Energi och miljö;31
+2020;0561;Åtvidaberg;Kreditinstitut och försäkringsbolag;29
+2021;0561;Åtvidaberg;Tillverkning och utvinning;678
+2021;0561;Åtvidaberg;Vård och omsorg;604
+2021;0561;Åtvidaberg;Utbildning;489
+2021;0561;Åtvidaberg;Byggverksamhet;479
+2021;0561;Åtvidaberg;Handel;345
+2021;0561;Åtvidaberg;Jordbruk, skogsbruk och fiske;238
+2021;0561;Åtvidaberg;Företagstjänster;182
+2021;0561;Åtvidaberg;Offentlig förvaltning;118
+2021;0561;Åtvidaberg;Personliga och kulturella tjänster;117
+2021;0561;Åtvidaberg;Hotell och restauranger;105
+2021;0561;Åtvidaberg;Uppgift saknas;95
+2021;0561;Åtvidaberg;Transport;54
+2021;0561;Åtvidaberg;Fastighet;49
+2021;0561;Åtvidaberg;Energi och miljö;35
+2021;0561;Åtvidaberg;Information och kommunikation;23
+2021;0561;Åtvidaberg;Kreditinstitut och försäkringsbolag;23
+2022;0561;Åtvidaberg;Tillverkning och utvinning;645
+2022;0561;Åtvidaberg;Vård och omsorg;609
+2022;0561;Åtvidaberg;Utbildning;517
+2022;0561;Åtvidaberg;Byggverksamhet;402
+2022;0561;Åtvidaberg;Handel;332
+2022;0561;Åtvidaberg;Jordbruk, skogsbruk och fiske;224
+2022;0561;Åtvidaberg;Företagstjänster;181
+2022;0561;Åtvidaberg;Personliga och kulturella tjänster;125
+2022;0561;Åtvidaberg;Offentlig förvaltning;116
+2022;0561;Åtvidaberg;Hotell och restauranger;102
+2022;0561;Åtvidaberg;Uppgift saknas;89
+2022;0561;Åtvidaberg;Transport;56
+2022;0561;Åtvidaberg;Fastighet;44
+2022;0561;Åtvidaberg;Information och kommunikation;26
+2022;0561;Åtvidaberg;Kreditinstitut och försäkringsbolag;24
+2022;0561;Åtvidaberg;Energi och miljö;15
+2023;0561;Åtvidaberg;Tillverkning och utvinning;632
+2023;0561;Åtvidaberg;Vård och omsorg;617
+2023;0561;Åtvidaberg;Utbildning;514
+2023;0561;Åtvidaberg;Byggverksamhet;389
+2023;0561;Åtvidaberg;Handel;364
+2023;0561;Åtvidaberg;Jordbruk, skogsbruk och fiske;239
+2023;0561;Åtvidaberg;Företagstjänster;176
+2023;0561;Åtvidaberg;Offentlig förvaltning;123
+2023;0561;Åtvidaberg;Personliga och kulturella tjänster;112
+2023;0561;Åtvidaberg;Hotell och restauranger;103
+2023;0561;Åtvidaberg;Uppgift saknas;80
+2023;0561;Åtvidaberg;Fastighet;42
+2023;0561;Åtvidaberg;Transport;37
+2023;0561;Åtvidaberg;Kreditinstitut och försäkringsbolag;26
+2023;0561;Åtvidaberg;Information och kommunikation;25
+2023;0561;Åtvidaberg;Energi och miljö;18
+2024;0561;Åtvidaberg;Vård och omsorg;634
+2024;0561;Åtvidaberg;Tillverkning och utvinning;631
+2024;0561;Åtvidaberg;Utbildning;514
+2024;0561;Åtvidaberg;Byggverksamhet;374
+2024;0561;Åtvidaberg;Handel;365
+2024;0561;Åtvidaberg;Företagstjänster;256
+2024;0561;Åtvidaberg;Jordbruk, skogsbruk och fiske;225
+2024;0561;Åtvidaberg;Hotell och restauranger;137
+2024;0561;Åtvidaberg;Personliga och kulturella tjänster;120
+2024;0561;Åtvidaberg;Offentlig förvaltning;116
+2024;0561;Åtvidaberg;Transport;43
+2024;0561;Åtvidaberg;Fastighet;40
+2024;0561;Åtvidaberg;Kreditinstitut och försäkringsbolag;28
+2024;0561;Åtvidaberg;Uppgift saknas;26
+2024;0561;Åtvidaberg;Information och kommunikation;22
+2024;0561;Åtvidaberg;Energi och miljö;19
+2025;0561;Åtvidaberg;Vård och omsorg;675
+2025;0561;Åtvidaberg;Tillverkning och utvinning;592
+2025;0561;Åtvidaberg;Utbildning;519
+2025;0561;Åtvidaberg;Byggverksamhet;371
+2025;0561;Åtvidaberg;Handel;355
+2025;0561;Åtvidaberg;Företagstjänster;252
+2025;0561;Åtvidaberg;Jordbruk, skogsbruk och fiske;234
+2025;0561;Åtvidaberg;Personliga och kulturella tjänster;146
+2025;0561;Åtvidaberg;Offentlig förvaltning;118
+2025;0561;Åtvidaberg;Hotell och restauranger;117
+2025;0561;Åtvidaberg;Fastighet;41
+2025;0561;Åtvidaberg;Transport;39
+2025;0561;Åtvidaberg;Kreditinstitut och försäkringsbolag;26
+2025;0561;Åtvidaberg;Energi och miljö;21
+2025;0561;Åtvidaberg;Uppgift saknas;17
+2025;0561;Åtvidaberg;Information och kommunikation;14
+2020;0562;Finspång;Tillverkning och utvinning;4129
+2020;0562;Finspång;Vård och omsorg;1719
+2020;0562;Finspång;Utbildning;1185
+2020;0562;Finspång;Handel;566
+2020;0562;Finspång;Byggverksamhet;507
+2020;0562;Finspång;Företagstjänster;455
+2020;0562;Finspång;Offentlig förvaltning;391
+2020;0562;Finspång;Jordbruk, skogsbruk och fiske;256
+2020;0562;Finspång;Personliga och kulturella tjänster;239
+2020;0562;Finspång;Transport;204
+2020;0562;Finspång;Uppgift saknas;122
+2020;0562;Finspång;Hotell och restauranger;111
+2020;0562;Finspång;Energi och miljö;81
+2020;0562;Finspång;Fastighet;81
+2020;0562;Finspång;Information och kommunikation;56
+2020;0562;Finspång;Kreditinstitut och försäkringsbolag;13
+2021;0562;Finspång;Tillverkning och utvinning;4233
+2021;0562;Finspång;Vård och omsorg;1753
+2021;0562;Finspång;Utbildning;1148
+2021;0562;Finspång;Handel;536
+2021;0562;Finspång;Byggverksamhet;495
+2021;0562;Finspång;Företagstjänster;476
+2021;0562;Finspång;Offentlig förvaltning;372
+2021;0562;Finspång;Personliga och kulturella tjänster;250
+2021;0562;Finspång;Jordbruk, skogsbruk och fiske;237
+2021;0562;Finspång;Transport;178
+2021;0562;Finspång;Hotell och restauranger;141
+2021;0562;Finspång;Uppgift saknas;113
+2021;0562;Finspång;Fastighet;83
+2021;0562;Finspång;Energi och miljö;81
+2021;0562;Finspång;Information och kommunikation;57
+2021;0562;Finspång;Kreditinstitut och försäkringsbolag;14
+2022;0562;Finspång;Tillverkning och utvinning;4413
+2022;0562;Finspång;Vård och omsorg;1763
+2022;0562;Finspång;Utbildning;1162
+2022;0562;Finspång;Handel;527
+2022;0562;Finspång;Byggverksamhet;492
+2022;0562;Finspång;Företagstjänster;475
+2022;0562;Finspång;Offentlig förvaltning;378
+2022;0562;Finspång;Personliga och kulturella tjänster;258
+2022;0562;Finspång;Jordbruk, skogsbruk och fiske;245
+2022;0562;Finspång;Transport;199
+2022;0562;Finspång;Hotell och restauranger;134
+2022;0562;Finspång;Uppgift saknas;113
+2022;0562;Finspång;Energi och miljö;81
+2022;0562;Finspång;Fastighet;67
+2022;0562;Finspång;Information och kommunikation;61
+2022;0562;Finspång;Kreditinstitut och försäkringsbolag;9
+2023;0562;Finspång;Tillverkning och utvinning;4579
+2023;0562;Finspång;Vård och omsorg;1810
+2023;0562;Finspång;Utbildning;1165
+2023;0562;Finspång;Handel;529
+2023;0562;Finspång;Byggverksamhet;514
+2023;0562;Finspång;Företagstjänster;493
+2023;0562;Finspång;Offentlig förvaltning;398
+2023;0562;Finspång;Jordbruk, skogsbruk och fiske;244
+2023;0562;Finspång;Personliga och kulturella tjänster;224
+2023;0562;Finspång;Transport;179
+2023;0562;Finspång;Hotell och restauranger;144
+2023;0562;Finspång;Energi och miljö;88
+2023;0562;Finspång;Uppgift saknas;80
+2023;0562;Finspång;Fastighet;65
+2023;0562;Finspång;Information och kommunikation;56
+2023;0562;Finspång;Kreditinstitut och försäkringsbolag;10
+2024;0562;Finspång;Tillverkning och utvinning;4846
+2024;0562;Finspång;Vård och omsorg;1817
+2024;0562;Finspång;Utbildning;1099
+2024;0562;Finspång;Handel;519
+2024;0562;Finspång;Företagstjänster;498
+2024;0562;Finspång;Byggverksamhet;461
+2024;0562;Finspång;Offentlig förvaltning;375
+2024;0562;Finspång;Jordbruk, skogsbruk och fiske;251
+2024;0562;Finspång;Personliga och kulturella tjänster;228
+2024;0562;Finspång;Transport;172
+2024;0562;Finspång;Hotell och restauranger;129
+2024;0562;Finspång;Energi och miljö;94
+2024;0562;Finspång;Fastighet;64
+2024;0562;Finspång;Information och kommunikation;54
+2024;0562;Finspång;Uppgift saknas;14
+2024;0562;Finspång;Kreditinstitut och försäkringsbolag;6
+2025;0562;Finspång;Tillverkning och utvinning;4867
+2025;0562;Finspång;Vård och omsorg;1678
+2025;0562;Finspång;Utbildning;1086
+2025;0562;Finspång;Företagstjänster;559
+2025;0562;Finspång;Handel;502
+2025;0562;Finspång;Byggverksamhet;497
+2025;0562;Finspång;Offentlig förvaltning;372
+2025;0562;Finspång;Jordbruk, skogsbruk och fiske;251
+2025;0562;Finspång;Personliga och kulturella tjänster;207
+2025;0562;Finspång;Transport;171
+2025;0562;Finspång;Hotell och restauranger;130
+2025;0562;Finspång;Energi och miljö;87
+2025;0562;Finspång;Information och kommunikation;68
+2025;0562;Finspång;Fastighet;58
+2025;0562;Finspång;Uppgift saknas;18
+2025;0562;Finspång;Kreditinstitut och försäkringsbolag;13
+2020;0563;Vadstena;Vård och omsorg;523
+2020;0563;Vadstena;Tillverkning och utvinning;496
+2020;0563;Vadstena;Företagstjänster;236
+2020;0563;Vadstena;Handel;230
+2020;0563;Vadstena;Byggverksamhet;224
+2020;0563;Vadstena;Utbildning;213
+2020;0563;Vadstena;Jordbruk, skogsbruk och fiske;191
+2020;0563;Vadstena;Offentlig förvaltning;143
+2020;0563;Vadstena;Transport;116
+2020;0563;Vadstena;Personliga och kulturella tjänster;110
+2020;0563;Vadstena;Uppgift saknas;69
+2020;0563;Vadstena;Hotell och restauranger;54
+2020;0563;Vadstena;Fastighet;37
+2020;0563;Vadstena;Kreditinstitut och försäkringsbolag;33
+2020;0563;Vadstena;Energi och miljö;11
+2020;0563;Vadstena;Information och kommunikation;9
+2021;0563;Vadstena;Vård och omsorg;548
+2021;0563;Vadstena;Tillverkning och utvinning;512
+2021;0563;Vadstena;Företagstjänster;242
+2021;0563;Vadstena;Byggverksamhet;240
+2021;0563;Vadstena;Handel;229
+2021;0563;Vadstena;Utbildning;219
+2021;0563;Vadstena;Jordbruk, skogsbruk och fiske;183
+2021;0563;Vadstena;Offentlig förvaltning;135
+2021;0563;Vadstena;Transport;110
+2021;0563;Vadstena;Personliga och kulturella tjänster;102
+2021;0563;Vadstena;Uppgift saknas;73
+2021;0563;Vadstena;Hotell och restauranger;67
+2021;0563;Vadstena;Fastighet;36
+2021;0563;Vadstena;Kreditinstitut och försäkringsbolag;34
+2021;0563;Vadstena;Energi och miljö;13
+2021;0563;Vadstena;Information och kommunikation;9
+2022;0563;Vadstena;Vård och omsorg;581
+2022;0563;Vadstena;Tillverkning och utvinning;513
+2022;0563;Vadstena;Företagstjänster;269
+2022;0563;Vadstena;Handel;230
+2022;0563;Vadstena;Byggverksamhet;229
+2022;0563;Vadstena;Utbildning;198
+2022;0563;Vadstena;Jordbruk, skogsbruk och fiske;192
+2022;0563;Vadstena;Offentlig förvaltning;128
+2022;0563;Vadstena;Personliga och kulturella tjänster;115
+2022;0563;Vadstena;Uppgift saknas;65
+2022;0563;Vadstena;Hotell och restauranger;56
+2022;0563;Vadstena;Fastighet;39
+2022;0563;Vadstena;Kreditinstitut och försäkringsbolag;31
+2022;0563;Vadstena;Transport;27
+2022;0563;Vadstena;Energi och miljö;10
+2022;0563;Vadstena;Information och kommunikation;10
+2023;0563;Vadstena;Vård och omsorg;594
+2023;0563;Vadstena;Tillverkning och utvinning;457
+2023;0563;Vadstena;Byggverksamhet;233
+2023;0563;Vadstena;Handel;233
+2023;0563;Vadstena;Utbildning;199
+2023;0563;Vadstena;Jordbruk, skogsbruk och fiske;197
+2023;0563;Vadstena;Företagstjänster;179
+2023;0563;Vadstena;Offentlig förvaltning;121
+2023;0563;Vadstena;Personliga och kulturella tjänster;103
+2023;0563;Vadstena;Hotell och restauranger;67
+2023;0563;Vadstena;Uppgift saknas;60
+2023;0563;Vadstena;Transport;48
+2023;0563;Vadstena;Kreditinstitut och försäkringsbolag;38
+2023;0563;Vadstena;Fastighet;30
+2023;0563;Vadstena;Energi och miljö;16
+2023;0563;Vadstena;Information och kommunikation;11
+2024;0563;Vadstena;Vård och omsorg;602
+2024;0563;Vadstena;Tillverkning och utvinning;421
+2024;0563;Vadstena;Handel;260
+2024;0563;Vadstena;Byggverksamhet;247
+2024;0563;Vadstena;Jordbruk, skogsbruk och fiske;202
+2024;0563;Vadstena;Utbildning;191
+2024;0563;Vadstena;Företagstjänster;180
+2024;0563;Vadstena;Offentlig förvaltning;109
+2024;0563;Vadstena;Personliga och kulturella tjänster;92
+2024;0563;Vadstena;Hotell och restauranger;46
+2024;0563;Vadstena;Transport;42
+2024;0563;Vadstena;Kreditinstitut och försäkringsbolag;38
+2024;0563;Vadstena;Fastighet;28
+2024;0563;Vadstena;Uppgift saknas;23
+2024;0563;Vadstena;Information och kommunikation;16
+2024;0563;Vadstena;Energi och miljö;9
+2025;0563;Vadstena;Vård och omsorg;564
+2025;0563;Vadstena;Tillverkning och utvinning;417
+2025;0563;Vadstena;Handel;247
+2025;0563;Vadstena;Byggverksamhet;241
+2025;0563;Vadstena;Jordbruk, skogsbruk och fiske;202
+2025;0563;Vadstena;Utbildning;199
+2025;0563;Vadstena;Företagstjänster;176
+2025;0563;Vadstena;Personliga och kulturella tjänster;109
+2025;0563;Vadstena;Offentlig förvaltning;108
+2025;0563;Vadstena;Transport;96
+2025;0563;Vadstena;Kreditinstitut och försäkringsbolag;38
+2025;0563;Vadstena;Hotell och restauranger;37
+2025;0563;Vadstena;Fastighet;30
+2025;0563;Vadstena;Information och kommunikation;23
+2025;0563;Vadstena;Uppgift saknas;18
+2025;0563;Vadstena;Energi och miljö;12
+2020;0580;Linköping;Vård och omsorg;15604
+2020;0580;Linköping;Företagstjänster;12368
+2020;0580;Linköping;Utbildning;11241
+2020;0580;Linköping;Tillverkning och utvinning;10363
+2020;0580;Linköping;Handel;7622
+2020;0580;Linköping;Offentlig förvaltning;6887
+2020;0580;Linköping;Information och kommunikation;5874
+2020;0580;Linköping;Byggverksamhet;5003
+2020;0580;Linköping;Personliga och kulturella tjänster;3113
+2020;0580;Linköping;Transport;2980
+2020;0580;Linköping;Hotell och restauranger;2761
+2020;0580;Linköping;Fastighet;1593
+2020;0580;Linköping;Kreditinstitut och försäkringsbolag;1526
+2020;0580;Linköping;Jordbruk, skogsbruk och fiske;1239
+2020;0580;Linköping;Energi och miljö;1038
+2020;0580;Linköping;Uppgift saknas;428
+2021;0580;Linköping;Vård och omsorg;16437
+2021;0580;Linköping;Företagstjänster;15592
+2021;0580;Linköping;Tillverkning och utvinning;10415
+2021;0580;Linköping;Utbildning;8820
+2021;0580;Linköping;Handel;7838
+2021;0580;Linköping;Offentlig förvaltning;6542
+2021;0580;Linköping;Information och kommunikation;6414
+2021;0580;Linköping;Byggverksamhet;4998
+2021;0580;Linköping;Personliga och kulturella tjänster;3200
+2021;0580;Linköping;Transport;3064
+2021;0580;Linköping;Hotell och restauranger;3021
+2021;0580;Linköping;Fastighet;1911
+2021;0580;Linköping;Kreditinstitut och försäkringsbolag;1532
+2021;0580;Linköping;Jordbruk, skogsbruk och fiske;1209
+2021;0580;Linköping;Energi och miljö;1043
+2021;0580;Linköping;Uppgift saknas;365
+2022;0580;Linköping;Vård och omsorg;16533
+2022;0580;Linköping;Företagstjänster;15799
+2022;0580;Linköping;Tillverkning och utvinning;10393
+2022;0580;Linköping;Utbildning;8802
+2022;0580;Linköping;Handel;7889
+2022;0580;Linköping;Information och kommunikation;6987
+2022;0580;Linköping;Offentlig förvaltning;6750
+2022;0580;Linköping;Byggverksamhet;5255
+2022;0580;Linköping;Personliga och kulturella tjänster;3342
+2022;0580;Linköping;Hotell och restauranger;3170
+2022;0580;Linköping;Transport;3017
+2022;0580;Linköping;Fastighet;1940
+2022;0580;Linköping;Kreditinstitut och försäkringsbolag;1593
+2022;0580;Linköping;Jordbruk, skogsbruk och fiske;1216
+2022;0580;Linköping;Energi och miljö;1078
+2022;0580;Linköping;Uppgift saknas;370
+2023;0580;Linköping;Vård och omsorg;16832
+2023;0580;Linköping;Företagstjänster;16087
+2023;0580;Linköping;Tillverkning och utvinning;10732
+2023;0580;Linköping;Utbildning;8472
+2023;0580;Linköping;Handel;8015
+2023;0580;Linköping;Information och kommunikation;7355
+2023;0580;Linköping;Offentlig förvaltning;7041
+2023;0580;Linköping;Byggverksamhet;5084
+2023;0580;Linköping;Hotell och restauranger;3312
+2023;0580;Linköping;Personliga och kulturella tjänster;3266
+2023;0580;Linköping;Transport;3007
+2023;0580;Linköping;Fastighet;2016
+2023;0580;Linköping;Kreditinstitut och försäkringsbolag;1642
+2023;0580;Linköping;Jordbruk, skogsbruk och fiske;1262
+2023;0580;Linköping;Energi och miljö;1176
+2023;0580;Linköping;Uppgift saknas;383
+2024;0580;Linköping;Vård och omsorg;16362
+2024;0580;Linköping;Företagstjänster;15697
+2024;0580;Linköping;Tillverkning och utvinning;11362
+2024;0580;Linköping;Utbildning;8011
+2024;0580;Linköping;Handel;7868
+2024;0580;Linköping;Offentlig förvaltning;7735
+2024;0580;Linköping;Information och kommunikation;7232
+2024;0580;Linköping;Byggverksamhet;4882
+2024;0580;Linköping;Personliga och kulturella tjänster;3367
+2024;0580;Linköping;Hotell och restauranger;3203
+2024;0580;Linköping;Transport;3041
+2024;0580;Linköping;Fastighet;1927
+2024;0580;Linköping;Kreditinstitut och försäkringsbolag;1660
+2024;0580;Linköping;Jordbruk, skogsbruk och fiske;1295
+2024;0580;Linköping;Energi och miljö;1225
+2024;0580;Linköping;Uppgift saknas;139
+2025;0580;Linköping;Vård och omsorg;16206
+2025;0580;Linköping;Företagstjänster;15351
+2025;0580;Linköping;Tillverkning och utvinning;12187
+2025;0580;Linköping;Utbildning;8175
+2025;0580;Linköping;Handel;7838
+2025;0580;Linköping;Offentlig förvaltning;7823
+2025;0580;Linköping;Information och kommunikation;7264
+2025;0580;Linköping;Byggverksamhet;4948
+2025;0580;Linköping;Personliga och kulturella tjänster;3396
+2025;0580;Linköping;Hotell och restauranger;3324
+2025;0580;Linköping;Transport;3062
+2025;0580;Linköping;Fastighet;1973
+2025;0580;Linköping;Kreditinstitut och försäkringsbolag;1677
+2025;0580;Linköping;Jordbruk, skogsbruk och fiske;1280
+2025;0580;Linköping;Energi och miljö;1251
+2025;0580;Linköping;Uppgift saknas;128
+2020;0581;Norrköping;Vård och omsorg;11223
+2020;0581;Norrköping;Företagstjänster;9004
+2020;0581;Norrköping;Handel;8304
+2020;0581;Norrköping;Utbildning;7472
+2020;0581;Norrköping;Byggverksamhet;5820
+2020;0581;Norrköping;Offentlig förvaltning;5280
+2020;0581;Norrköping;Tillverkning och utvinning;5276
+2020;0581;Norrköping;Transport;4791
+2020;0581;Norrköping;Personliga och kulturella tjänster;3334
+2020;0581;Norrköping;Hotell och restauranger;2275
+2020;0581;Norrköping;Information och kommunikation;1798
+2020;0581;Norrköping;Fastighet;1383
+2020;0581;Norrköping;Energi och miljö;863
+2020;0581;Norrköping;Jordbruk, skogsbruk och fiske;817
+2020;0581;Norrköping;Uppgift saknas;525
+2020;0581;Norrköping;Kreditinstitut och försäkringsbolag;368
+2021;0581;Norrköping;Vård och omsorg;11359
+2021;0581;Norrköping;Företagstjänster;9497
+2021;0581;Norrköping;Handel;8504
+2021;0581;Norrköping;Utbildning;7556
+2021;0581;Norrköping;Byggverksamhet;5832
+2021;0581;Norrköping;Tillverkning och utvinning;5281
+2021;0581;Norrköping;Offentlig förvaltning;5234
+2021;0581;Norrköping;Transport;4873
+2021;0581;Norrköping;Personliga och kulturella tjänster;3601
+2021;0581;Norrköping;Hotell och restauranger;2486
+2021;0581;Norrköping;Information och kommunikation;1831
+2021;0581;Norrköping;Fastighet;1384
+2021;0581;Norrköping;Energi och miljö;921
+2021;0581;Norrköping;Jordbruk, skogsbruk och fiske;798
+2021;0581;Norrköping;Uppgift saknas;520
+2021;0581;Norrköping;Kreditinstitut och försäkringsbolag;382
+2022;0581;Norrköping;Vård och omsorg;11533
+2022;0581;Norrköping;Företagstjänster;9891
+2022;0581;Norrköping;Handel;9085
+2022;0581;Norrköping;Utbildning;7337
+2022;0581;Norrköping;Byggverksamhet;5959
+2022;0581;Norrköping;Offentlig förvaltning;5646
+2022;0581;Norrköping;Tillverkning och utvinning;5321
+2022;0581;Norrköping;Transport;4589
+2022;0581;Norrköping;Personliga och kulturella tjänster;3746
+2022;0581;Norrköping;Hotell och restauranger;2572
+2022;0581;Norrköping;Information och kommunikation;1734
+2022;0581;Norrköping;Fastighet;1318
+2022;0581;Norrköping;Energi och miljö;970
+2022;0581;Norrköping;Jordbruk, skogsbruk och fiske;823
+2022;0581;Norrköping;Uppgift saknas;525
+2022;0581;Norrköping;Kreditinstitut och försäkringsbolag;355
+2023;0581;Norrköping;Vård och omsorg;11841
+2023;0581;Norrköping;Företagstjänster;9721
+2023;0581;Norrköping;Handel;9197
+2023;0581;Norrköping;Utbildning;7437
+2023;0581;Norrköping;Byggverksamhet;5918
+2023;0581;Norrköping;Offentlig förvaltning;5789
+2023;0581;Norrköping;Tillverkning och utvinning;5261
+2023;0581;Norrköping;Transport;4578
+2023;0581;Norrköping;Personliga och kulturella tjänster;3661
+2023;0581;Norrköping;Hotell och restauranger;2432
+2023;0581;Norrköping;Information och kommunikation;1685
+2023;0581;Norrköping;Fastighet;1255
+2023;0581;Norrköping;Energi och miljö;969
+2023;0581;Norrköping;Jordbruk, skogsbruk och fiske;828
+2023;0581;Norrköping;Uppgift saknas;461
+2023;0581;Norrköping;Kreditinstitut och försäkringsbolag;374
+2024;0581;Norrköping;Vård och omsorg;11964
+2024;0581;Norrköping;Företagstjänster;10125
+2024;0581;Norrköping;Handel;9154
+2024;0581;Norrköping;Utbildning;7292
+2024;0581;Norrköping;Offentlig förvaltning;6088
+2024;0581;Norrköping;Byggverksamhet;5613
+2024;0581;Norrköping;Tillverkning och utvinning;5300
+2024;0581;Norrköping;Transport;4533
+2024;0581;Norrköping;Personliga och kulturella tjänster;3580
+2024;0581;Norrköping;Hotell och restauranger;2512
+2024;0581;Norrköping;Information och kommunikation;1601
+2024;0581;Norrköping;Fastighet;1187
+2024;0581;Norrköping;Energi och miljö;1041
+2024;0581;Norrköping;Jordbruk, skogsbruk och fiske;801
+2024;0581;Norrköping;Kreditinstitut och försäkringsbolag;368
+2024;0581;Norrköping;Uppgift saknas;79
+2025;0581;Norrköping;Vård och omsorg;12384
+2025;0581;Norrköping;Företagstjänster;10018
+2025;0581;Norrköping;Handel;9226
+2025;0581;Norrköping;Utbildning;7117
+2025;0581;Norrköping;Offentlig förvaltning;6076
+2025;0581;Norrköping;Byggverksamhet;5429
+2025;0581;Norrköping;Tillverkning och utvinning;5298
+2025;0581;Norrköping;Transport;4479
+2025;0581;Norrköping;Personliga och kulturella tjänster;3565
+2025;0581;Norrköping;Hotell och restauranger;2461
+2025;0581;Norrköping;Information och kommunikation;1470
+2025;0581;Norrköping;Fastighet;1232
+2025;0581;Norrköping;Energi och miljö;1103
+2025;0581;Norrköping;Jordbruk, skogsbruk och fiske;778
+2025;0581;Norrköping;Kreditinstitut och försäkringsbolag;331
+2025;0581;Norrköping;Uppgift saknas;78
+2020;0582;Söderköping;Vård och omsorg;929
+2020;0582;Söderköping;Utbildning;651
+2020;0582;Söderköping;Tillverkning och utvinning;530
+2020;0582;Söderköping;Byggverksamhet;514
+2020;0582;Söderköping;Handel;402
+2020;0582;Söderköping;Företagstjänster;290
+2020;0582;Söderköping;Jordbruk, skogsbruk och fiske;273
+2020;0582;Söderköping;Personliga och kulturella tjänster;205
+2020;0582;Söderköping;Hotell och restauranger;166
+2020;0582;Söderköping;Offentlig förvaltning;153
+2020;0582;Söderköping;Transport;130
+2020;0582;Söderköping;Uppgift saknas;112
+2020;0582;Söderköping;Fastighet;62
+2020;0582;Söderköping;Energi och miljö;46
+2020;0582;Söderköping;Information och kommunikation;33
+2020;0582;Söderköping;Kreditinstitut och försäkringsbolag;22
+2021;0582;Söderköping;Vård och omsorg;942
+2021;0582;Söderköping;Utbildning;627
+2021;0582;Söderköping;Byggverksamhet;544
+2021;0582;Söderköping;Tillverkning och utvinning;511
+2021;0582;Söderköping;Handel;425
+2021;0582;Söderköping;Företagstjänster;310
+2021;0582;Söderköping;Jordbruk, skogsbruk och fiske;279
+2021;0582;Söderköping;Hotell och restauranger;254
+2021;0582;Söderköping;Personliga och kulturella tjänster;238
+2021;0582;Söderköping;Offentlig förvaltning;133
+2021;0582;Söderköping;Transport;121
+2021;0582;Söderköping;Uppgift saknas;100
+2021;0582;Söderköping;Fastighet;60
+2021;0582;Söderköping;Energi och miljö;40
+2021;0582;Söderköping;Information och kommunikation;40
+2021;0582;Söderköping;Kreditinstitut och försäkringsbolag;9
+2022;0582;Söderköping;Vård och omsorg;908
+2022;0582;Söderköping;Utbildning;649
+2022;0582;Söderköping;Byggverksamhet;565
+2022;0582;Söderköping;Tillverkning och utvinning;509
+2022;0582;Söderköping;Handel;448
+2022;0582;Söderköping;Företagstjänster;323
+2022;0582;Söderköping;Jordbruk, skogsbruk och fiske;280
+2022;0582;Söderköping;Hotell och restauranger;262
+2022;0582;Söderköping;Personliga och kulturella tjänster;225
+2022;0582;Söderköping;Offentlig förvaltning;156
+2022;0582;Söderköping;Uppgift saknas;109
+2022;0582;Söderköping;Transport;96
+2022;0582;Söderköping;Fastighet;61
+2022;0582;Söderköping;Energi och miljö;47
+2022;0582;Söderköping;Information och kommunikation;36
+2022;0582;Söderköping;Kreditinstitut och försäkringsbolag;11
+2023;0582;Söderköping;Vård och omsorg;950
+2023;0582;Söderköping;Utbildning;639
+2023;0582;Söderköping;Tillverkning och utvinning;563
+2023;0582;Söderköping;Byggverksamhet;540
+2023;0582;Söderköping;Handel;438
+2023;0582;Söderköping;Företagstjänster;364
+2023;0582;Söderköping;Jordbruk, skogsbruk och fiske;250
+2023;0582;Söderköping;Hotell och restauranger;228
+2023;0582;Söderköping;Personliga och kulturella tjänster;209
+2023;0582;Söderköping;Offentlig förvaltning;147
+2023;0582;Söderköping;Uppgift saknas;105
+2023;0582;Söderköping;Transport;93
+2023;0582;Söderköping;Fastighet;52
+2023;0582;Söderköping;Energi och miljö;46
+2023;0582;Söderköping;Information och kommunikation;43
+2023;0582;Söderköping;Kreditinstitut och försäkringsbolag;18
+2024;0582;Söderköping;Vård och omsorg;819
+2024;0582;Söderköping;Utbildning;686
+2024;0582;Söderköping;Tillverkning och utvinning;575
+2024;0582;Söderköping;Byggverksamhet;570
+2024;0582;Söderköping;Handel;452
+2024;0582;Söderköping;Företagstjänster;392
+2024;0582;Söderköping;Jordbruk, skogsbruk och fiske;267
+2024;0582;Söderköping;Hotell och restauranger;228
+2024;0582;Söderköping;Personliga och kulturella tjänster;206
+2024;0582;Söderköping;Offentlig förvaltning;142
+2024;0582;Söderköping;Transport;81
+2024;0582;Söderköping;Fastighet;57
+2024;0582;Söderköping;Information och kommunikation;39
+2024;0582;Söderköping;Energi och miljö;36
+2024;0582;Söderköping;Uppgift saknas;23
+2024;0582;Söderköping;Kreditinstitut och försäkringsbolag;14
+2025;0582;Söderköping;Vård och omsorg;878
+2025;0582;Söderköping;Utbildning;696
+2025;0582;Söderköping;Tillverkning och utvinning;587
+2025;0582;Söderköping;Byggverksamhet;563
+2025;0582;Söderköping;Handel;436
+2025;0582;Söderköping;Företagstjänster;381
+2025;0582;Söderköping;Jordbruk, skogsbruk och fiske;267
+2025;0582;Söderköping;Hotell och restauranger;237
+2025;0582;Söderköping;Personliga och kulturella tjänster;209
+2025;0582;Söderköping;Offentlig förvaltning;146
+2025;0582;Söderköping;Transport;73
+2025;0582;Söderköping;Information och kommunikation;43
+2025;0582;Söderköping;Fastighet;41
+2025;0582;Söderköping;Energi och miljö;31
+2025;0582;Söderköping;Uppgift saknas;18
+2025;0582;Söderköping;Kreditinstitut och försäkringsbolag;7
+2020;0583;Motala;Vård och omsorg;3703
+2020;0583;Motala;Utbildning;1919
+2020;0583;Motala;Tillverkning och utvinning;1839
+2020;0583;Motala;Handel;1784
+2020;0583;Motala;Företagstjänster;1354
+2020;0583;Motala;Byggverksamhet;1150
+2020;0583;Motala;Offentlig förvaltning;811
+2020;0583;Motala;Personliga och kulturella tjänster;639
+2020;0583;Motala;Hotell och restauranger;468
+2020;0583;Motala;Transport;462
+2020;0583;Motala;Jordbruk, skogsbruk och fiske;435
+2020;0583;Motala;Fastighet;332
+2020;0583;Motala;Uppgift saknas;291
+2020;0583;Motala;Energi och miljö;236
+2020;0583;Motala;Information och kommunikation;209
+2020;0583;Motala;Kreditinstitut och försäkringsbolag;56
+2021;0583;Motala;Vård och omsorg;3762
+2021;0583;Motala;Utbildning;1884
+2021;0583;Motala;Handel;1831
+2021;0583;Motala;Tillverkning och utvinning;1819
+2021;0583;Motala;Företagstjänster;1477
+2021;0583;Motala;Byggverksamhet;1221
+2021;0583;Motala;Offentlig förvaltning;821
+2021;0583;Motala;Personliga och kulturella tjänster;623
+2021;0583;Motala;Transport;486
+2021;0583;Motala;Hotell och restauranger;462
+2021;0583;Motala;Jordbruk, skogsbruk och fiske;422
+2021;0583;Motala;Uppgift saknas;316
+2021;0583;Motala;Fastighet;293
+2021;0583;Motala;Energi och miljö;233
+2021;0583;Motala;Information och kommunikation;228
+2021;0583;Motala;Kreditinstitut och försäkringsbolag;40
+2022;0583;Motala;Vård och omsorg;3769
+2022;0583;Motala;Utbildning;1918
+2022;0583;Motala;Tillverkning och utvinning;1897
+2022;0583;Motala;Handel;1830
+2022;0583;Motala;Företagstjänster;1569
+2022;0583;Motala;Byggverksamhet;1388
+2022;0583;Motala;Offentlig förvaltning;756
+2022;0583;Motala;Personliga och kulturella tjänster;639
+2022;0583;Motala;Hotell och restauranger;508
+2022;0583;Motala;Transport;476
+2022;0583;Motala;Jordbruk, skogsbruk och fiske;456
+2022;0583;Motala;Fastighet;287
+2022;0583;Motala;Uppgift saknas;266
+2022;0583;Motala;Information och kommunikation;215
+2022;0583;Motala;Energi och miljö;158
+2022;0583;Motala;Kreditinstitut och försäkringsbolag;47
+2023;0583;Motala;Vård och omsorg;3618
+2023;0583;Motala;Utbildning;1902
+2023;0583;Motala;Tillverkning och utvinning;1786
+2023;0583;Motala;Handel;1773
+2023;0583;Motala;Företagstjänster;1616
+2023;0583;Motala;Byggverksamhet;1314
+2023;0583;Motala;Offentlig förvaltning;829
+2023;0583;Motala;Personliga och kulturella tjänster;695
+2023;0583;Motala;Transport;497
+2023;0583;Motala;Hotell och restauranger;451
+2023;0583;Motala;Jordbruk, skogsbruk och fiske;404
+2023;0583;Motala;Fastighet;311
+2023;0583;Motala;Uppgift saknas;253
+2023;0583;Motala;Information och kommunikation;211
+2023;0583;Motala;Energi och miljö;153
+2023;0583;Motala;Kreditinstitut och försäkringsbolag;51
+2024;0583;Motala;Vård och omsorg;3746
+2024;0583;Motala;Utbildning;1846
+2024;0583;Motala;Handel;1800
+2024;0583;Motala;Tillverkning och utvinning;1798
+2024;0583;Motala;Företagstjänster;1710
+2024;0583;Motala;Byggverksamhet;1279
+2024;0583;Motala;Offentlig förvaltning;819
+2024;0583;Motala;Personliga och kulturella tjänster;659
+2024;0583;Motala;Transport;488
+2024;0583;Motala;Hotell och restauranger;469
+2024;0583;Motala;Jordbruk, skogsbruk och fiske;422
+2024;0583;Motala;Fastighet;297
+2024;0583;Motala;Information och kommunikation;219
+2024;0583;Motala;Energi och miljö;123
+2024;0583;Motala;Kreditinstitut och försäkringsbolag;55
+2024;0583;Motala;Uppgift saknas;34
+2025;0583;Motala;Vård och omsorg;3798
+2025;0583;Motala;Utbildning;1905
+2025;0583;Motala;Tillverkning och utvinning;1814
+2025;0583;Motala;Handel;1762
+2025;0583;Motala;Företagstjänster;1630
+2025;0583;Motala;Byggverksamhet;1270
+2025;0583;Motala;Offentlig förvaltning;707
+2025;0583;Motala;Personliga och kulturella tjänster;628
+2025;0583;Motala;Transport;464
+2025;0583;Motala;Hotell och restauranger;436
+2025;0583;Motala;Jordbruk, skogsbruk och fiske;428
+2025;0583;Motala;Fastighet;303
+2025;0583;Motala;Energi och miljö;254
+2025;0583;Motala;Information och kommunikation;199
+2025;0583;Motala;Kreditinstitut och försäkringsbolag;51
+2025;0583;Motala;Uppgift saknas;34
+2020;0584;Mjölby;Vård och omsorg;713
+2020;0584;Mjölby;Tillverkning och utvinning;696
+2020;0584;Mjölby;Utbildning;247
+2020;0584;Mjölby;Handel;235
+2020;0584;Mjölby;Hotell och restauranger;202
+2020;0584;Mjölby;Jordbruk, skogsbruk och fiske;179
+2020;0584;Mjölby;Byggverksamhet;149
+2020;0584;Mjölby;Personliga och kulturella tjänster;146
+2020;0584;Mjölby;Företagstjänster;136
+2020;0584;Mjölby;Offentlig förvaltning;132
+2020;0584;Mjölby;Fastighet;79
+2020;0584;Mjölby;Transport;75
+2020;0584;Mjölby;Uppgift saknas;55
+2020;0584;Mjölby;Information och kommunikation;29
+2020;0584;Mjölby;Kreditinstitut och försäkringsbolag;23
+2020;0584;Mjölby;Energi och miljö;19
+2021;0584;Mjölby;Vård och omsorg;713
+2021;0584;Mjölby;Tillverkning och utvinning;688
+2021;0584;Mjölby;Handel;251
+2021;0584;Mjölby;Utbildning;242
+2021;0584;Mjölby;Hotell och restauranger;210
+2021;0584;Mjölby;Jordbruk, skogsbruk och fiske;175
+2021;0584;Mjölby;Byggverksamhet;153
+2021;0584;Mjölby;Personliga och kulturella tjänster;153
+2021;0584;Mjölby;Företagstjänster;139
+2021;0584;Mjölby;Offentlig förvaltning;120
+2021;0584;Mjölby;Transport;72
+2021;0584;Mjölby;Fastighet;59
+2021;0584;Mjölby;Uppgift saknas;55
+2021;0584;Mjölby;Information och kommunikation;28
+2021;0584;Mjölby;Kreditinstitut och försäkringsbolag;24
+2021;0584;Mjölby;Energi och miljö;15
+2022;0584;Mjölby;Vård och omsorg;704
+2022;0584;Mjölby;Tillverkning och utvinning;699
+2022;0584;Mjölby;Utbildning;247
+2022;0584;Mjölby;Handel;241
+2022;0584;Mjölby;Hotell och restauranger;215
+2022;0584;Mjölby;Byggverksamhet;169
+2022;0584;Mjölby;Jordbruk, skogsbruk och fiske;168
+2022;0584;Mjölby;Företagstjänster;143
+2022;0584;Mjölby;Personliga och kulturella tjänster;138
+2022;0584;Mjölby;Offentlig förvaltning;114
+2022;0584;Mjölby;Transport;70
+2022;0584;Mjölby;Fastighet;70
+2022;0584;Mjölby;Uppgift saknas;46
+2022;0584;Mjölby;Information och kommunikation;28
+2022;0584;Mjölby;Kreditinstitut och försäkringsbolag;28
+2022;0584;Mjölby;Energi och miljö;12
+2023;0584;Mjölby;Vård och omsorg;702
+2023;0584;Mjölby;Tillverkning och utvinning;653
+2023;0584;Mjölby;Utbildning;248
+2023;0584;Mjölby;Handel;236
+2023;0584;Mjölby;Hotell och restauranger;216
+2023;0584;Mjölby;Jordbruk, skogsbruk och fiske;180
+2023;0584;Mjölby;Personliga och kulturella tjänster;158
+2023;0584;Mjölby;Byggverksamhet;157
+2023;0584;Mjölby;Företagstjänster;155
+2023;0584;Mjölby;Offentlig förvaltning;110
+2023;0584;Mjölby;Fastighet;75
+2023;0584;Mjölby;Transport;64
+2023;0584;Mjölby;Uppgift saknas;55
+2023;0584;Mjölby;Kreditinstitut och försäkringsbolag;39
+2023;0584;Mjölby;Energi och miljö;13
+2023;0584;Mjölby;Information och kommunikation;13
+2024;0584;Mjölby;Vård och omsorg;757
+2024;0584;Mjölby;Tillverkning och utvinning;622
+2024;0584;Mjölby;Utbildning;249
+2024;0584;Mjölby;Handel;238
+2024;0584;Mjölby;Hotell och restauranger;228
+2024;0584;Mjölby;Jordbruk, skogsbruk och fiske;174
+2024;0584;Mjölby;Byggverksamhet;164
+2024;0584;Mjölby;Företagstjänster;163
+2024;0584;Mjölby;Personliga och kulturella tjänster;159
+2024;0584;Mjölby;Offentlig förvaltning;94
+2024;0584;Mjölby;Fastighet;70
+2024;0584;Mjölby;Transport;59
+2024;0584;Mjölby;Kreditinstitut och försäkringsbolag;26
+2024;0584;Mjölby;Information och kommunikation;24
+2024;0584;Mjölby;Energi och miljö;11
+2024;0584;Mjölby;Uppgift saknas;7
+2025;0584;Mjölby;Vård och omsorg;774
+2025;0584;Mjölby;Tillverkning och utvinning;586
+2025;0584;Mjölby;Handel;268
+2025;0584;Mjölby;Hotell och restauranger;264
+2025;0584;Mjölby;Utbildning;256
+2025;0584;Mjölby;Företagstjänster;191
+2025;0584;Mjölby;Byggverksamhet;175
+2025;0584;Mjölby;Personliga och kulturella tjänster;168
+2025;0584;Mjölby;Jordbruk, skogsbruk och fiske;167
+2025;0584;Mjölby;Offentlig förvaltning;118
+2025;0584;Mjölby;Transport;70
+2025;0584;Mjölby;Fastighet;48
+2025;0584;Mjölby;Kreditinstitut och försäkringsbolag;28
+2025;0584;Mjölby;Information och kommunikation;19
+2025;0584;Mjölby;Energi och miljö;18
+2025;0584;Mjölby;Uppgift saknas;16
+2020;0586;Valdemarsvik;Tillverkning och utvinning;3971
+2020;0586;Valdemarsvik;Vård och omsorg;1499
+2020;0586;Valdemarsvik;Handel;1497
+2020;0586;Valdemarsvik;Utbildning;1260
+2020;0586;Valdemarsvik;Byggverksamhet;779
+2020;0586;Valdemarsvik;Företagstjänster;633
+2020;0586;Valdemarsvik;Transport;604
+2020;0586;Valdemarsvik;Offentlig förvaltning;580
+2020;0586;Valdemarsvik;Jordbruk, skogsbruk och fiske;505
+2020;0586;Valdemarsvik;Personliga och kulturella tjänster;458
+2020;0586;Valdemarsvik;Hotell och restauranger;422
+2020;0586;Valdemarsvik;Information och kommunikation;278
+2020;0586;Valdemarsvik;Fastighet;139
+2020;0586;Valdemarsvik;Uppgift saknas;123
+2020;0586;Valdemarsvik;Energi och miljö;115
+2020;0586;Valdemarsvik;Kreditinstitut och försäkringsbolag;58
+2021;0586;Valdemarsvik;Tillverkning och utvinning;4096
+2021;0586;Valdemarsvik;Vård och omsorg;1596
+2021;0586;Valdemarsvik;Handel;1505
+2021;0586;Valdemarsvik;Utbildning;1269
+2021;0586;Valdemarsvik;Byggverksamhet;805
+2021;0586;Valdemarsvik;Företagstjänster;803
+2021;0586;Valdemarsvik;Transport;613
+2021;0586;Valdemarsvik;Offentlig förvaltning;594
+2021;0586;Valdemarsvik;Jordbruk, skogsbruk och fiske;497
+2021;0586;Valdemarsvik;Personliga och kulturella tjänster;488
+2021;0586;Valdemarsvik;Hotell och restauranger;485
+2021;0586;Valdemarsvik;Information och kommunikation;300
+2021;0586;Valdemarsvik;Uppgift saknas;155
+2021;0586;Valdemarsvik;Fastighet;150
+2021;0586;Valdemarsvik;Energi och miljö;124
+2021;0586;Valdemarsvik;Kreditinstitut och försäkringsbolag;58
+2022;0586;Valdemarsvik;Tillverkning och utvinning;4598
+2022;0586;Valdemarsvik;Vård och omsorg;1656
+2022;0586;Valdemarsvik;Handel;1513
+2022;0586;Valdemarsvik;Utbildning;1296
+2022;0586;Valdemarsvik;Byggverksamhet;804
+2022;0586;Valdemarsvik;Företagstjänster;786
+2022;0586;Valdemarsvik;Transport;646
+2022;0586;Valdemarsvik;Offentlig förvaltning;644
+2022;0586;Valdemarsvik;Hotell och restauranger;498
+2022;0586;Valdemarsvik;Jordbruk, skogsbruk och fiske;493
+2022;0586;Valdemarsvik;Personliga och kulturella tjänster;481
+2022;0586;Valdemarsvik;Fastighet;155
+2022;0586;Valdemarsvik;Energi och miljö;102
+2022;0586;Valdemarsvik;Information och kommunikation;101
+2022;0586;Valdemarsvik;Uppgift saknas;100
+2022;0586;Valdemarsvik;Kreditinstitut och försäkringsbolag;51
+2023;0586;Valdemarsvik;Tillverkning och utvinning;4440
+2023;0586;Valdemarsvik;Vård och omsorg;1605
+2023;0586;Valdemarsvik;Handel;1437
+2023;0586;Valdemarsvik;Utbildning;1306
+2023;0586;Valdemarsvik;Byggverksamhet;912
+2023;0586;Valdemarsvik;Företagstjänster;782
+2023;0586;Valdemarsvik;Offentlig förvaltning;755
+2023;0586;Valdemarsvik;Transport;612
+2023;0586;Valdemarsvik;Personliga och kulturella tjänster;519
+2023;0586;Valdemarsvik;Jordbruk, skogsbruk och fiske;483
+2023;0586;Valdemarsvik;Hotell och restauranger;433
+2023;0586;Valdemarsvik;Information och kommunikation;355
+2023;0586;Valdemarsvik;Fastighet;154
+2023;0586;Valdemarsvik;Energi och miljö;105
+2023;0586;Valdemarsvik;Uppgift saknas;79
+2023;0586;Valdemarsvik;Kreditinstitut och försäkringsbolag;54
+2024;0586;Valdemarsvik;Tillverkning och utvinning;4325
+2024;0586;Valdemarsvik;Vård och omsorg;1701
+2024;0586;Valdemarsvik;Handel;1473
+2024;0586;Valdemarsvik;Utbildning;1290
+2024;0586;Valdemarsvik;Byggverksamhet;910
+2024;0586;Valdemarsvik;Företagstjänster;871
+2024;0586;Valdemarsvik;Offentlig förvaltning;768
+2024;0586;Valdemarsvik;Transport;600
+2024;0586;Valdemarsvik;Personliga och kulturella tjänster;492
+2024;0586;Valdemarsvik;Hotell och restauranger;487
+2024;0586;Valdemarsvik;Jordbruk, skogsbruk och fiske;480
+2024;0586;Valdemarsvik;Information och kommunikation;352
+2024;0586;Valdemarsvik;Fastighet;156
+2024;0586;Valdemarsvik;Energi och miljö;94
+2024;0586;Valdemarsvik;Kreditinstitut och försäkringsbolag;76
+2024;0586;Valdemarsvik;Uppgift saknas;30
+2025;0586;Valdemarsvik;Tillverkning och utvinning;4236
+2025;0586;Valdemarsvik;Vård och omsorg;1683
+2025;0586;Valdemarsvik;Handel;1509
+2025;0586;Valdemarsvik;Utbildning;1279
+2025;0586;Valdemarsvik;Byggverksamhet;923
+2025;0586;Valdemarsvik;Företagstjänster;874
+2025;0586;Valdemarsvik;Offentlig förvaltning;837
+2025;0586;Valdemarsvik;Transport;520
+2025;0586;Valdemarsvik;Personliga och kulturella tjänster;504
+2025;0586;Valdemarsvik;Hotell och restauranger;495
+2025;0586;Valdemarsvik;Jordbruk, skogsbruk och fiske;494
+2025;0586;Valdemarsvik;Information och kommunikation;382
+2025;0586;Valdemarsvik;Fastighet;160
+2025;0586;Valdemarsvik;Energi och miljö;94
+2025;0586;Valdemarsvik;Kreditinstitut och försäkringsbolag;86
+2025;0586;Valdemarsvik;Uppgift saknas;28
+2020;0680;Jönköping;Vård och omsorg;14180
+2020;0680;Jönköping;Handel;10199
+2020;0680;Jönköping;Tillverkning och utvinning;8647
+2020;0680;Jönköping;Företagstjänster;8526
+2020;0680;Jönköping;Utbildning;7582
+2020;0680;Jönköping;Transport;5923
+2020;0680;Jönköping;Offentlig förvaltning;5521
+2020;0680;Jönköping;Byggverksamhet;4574
+2020;0680;Jönköping;Personliga och kulturella tjänster;2845
+2020;0680;Jönköping;Hotell och restauranger;2337
+2020;0680;Jönköping;Information och kommunikation;2271
+2020;0680;Jönköping;Fastighet;1265
+2020;0680;Jönköping;Jordbruk, skogsbruk och fiske;1092
+2020;0680;Jönköping;Uppgift saknas;1007
+2020;0680;Jönköping;Energi och miljö;887
+2020;0680;Jönköping;Kreditinstitut och försäkringsbolag;595
+2021;0680;Jönköping;Vård och omsorg;14484
+2021;0680;Jönköping;Handel;10675
+2021;0680;Jönköping;Företagstjänster;9084
+2021;0680;Jönköping;Tillverkning och utvinning;8881
+2021;0680;Jönköping;Utbildning;7737
+2021;0680;Jönköping;Transport;6115
+2021;0680;Jönköping;Offentlig förvaltning;5571
+2021;0680;Jönköping;Byggverksamhet;4682
+2021;0680;Jönköping;Personliga och kulturella tjänster;2975
+2021;0680;Jönköping;Hotell och restauranger;2513
+2021;0680;Jönköping;Information och kommunikation;2321
+2021;0680;Jönköping;Fastighet;1256
+2021;0680;Jönköping;Jordbruk, skogsbruk och fiske;1020
+2021;0680;Jönköping;Uppgift saknas;946
+2021;0680;Jönköping;Energi och miljö;915
+2021;0680;Jönköping;Kreditinstitut och försäkringsbolag;606
+2022;0680;Jönköping;Vård och omsorg;14742
+2022;0680;Jönköping;Handel;10614
+2022;0680;Jönköping;Företagstjänster;9673
+2022;0680;Jönköping;Tillverkning och utvinning;9417
+2022;0680;Jönköping;Utbildning;7769
+2022;0680;Jönköping;Transport;6688
+2022;0680;Jönköping;Offentlig förvaltning;5784
+2022;0680;Jönköping;Byggverksamhet;4912
+2022;0680;Jönköping;Personliga och kulturella tjänster;3050
+2022;0680;Jönköping;Hotell och restauranger;2613
+2022;0680;Jönköping;Information och kommunikation;2449
+2022;0680;Jönköping;Fastighet;1277
+2022;0680;Jönköping;Jordbruk, skogsbruk och fiske;1018
+2022;0680;Jönköping;Uppgift saknas;962
+2022;0680;Jönköping;Energi och miljö;914
+2022;0680;Jönköping;Kreditinstitut och försäkringsbolag;629
+2023;0680;Jönköping;Vård och omsorg;15340
+2023;0680;Jönköping;Handel;10650
+2023;0680;Jönköping;Företagstjänster;9352
+2023;0680;Jönköping;Tillverkning och utvinning;9272
+2023;0680;Jönköping;Utbildning;7841
+2023;0680;Jönköping;Transport;6128
+2023;0680;Jönköping;Offentlig förvaltning;5999
+2023;0680;Jönköping;Byggverksamhet;4985
+2023;0680;Jönköping;Personliga och kulturella tjänster;3015
+2023;0680;Jönköping;Hotell och restauranger;2716
+2023;0680;Jönköping;Information och kommunikation;2315
+2023;0680;Jönköping;Fastighet;1325
+2023;0680;Jönköping;Jordbruk, skogsbruk och fiske;978
+2023;0680;Jönköping;Energi och miljö;956
+2023;0680;Jönköping;Uppgift saknas;753
+2023;0680;Jönköping;Kreditinstitut och försäkringsbolag;651
+2024;0680;Jönköping;Vård och omsorg;15898
+2024;0680;Jönköping;Handel;10231
+2024;0680;Jönköping;Tillverkning och utvinning;9603
+2024;0680;Jönköping;Företagstjänster;9396
+2024;0680;Jönköping;Utbildning;7800
+2024;0680;Jönköping;Offentlig förvaltning;6102
+2024;0680;Jönköping;Transport;5948
+2024;0680;Jönköping;Byggverksamhet;4843
+2024;0680;Jönköping;Personliga och kulturella tjänster;3053
+2024;0680;Jönköping;Hotell och restauranger;2675
+2024;0680;Jönköping;Information och kommunikation;2354
+2024;0680;Jönköping;Fastighet;1293
+2024;0680;Jönköping;Jordbruk, skogsbruk och fiske;1034
+2024;0680;Jönköping;Energi och miljö;963
+2024;0680;Jönköping;Kreditinstitut och försäkringsbolag;667
+2024;0680;Jönköping;Uppgift saknas;133
+2025;0680;Jönköping;Vård och omsorg;15610
+2025;0680;Jönköping;Handel;10254
+2025;0680;Jönköping;Tillverkning och utvinning;9801
+2025;0680;Jönköping;Företagstjänster;9710
+2025;0680;Jönköping;Utbildning;7653
+2025;0680;Jönköping;Offentlig förvaltning;6386
+2025;0680;Jönköping;Transport;5775
+2025;0680;Jönköping;Byggverksamhet;4883
+2025;0680;Jönköping;Personliga och kulturella tjänster;3016
+2025;0680;Jönköping;Hotell och restauranger;2673
+2025;0680;Jönköping;Information och kommunikation;2348
+2025;0680;Jönköping;Fastighet;1294
+2025;0680;Jönköping;Jordbruk, skogsbruk och fiske;1025
+2025;0680;Jönköping;Energi och miljö;905
+2025;0680;Jönköping;Kreditinstitut och försäkringsbolag;640
+2025;0680;Jönköping;Uppgift saknas;134
+2020;1280;Malmö;Företagstjänster;32311
+2020;1280;Malmö;Vård och omsorg;25845
+2020;1280;Malmö;Handel;24698
+2020;1280;Malmö;Utbildning;17460
+2020;1280;Malmö;Offentlig förvaltning;14543
+2020;1280;Malmö;Information och kommunikation;13452
+2020;1280;Malmö;Byggverksamhet;12212
+2020;1280;Malmö;Tillverkning och utvinning;10501
+2020;1280;Malmö;Personliga och kulturella tjänster;9349
+2020;1280;Malmö;Transport;8453
+2020;1280;Malmö;Hotell och restauranger;6983
+2020;1280;Malmö;Fastighet;4426
+2020;1280;Malmö;Kreditinstitut och försäkringsbolag;4257
+2020;1280;Malmö;Uppgift saknas;4129
+2020;1280;Malmö;Energi och miljö;2280
+2020;1280;Malmö;Jordbruk, skogsbruk och fiske;310
+2021;1280;Malmö;Företagstjänster;34651
+2021;1280;Malmö;Vård och omsorg;27507
+2021;1280;Malmö;Handel;25202
+2021;1280;Malmö;Utbildning;18148
+2021;1280;Malmö;Offentlig förvaltning;14701
+2021;1280;Malmö;Information och kommunikation;14452
+2021;1280;Malmö;Byggverksamhet;12851
+2021;1280;Malmö;Tillverkning och utvinning;10761
+2021;1280;Malmö;Personliga och kulturella tjänster;9780
+2021;1280;Malmö;Transport;8923
+2021;1280;Malmö;Hotell och restauranger;7767
+2021;1280;Malmö;Fastighet;4623
+2021;1280;Malmö;Kreditinstitut och försäkringsbolag;4339
+2021;1280;Malmö;Uppgift saknas;3992
+2021;1280;Malmö;Energi och miljö;2241
+2021;1280;Malmö;Jordbruk, skogsbruk och fiske;308
+2022;1280;Malmö;Företagstjänster;36064
+2022;1280;Malmö;Vård och omsorg;28101
+2022;1280;Malmö;Handel;26055
+2022;1280;Malmö;Utbildning;18536
+2022;1280;Malmö;Information och kommunikation;15995
+2022;1280;Malmö;Offentlig förvaltning;15226
+2022;1280;Malmö;Byggverksamhet;13468
+2022;1280;Malmö;Tillverkning och utvinning;11102
+2022;1280;Malmö;Personliga och kulturella tjänster;10388
+2022;1280;Malmö;Transport;9591
+2022;1280;Malmö;Hotell och restauranger;8613
+2022;1280;Malmö;Fastighet;4847
+2022;1280;Malmö;Kreditinstitut och försäkringsbolag;4751
+2022;1280;Malmö;Uppgift saknas;4171
+2022;1280;Malmö;Energi och miljö;2434
+2022;1280;Malmö;Jordbruk, skogsbruk och fiske;293
+2023;1280;Malmö;Företagstjänster;35707
+2023;1280;Malmö;Vård och omsorg;28953
+2023;1280;Malmö;Handel;26034
+2023;1280;Malmö;Utbildning;18846
+2023;1280;Malmö;Information och kommunikation;16222
+2023;1280;Malmö;Offentlig förvaltning;15471
+2023;1280;Malmö;Byggverksamhet;12733
+2023;1280;Malmö;Tillverkning och utvinning;10804
+2023;1280;Malmö;Personliga och kulturella tjänster;10764
+2023;1280;Malmö;Transport;10538
+2023;1280;Malmö;Hotell och restauranger;8799
+2023;1280;Malmö;Kreditinstitut och försäkringsbolag;5286
+2023;1280;Malmö;Fastighet;4837
+2023;1280;Malmö;Uppgift saknas;3892
+2023;1280;Malmö;Energi och miljö;2612
+2023;1280;Malmö;Jordbruk, skogsbruk och fiske;274
+2024;1280;Malmö;Företagstjänster;37713
+2024;1280;Malmö;Vård och omsorg;31725
+2024;1280;Malmö;Handel;25907
+2024;1280;Malmö;Utbildning;18408
+2024;1280;Malmö;Information och kommunikation;16065
+2024;1280;Malmö;Offentlig förvaltning;15941
+2024;1280;Malmö;Byggverksamhet;11041
+2024;1280;Malmö;Personliga och kulturella tjänster;10701
+2024;1280;Malmö;Tillverkning och utvinning;10609
+2024;1280;Malmö;Transport;10567
+2024;1280;Malmö;Hotell och restauranger;8837
+2024;1280;Malmö;Kreditinstitut och försäkringsbolag;5341
+2024;1280;Malmö;Fastighet;4682
+2024;1280;Malmö;Energi och miljö;2487
+2024;1280;Malmö;Jordbruk, skogsbruk och fiske;301
+2024;1280;Malmö;Uppgift saknas;295
+2025;1280;Malmö;Företagstjänster;37337
+2025;1280;Malmö;Vård och omsorg;31818
+2025;1280;Malmö;Handel;25965
+2025;1280;Malmö;Utbildning;18523
+2025;1280;Malmö;Offentlig förvaltning;16500
+2025;1280;Malmö;Information och kommunikation;15974
+2025;1280;Malmö;Tillverkning och utvinning;11604
+2025;1280;Malmö;Byggverksamhet;10942
+2025;1280;Malmö;Personliga och kulturella tjänster;10645
+2025;1280;Malmö;Transport;10408
+2025;1280;Malmö;Hotell och restauranger;9260
+2025;1280;Malmö;Kreditinstitut och försäkringsbolag;5461
+2025;1280;Malmö;Fastighet;4531
+2025;1280;Malmö;Energi och miljö;2460
+2025;1280;Malmö;Uppgift saknas;342
+2025;1280;Malmö;Jordbruk, skogsbruk och fiske;289
+2020;1281;Lund;Vård och omsorg;14997
+2020;1281;Lund;Utbildning;13320
+2020;1281;Lund;Handel;10507
+2020;1281;Lund;Företagstjänster;9194
+2020;1281;Lund;Information och kommunikation;5140
+2020;1281;Lund;Offentlig förvaltning;4827
+2020;1281;Lund;Tillverkning och utvinning;3899
+2020;1281;Lund;Personliga och kulturella tjänster;2953
+2020;1281;Lund;Byggverksamhet;2382
+2020;1281;Lund;Hotell och restauranger;2022
+2020;1281;Lund;Fastighet;1682
+2020;1281;Lund;Transport;1302
+2020;1281;Lund;Uppgift saknas;1058
+2020;1281;Lund;Kreditinstitut och försäkringsbolag;600
+2020;1281;Lund;Energi och miljö;540
+2020;1281;Lund;Jordbruk, skogsbruk och fiske;525
+2021;1281;Lund;Vård och omsorg;15268
+2021;1281;Lund;Utbildning;13283
+2021;1281;Lund;Företagstjänster;9530
+2021;1281;Lund;Handel;8382
+2021;1281;Lund;Tillverkning och utvinning;6112
+2021;1281;Lund;Information och kommunikation;5719
+2021;1281;Lund;Offentlig förvaltning;5011
+2021;1281;Lund;Personliga och kulturella tjänster;2992
+2021;1281;Lund;Byggverksamhet;2415
+2021;1281;Lund;Hotell och restauranger;2291
+2021;1281;Lund;Fastighet;1711
+2021;1281;Lund;Transport;1195
+2021;1281;Lund;Uppgift saknas;1020
+2021;1281;Lund;Kreditinstitut och försäkringsbolag;662
+2021;1281;Lund;Jordbruk, skogsbruk och fiske;568
+2021;1281;Lund;Energi och miljö;555
+2022;1281;Lund;Vård och omsorg;15372
+2022;1281;Lund;Utbildning;13411
+2022;1281;Lund;Företagstjänster;10759
+2022;1281;Lund;Handel;8642
+2022;1281;Lund;Information och kommunikation;5461
+2022;1281;Lund;Offentlig förvaltning;5405
+2022;1281;Lund;Tillverkning och utvinning;5228
+2022;1281;Lund;Personliga och kulturella tjänster;3104
+2022;1281;Lund;Byggverksamhet;2509
+2022;1281;Lund;Hotell och restauranger;2393
+2022;1281;Lund;Fastighet;1703
+2022;1281;Lund;Transport;1107
+2022;1281;Lund;Uppgift saknas;1034
+2022;1281;Lund;Kreditinstitut och försäkringsbolag;685
+2022;1281;Lund;Jordbruk, skogsbruk och fiske;574
+2022;1281;Lund;Energi och miljö;572
+2023;1281;Lund;Vård och omsorg;15589
+2023;1281;Lund;Utbildning;13686
+2023;1281;Lund;Företagstjänster;10791
+2023;1281;Lund;Handel;8981
+2023;1281;Lund;Offentlig förvaltning;5723
+2023;1281;Lund;Information och kommunikation;5432
+2023;1281;Lund;Tillverkning och utvinning;5416
+2023;1281;Lund;Personliga och kulturella tjänster;3120
+2023;1281;Lund;Byggverksamhet;2541
+2023;1281;Lund;Hotell och restauranger;2466
+2023;1281;Lund;Fastighet;1777
+2023;1281;Lund;Transport;1078
+2023;1281;Lund;Uppgift saknas;997
+2023;1281;Lund;Kreditinstitut och försäkringsbolag;674
+2023;1281;Lund;Energi och miljö;561
+2023;1281;Lund;Jordbruk, skogsbruk och fiske;521
+2024;1281;Lund;Vård och omsorg;16632
+2024;1281;Lund;Utbildning;13731
+2024;1281;Lund;Företagstjänster;10540
+2024;1281;Lund;Handel;9135
+2024;1281;Lund;Tillverkning och utvinning;5619
+2024;1281;Lund;Information och kommunikation;5397
+2024;1281;Lund;Offentlig förvaltning;5253
+2024;1281;Lund;Personliga och kulturella tjänster;3134
+2024;1281;Lund;Byggverksamhet;2522
+2024;1281;Lund;Hotell och restauranger;2506
+2024;1281;Lund;Fastighet;1755
+2024;1281;Lund;Transport;1318
+2024;1281;Lund;Kreditinstitut och försäkringsbolag;672
+2024;1281;Lund;Energi och miljö;567
+2024;1281;Lund;Jordbruk, skogsbruk och fiske;544
+2024;1281;Lund;Uppgift saknas;72
+2025;1281;Lund;Vård och omsorg;16777
+2025;1281;Lund;Utbildning;13520
+2025;1281;Lund;Företagstjänster;10645
+2025;1281;Lund;Handel;9430
+2025;1281;Lund;Offentlig förvaltning;5841
+2025;1281;Lund;Tillverkning och utvinning;5828
+2025;1281;Lund;Information och kommunikation;5385
+2025;1281;Lund;Personliga och kulturella tjänster;3230
+2025;1281;Lund;Hotell och restauranger;2535
+2025;1281;Lund;Byggverksamhet;2215
+2025;1281;Lund;Fastighet;1770
+2025;1281;Lund;Transport;1272
+2025;1281;Lund;Kreditinstitut och försäkringsbolag;688
+2025;1281;Lund;Energi och miljö;575
+2025;1281;Lund;Jordbruk, skogsbruk och fiske;514
+2025;1281;Lund;Uppgift saknas;97
+2020;1283;Helsingborg;Handel;12683
+2020;1283;Helsingborg;Vård och omsorg;10850
+2020;1283;Helsingborg;Företagstjänster;10449
+2020;1283;Helsingborg;Utbildning;7008
+2020;1283;Helsingborg;Tillverkning och utvinning;6248
+2020;1283;Helsingborg;Transport;5642
+2020;1283;Helsingborg;Byggverksamhet;5196
+2020;1283;Helsingborg;Offentlig förvaltning;4113
+2020;1283;Helsingborg;Personliga och kulturella tjänster;3007
+2020;1283;Helsingborg;Hotell och restauranger;2506
+2020;1283;Helsingborg;Information och kommunikation;2390
+2020;1283;Helsingborg;Fastighet;1603
+2020;1283;Helsingborg;Kreditinstitut och försäkringsbolag;1465
+2020;1283;Helsingborg;Energi och miljö;886
+2020;1283;Helsingborg;Uppgift saknas;869
+2020;1283;Helsingborg;Jordbruk, skogsbruk och fiske;651
+2021;1283;Helsingborg;Handel;12920
+2021;1283;Helsingborg;Vård och omsorg;10887
+2021;1283;Helsingborg;Företagstjänster;10749
+2021;1283;Helsingborg;Utbildning;7085
+2021;1283;Helsingborg;Tillverkning och utvinning;6288
+2021;1283;Helsingborg;Transport;5844
+2021;1283;Helsingborg;Byggverksamhet;5446
+2021;1283;Helsingborg;Offentlig förvaltning;4061
+2021;1283;Helsingborg;Personliga och kulturella tjänster;3130
+2021;1283;Helsingborg;Hotell och restauranger;2932
+2021;1283;Helsingborg;Information och kommunikation;2694
+2021;1283;Helsingborg;Fastighet;1584
+2021;1283;Helsingborg;Kreditinstitut och försäkringsbolag;1341
+2021;1283;Helsingborg;Energi och miljö;925
+2021;1283;Helsingborg;Uppgift saknas;823
+2021;1283;Helsingborg;Jordbruk, skogsbruk och fiske;601
+2022;1283;Helsingborg;Handel;12906
+2022;1283;Helsingborg;Företagstjänster;11067
+2022;1283;Helsingborg;Vård och omsorg;10787
+2022;1283;Helsingborg;Utbildning;7064
+2022;1283;Helsingborg;Tillverkning och utvinning;6340
+2022;1283;Helsingborg;Transport;5758
+2022;1283;Helsingborg;Byggverksamhet;5641
+2022;1283;Helsingborg;Offentlig förvaltning;4243
+2022;1283;Helsingborg;Personliga och kulturella tjänster;3214
+2022;1283;Helsingborg;Hotell och restauranger;2972
+2022;1283;Helsingborg;Information och kommunikation;2910
+2022;1283;Helsingborg;Fastighet;1601
+2022;1283;Helsingborg;Kreditinstitut och försäkringsbolag;1294
+2022;1283;Helsingborg;Energi och miljö;964
+2022;1283;Helsingborg;Uppgift saknas;827
+2022;1283;Helsingborg;Jordbruk, skogsbruk och fiske;570
+2023;1283;Helsingborg;Handel;13243
+2023;1283;Helsingborg;Företagstjänster;11167
+2023;1283;Helsingborg;Vård och omsorg;11135
+2023;1283;Helsingborg;Utbildning;7298
+2023;1283;Helsingborg;Tillverkning och utvinning;6086
+2023;1283;Helsingborg;Byggverksamhet;5216
+2023;1283;Helsingborg;Transport;4947
+2023;1283;Helsingborg;Offentlig förvaltning;4445
+2023;1283;Helsingborg;Personliga och kulturella tjänster;3153
+2023;1283;Helsingborg;Hotell och restauranger;3046
+2023;1283;Helsingborg;Information och kommunikation;2993
+2023;1283;Helsingborg;Fastighet;1629
+2023;1283;Helsingborg;Kreditinstitut och försäkringsbolag;1293
+2023;1283;Helsingborg;Energi och miljö;1048
+2023;1283;Helsingborg;Uppgift saknas;770
+2023;1283;Helsingborg;Jordbruk, skogsbruk och fiske;553
+2024;1283;Helsingborg;Handel;12901
+2024;1283;Helsingborg;Vård och omsorg;11383
+2024;1283;Helsingborg;Företagstjänster;11258
+2024;1283;Helsingborg;Utbildning;7345
+2024;1283;Helsingborg;Tillverkning och utvinning;6233
+2024;1283;Helsingborg;Transport;5461
+2024;1283;Helsingborg;Byggverksamhet;4953
+2024;1283;Helsingborg;Offentlig förvaltning;4843
+2024;1283;Helsingborg;Personliga och kulturella tjänster;3022
+2024;1283;Helsingborg;Hotell och restauranger;2870
+2024;1283;Helsingborg;Information och kommunikation;2808
+2024;1283;Helsingborg;Fastighet;1689
+2024;1283;Helsingborg;Kreditinstitut och försäkringsbolag;1391
+2024;1283;Helsingborg;Energi och miljö;1125
+2024;1283;Helsingborg;Jordbruk, skogsbruk och fiske;522
+2024;1283;Helsingborg;Uppgift saknas;100
+2025;1283;Helsingborg;Handel;12732
+2025;1283;Helsingborg;Vård och omsorg;11614
+2025;1283;Helsingborg;Företagstjänster;11367
+2025;1283;Helsingborg;Utbildning;7183
+2025;1283;Helsingborg;Tillverkning och utvinning;5917
+2025;1283;Helsingborg;Transport;5683
+2025;1283;Helsingborg;Offentlig förvaltning;5050
+2025;1283;Helsingborg;Byggverksamhet;4815
+2025;1283;Helsingborg;Personliga och kulturella tjänster;3086
+2025;1283;Helsingborg;Hotell och restauranger;3011
+2025;1283;Helsingborg;Information och kommunikation;2691
+2025;1283;Helsingborg;Fastighet;1639
+2025;1283;Helsingborg;Kreditinstitut och försäkringsbolag;1414
+2025;1283;Helsingborg;Energi och miljö;1104
+2025;1283;Helsingborg;Jordbruk, skogsbruk och fiske;536
+2025;1283;Helsingborg;Uppgift saknas;130
+2020;1480;Göteborg;Företagstjänster;62558
+2020;1480;Göteborg;Vård och omsorg;48205
+2020;1480;Göteborg;Tillverkning och utvinning;42658
+2020;1480;Göteborg;Handel;38458
+2020;1480;Göteborg;Utbildning;33528
+2020;1480;Göteborg;Offentlig förvaltning;24945
+2020;1480;Göteborg;Information och kommunikation;23965
+2020;1480;Göteborg;Byggverksamhet;18688
+2020;1480;Göteborg;Transport;18533
+2020;1480;Göteborg;Personliga och kulturella tjänster;14765
+2020;1480;Göteborg;Hotell och restauranger;13254
+2020;1480;Göteborg;Fastighet;7408
+2020;1480;Göteborg;Kreditinstitut och försäkringsbolag;5664
+2020;1480;Göteborg;Energi och miljö;3334
+2020;1480;Göteborg;Uppgift saknas;2308
+2020;1480;Göteborg;Jordbruk, skogsbruk och fiske;628
+2021;1480;Göteborg;Företagstjänster;66573
+2021;1480;Göteborg;Vård och omsorg;50429
+2021;1480;Göteborg;Tillverkning och utvinning;42702
+2021;1480;Göteborg;Handel;39191
+2021;1480;Göteborg;Utbildning;34378
+2021;1480;Göteborg;Information och kommunikation;26109
+2021;1480;Göteborg;Offentlig förvaltning;25169
+2021;1480;Göteborg;Transport;19445
+2021;1480;Göteborg;Byggverksamhet;19024
+2021;1480;Göteborg;Personliga och kulturella tjänster;16350
+2021;1480;Göteborg;Hotell och restauranger;14836
+2021;1480;Göteborg;Fastighet;7365
+2021;1480;Göteborg;Kreditinstitut och försäkringsbolag;5729
+2021;1480;Göteborg;Energi och miljö;3374
+2021;1480;Göteborg;Uppgift saknas;2733
+2021;1480;Göteborg;Jordbruk, skogsbruk och fiske;634
+2022;1480;Göteborg;Företagstjänster;71842
+2022;1480;Göteborg;Vård och omsorg;50139
+2022;1480;Göteborg;Tillverkning och utvinning;43763
+2022;1480;Göteborg;Handel;40018
+2022;1480;Göteborg;Utbildning;34572
+2022;1480;Göteborg;Information och kommunikation;27668
+2022;1480;Göteborg;Offentlig förvaltning;26445
+2022;1480;Göteborg;Byggverksamhet;19640
+2022;1480;Göteborg;Transport;19369
+2022;1480;Göteborg;Personliga och kulturella tjänster;17159
+2022;1480;Göteborg;Hotell och restauranger;17088
+2022;1480;Göteborg;Fastighet;7481
+2022;1480;Göteborg;Kreditinstitut och försäkringsbolag;6077
+2022;1480;Göteborg;Energi och miljö;3579
+2022;1480;Göteborg;Uppgift saknas;2819
+2022;1480;Göteborg;Jordbruk, skogsbruk och fiske;599
+2023;1480;Göteborg;Företagstjänster;71460
+2023;1480;Göteborg;Vård och omsorg;51154
+2023;1480;Göteborg;Tillverkning och utvinning;43463
+2023;1480;Göteborg;Handel;41910
+2023;1480;Göteborg;Utbildning;34896
+2023;1480;Göteborg;Information och kommunikation;28527
+2023;1480;Göteborg;Offentlig förvaltning;28386
+2023;1480;Göteborg;Transport;20014
+2023;1480;Göteborg;Byggverksamhet;18936
+2023;1480;Göteborg;Hotell och restauranger;17854
+2023;1480;Göteborg;Personliga och kulturella tjänster;17550
+2023;1480;Göteborg;Fastighet;7566
+2023;1480;Göteborg;Kreditinstitut och försäkringsbolag;6338
+2023;1480;Göteborg;Energi och miljö;3818
+2023;1480;Göteborg;Uppgift saknas;2959
+2023;1480;Göteborg;Jordbruk, skogsbruk och fiske;571
+2024;1480;Göteborg;Företagstjänster;72793
+2024;1480;Göteborg;Vård och omsorg;50684
+2024;1480;Göteborg;Tillverkning och utvinning;43389
+2024;1480;Göteborg;Handel;41345
+2024;1480;Göteborg;Utbildning;35338
+2024;1480;Göteborg;Offentlig förvaltning;28211
+2024;1480;Göteborg;Information och kommunikation;27410
+2024;1480;Göteborg;Transport;20301
+2024;1480;Göteborg;Byggverksamhet;18040
+2024;1480;Göteborg;Hotell och restauranger;17663
+2024;1480;Göteborg;Personliga och kulturella tjänster;17627
+2024;1480;Göteborg;Fastighet;7236
+2024;1480;Göteborg;Kreditinstitut och försäkringsbolag;6423
+2024;1480;Göteborg;Energi och miljö;4022
+2024;1480;Göteborg;Uppgift saknas;735
+2024;1480;Göteborg;Jordbruk, skogsbruk och fiske;593
+2025;1480;Göteborg;Företagstjänster;71638
+2025;1480;Göteborg;Vård och omsorg;51608
+2025;1480;Göteborg;Handel;41717
+2025;1480;Göteborg;Tillverkning och utvinning;40738
+2025;1480;Göteborg;Utbildning;36102
+2025;1480;Göteborg;Offentlig förvaltning;29156
+2025;1480;Göteborg;Information och kommunikation;27742
+2025;1480;Göteborg;Transport;20399
+2025;1480;Göteborg;Hotell och restauranger;18420
+2025;1480;Göteborg;Byggverksamhet;18104
+2025;1480;Göteborg;Personliga och kulturella tjänster;17758
+2025;1480;Göteborg;Fastighet;7283
+2025;1480;Göteborg;Kreditinstitut och försäkringsbolag;6441
+2025;1480;Göteborg;Energi och miljö;4157
+2025;1480;Göteborg;Uppgift saknas;786
+2025;1480;Göteborg;Jordbruk, skogsbruk och fiske;612
+2020;1880;Örebro;Vård och omsorg;16375
+2020;1880;Örebro;Handel;10204
+2020;1880;Örebro;Utbildning;9550
+2020;1880;Örebro;Företagstjänster;9022
+2020;1880;Örebro;Offentlig förvaltning;8705
+2020;1880;Örebro;Tillverkning och utvinning;5951
+2020;1880;Örebro;Byggverksamhet;5859
+2020;1880;Örebro;Transport;4182
+2020;1880;Örebro;Personliga och kulturella tjänster;3734
+2020;1880;Örebro;Information och kommunikation;2572
+2020;1880;Örebro;Hotell och restauranger;2563
+2020;1880;Örebro;Fastighet;1699
+2020;1880;Örebro;Jordbruk, skogsbruk och fiske;887
+2020;1880;Örebro;Kreditinstitut och försäkringsbolag;878
+2020;1880;Örebro;Energi och miljö;478
+2020;1880;Örebro;Uppgift saknas;436
+2021;1880;Örebro;Vård och omsorg;16463
+2021;1880;Örebro;Handel;10563
+2021;1880;Örebro;Utbildning;9686
+2021;1880;Örebro;Företagstjänster;9658
+2021;1880;Örebro;Offentlig förvaltning;8952
+2021;1880;Örebro;Tillverkning och utvinning;6141
+2021;1880;Örebro;Byggverksamhet;6025
+2021;1880;Örebro;Transport;4351
+2021;1880;Örebro;Personliga och kulturella tjänster;3816
+2021;1880;Örebro;Hotell och restauranger;2783
+2021;1880;Örebro;Information och kommunikation;2653
+2021;1880;Örebro;Fastighet;1624
+2021;1880;Örebro;Kreditinstitut och försäkringsbolag;958
+2021;1880;Örebro;Jordbruk, skogsbruk och fiske;864
+2021;1880;Örebro;Energi och miljö;556
+2021;1880;Örebro;Uppgift saknas;431
+2022;1880;Örebro;Vård och omsorg;17386
+2022;1880;Örebro;Handel;11104
+2022;1880;Örebro;Företagstjänster;10196
+2022;1880;Örebro;Utbildning;9578
+2022;1880;Örebro;Offentlig förvaltning;8678
+2022;1880;Örebro;Tillverkning och utvinning;6268
+2022;1880;Örebro;Byggverksamhet;6202
+2022;1880;Örebro;Transport;4373
+2022;1880;Örebro;Personliga och kulturella tjänster;3971
+2022;1880;Örebro;Hotell och restauranger;2904
+2022;1880;Örebro;Information och kommunikation;2815
+2022;1880;Örebro;Fastighet;1621
+2022;1880;Örebro;Kreditinstitut och försäkringsbolag;928
+2022;1880;Örebro;Jordbruk, skogsbruk och fiske;839
+2022;1880;Örebro;Energi och miljö;532
+2022;1880;Örebro;Uppgift saknas;485
+2023;1880;Örebro;Vård och omsorg;18021
+2023;1880;Örebro;Handel;11210
+2023;1880;Örebro;Företagstjänster;10366
+2023;1880;Örebro;Utbildning;9652
+2023;1880;Örebro;Offentlig förvaltning;8913
+2023;1880;Örebro;Tillverkning och utvinning;6327
+2023;1880;Örebro;Byggverksamhet;6155
+2023;1880;Örebro;Transport;4214
+2023;1880;Örebro;Personliga och kulturella tjänster;3798
+2023;1880;Örebro;Hotell och restauranger;2955
+2023;1880;Örebro;Information och kommunikation;2912
+2023;1880;Örebro;Fastighet;1560
+2023;1880;Örebro;Kreditinstitut och försäkringsbolag;977
+2023;1880;Örebro;Jordbruk, skogsbruk och fiske;827
+2023;1880;Örebro;Energi och miljö;570
+2023;1880;Örebro;Uppgift saknas;388
+2024;1880;Örebro;Vård och omsorg;17998
+2024;1880;Örebro;Handel;11175
+2024;1880;Örebro;Företagstjänster;10161
+2024;1880;Örebro;Utbildning;9668
+2024;1880;Örebro;Offentlig förvaltning;9260
+2024;1880;Örebro;Tillverkning och utvinning;6353
+2024;1880;Örebro;Byggverksamhet;6018
+2024;1880;Örebro;Transport;4214
+2024;1880;Örebro;Personliga och kulturella tjänster;3839
+2024;1880;Örebro;Hotell och restauranger;2853
+2024;1880;Örebro;Information och kommunikation;2759
+2024;1880;Örebro;Fastighet;1641
+2024;1880;Örebro;Kreditinstitut och försäkringsbolag;1029
+2024;1880;Örebro;Jordbruk, skogsbruk och fiske;815
+2024;1880;Örebro;Energi och miljö;554
+2024;1880;Örebro;Uppgift saknas;153
+2025;1880;Örebro;Vård och omsorg;18182
+2025;1880;Örebro;Handel;10948
+2025;1880;Örebro;Företagstjänster;10135
+2025;1880;Örebro;Offentlig förvaltning;9454
+2025;1880;Örebro;Utbildning;9325
+2025;1880;Örebro;Tillverkning och utvinning;6303
+2025;1880;Örebro;Byggverksamhet;5875
+2025;1880;Örebro;Transport;4333
+2025;1880;Örebro;Personliga och kulturella tjänster;3627
+2025;1880;Örebro;Hotell och restauranger;3087
+2025;1880;Örebro;Information och kommunikation;2671
+2025;1880;Örebro;Fastighet;1626
+2025;1880;Örebro;Kreditinstitut och försäkringsbolag;1008
+2025;1880;Örebro;Jordbruk, skogsbruk och fiske;812
+2025;1880;Örebro;Energi och miljö;581
+2025;1880;Örebro;Uppgift saknas;147
+2020;1980;Västerås;Vård och omsorg;13433
+2020;1980;Västerås;Företagstjänster;11765
+2020;1980;Västerås;Handel;9312
+2020;1980;Västerås;Tillverkning och utvinning;9303
+2020;1980;Västerås;Utbildning;8096
+2020;1980;Västerås;Byggverksamhet;5337
+2020;1980;Västerås;Offentlig förvaltning;4074
+2020;1980;Västerås;Transport;3470
+2020;1980;Västerås;Personliga och kulturella tjänster;2752
+2020;1980;Västerås;Hotell och restauranger;2286
+2020;1980;Västerås;Information och kommunikation;1745
+2020;1980;Västerås;Fastighet;1337
+2020;1980;Västerås;Energi och miljö;1057
+2020;1980;Västerås;Kreditinstitut och försäkringsbolag;754
+2020;1980;Västerås;Jordbruk, skogsbruk och fiske;552
+2020;1980;Västerås;Uppgift saknas;444
+2021;1980;Västerås;Vård och omsorg;13629
+2021;1980;Västerås;Företagstjänster;12378
+2021;1980;Västerås;Tillverkning och utvinning;9684
+2021;1980;Västerås;Handel;9402
+2021;1980;Västerås;Utbildning;8469
+2021;1980;Västerås;Byggverksamhet;5552
+2021;1980;Västerås;Offentlig förvaltning;4234
+2021;1980;Västerås;Transport;3550
+2021;1980;Västerås;Personliga och kulturella tjänster;2888
+2021;1980;Västerås;Hotell och restauranger;2659
+2021;1980;Västerås;Information och kommunikation;1685
+2021;1980;Västerås;Fastighet;1369
+2021;1980;Västerås;Energi och miljö;1062
+2021;1980;Västerås;Kreditinstitut och försäkringsbolag;725
+2021;1980;Västerås;Jordbruk, skogsbruk och fiske;542
+2021;1980;Västerås;Uppgift saknas;461
+2022;1980;Västerås;Vård och omsorg;13816
+2022;1980;Västerås;Företagstjänster;13023
+2022;1980;Västerås;Tillverkning och utvinning;10178
+2022;1980;Västerås;Handel;9693
+2022;1980;Västerås;Utbildning;8466
+2022;1980;Västerås;Byggverksamhet;5760
+2022;1980;Västerås;Offentlig förvaltning;4318
+2022;1980;Västerås;Transport;3470
+2022;1980;Västerås;Hotell och restauranger;3012
+2022;1980;Västerås;Personliga och kulturella tjänster;2869
+2022;1980;Västerås;Information och kommunikation;1766
+2022;1980;Västerås;Fastighet;1368
+2022;1980;Västerås;Energi och miljö;1062
+2022;1980;Västerås;Kreditinstitut och försäkringsbolag;760
+2022;1980;Västerås;Jordbruk, skogsbruk och fiske;564
+2022;1980;Västerås;Uppgift saknas;491
+2023;1980;Västerås;Vård och omsorg;13728
+2023;1980;Västerås;Företagstjänster;13019
+2023;1980;Västerås;Tillverkning och utvinning;10658
+2023;1980;Västerås;Handel;9656
+2023;1980;Västerås;Utbildning;8538
+2023;1980;Västerås;Byggverksamhet;5663
+2023;1980;Västerås;Offentlig förvaltning;4362
+2023;1980;Västerås;Transport;3508
+2023;1980;Västerås;Personliga och kulturella tjänster;2944
+2023;1980;Västerås;Hotell och restauranger;2635
+2023;1980;Västerås;Information och kommunikation;1824
+2023;1980;Västerås;Fastighet;1328
+2023;1980;Västerås;Energi och miljö;1195
+2023;1980;Västerås;Kreditinstitut och försäkringsbolag;798
+2023;1980;Västerås;Uppgift saknas;778
+2023;1980;Västerås;Jordbruk, skogsbruk och fiske;557
+2024;1980;Västerås;Vård och omsorg;13787
+2024;1980;Västerås;Företagstjänster;12854
+2024;1980;Västerås;Tillverkning och utvinning;11199
+2024;1980;Västerås;Handel;9765
+2024;1980;Västerås;Utbildning;8626
+2024;1980;Västerås;Byggverksamhet;5543
+2024;1980;Västerås;Offentlig förvaltning;4367
+2024;1980;Västerås;Transport;3442
+2024;1980;Västerås;Hotell och restauranger;3206
+2024;1980;Västerås;Personliga och kulturella tjänster;2769
+2024;1980;Västerås;Information och kommunikation;1962
+2024;1980;Västerås;Fastighet;1581
+2024;1980;Västerås;Energi och miljö;1303
+2024;1980;Västerås;Kreditinstitut och försäkringsbolag;811
+2024;1980;Västerås;Jordbruk, skogsbruk och fiske;616
+2024;1980;Västerås;Uppgift saknas;104
+2025;1980;Västerås;Vård och omsorg;13613
+2025;1980;Västerås;Företagstjänster;12328
+2025;1980;Västerås;Tillverkning och utvinning;10889
+2025;1980;Västerås;Handel;9589
+2025;1980;Västerås;Utbildning;8435
+2025;1980;Västerås;Byggverksamhet;5693
+2025;1980;Västerås;Offentlig förvaltning;4534
+2025;1980;Västerås;Transport;3373
+2025;1980;Västerås;Hotell och restauranger;3318
+2025;1980;Västerås;Personliga och kulturella tjänster;2804
+2025;1980;Västerås;Information och kommunikation;1847
+2025;1980;Västerås;Fastighet;1616
+2025;1980;Västerås;Energi och miljö;1382
+2025;1980;Västerås;Kreditinstitut och försäkringsbolag;823
+2025;1980;Västerås;Jordbruk, skogsbruk och fiske;560
+2025;1980;Västerås;Uppgift saknas;120
+2020;2480;Umeå;Vård och omsorg;15069
+2020;2480;Umeå;Utbildning;9908
+2020;2480;Umeå;Företagstjänster;7158
+2020;2480;Umeå;Handel;6482
+2020;2480;Umeå;Tillverkning och utvinning;5150
+2020;2480;Umeå;Byggverksamhet;4667
+2020;2480;Umeå;Offentlig förvaltning;4391
+2020;2480;Umeå;Personliga och kulturella tjänster;3187
+2020;2480;Umeå;Transport;2936
+2020;2480;Umeå;Information och kommunikation;2592
+2020;2480;Umeå;Hotell och restauranger;2025
+2020;2480;Umeå;Fastighet;1224
+2020;2480;Umeå;Energi och miljö;1086
+2020;2480;Umeå;Kreditinstitut och försäkringsbolag;1083
+2020;2480;Umeå;Jordbruk, skogsbruk och fiske;921
+2020;2480;Umeå;Uppgift saknas;648
+2021;2480;Umeå;Vård och omsorg;15185
+2021;2480;Umeå;Utbildning;9987
+2021;2480;Umeå;Företagstjänster;7645
+2021;2480;Umeå;Handel;6522
+2021;2480;Umeå;Tillverkning och utvinning;5662
+2021;2480;Umeå;Byggverksamhet;4659
+2021;2480;Umeå;Offentlig förvaltning;4644
+2021;2480;Umeå;Personliga och kulturella tjänster;3197
+2021;2480;Umeå;Transport;3013
+2021;2480;Umeå;Information och kommunikation;2642
+2021;2480;Umeå;Hotell och restauranger;2344
+2021;2480;Umeå;Fastighet;1231
+2021;2480;Umeå;Energi och miljö;1150
+2021;2480;Umeå;Kreditinstitut och försäkringsbolag;1118
+2021;2480;Umeå;Jordbruk, skogsbruk och fiske;948
+2021;2480;Umeå;Uppgift saknas;587
+2022;2480;Umeå;Vård och omsorg;15339
+2022;2480;Umeå;Utbildning;10374
+2022;2480;Umeå;Företagstjänster;8162
+2022;2480;Umeå;Handel;6915
+2022;2480;Umeå;Tillverkning och utvinning;5531
+2022;2480;Umeå;Byggverksamhet;4951
+2022;2480;Umeå;Offentlig förvaltning;4880
+2022;2480;Umeå;Personliga och kulturella tjänster;3158
+2022;2480;Umeå;Transport;2840
+2022;2480;Umeå;Information och kommunikation;2797
+2022;2480;Umeå;Hotell och restauranger;2620
+2022;2480;Umeå;Fastighet;1281
+2022;2480;Umeå;Kreditinstitut och försäkringsbolag;1158
+2022;2480;Umeå;Energi och miljö;1132
+2022;2480;Umeå;Jordbruk, skogsbruk och fiske;923
+2022;2480;Umeå;Uppgift saknas;492
+2023;2480;Umeå;Vård och omsorg;15243
+2023;2480;Umeå;Utbildning;10730
+2023;2480;Umeå;Företagstjänster;7989
+2023;2480;Umeå;Handel;6834
+2023;2480;Umeå;Tillverkning och utvinning;5540
+2023;2480;Umeå;Offentlig förvaltning;5121
+2023;2480;Umeå;Byggverksamhet;5072
+2023;2480;Umeå;Personliga och kulturella tjänster;3212
+2023;2480;Umeå;Information och kommunikation;2951
+2023;2480;Umeå;Transport;2922
+2023;2480;Umeå;Hotell och restauranger;2542
+2023;2480;Umeå;Kreditinstitut och försäkringsbolag;1348
+2023;2480;Umeå;Fastighet;1281
+2023;2480;Umeå;Energi och miljö;1209
+2023;2480;Umeå;Jordbruk, skogsbruk och fiske;902
+2023;2480;Umeå;Uppgift saknas;546
+2024;2480;Umeå;Vård och omsorg;15328
+2024;2480;Umeå;Utbildning;10727
+2024;2480;Umeå;Företagstjänster;7759
+2024;2480;Umeå;Handel;6837
+2024;2480;Umeå;Tillverkning och utvinning;5599
+2024;2480;Umeå;Offentlig förvaltning;5460
+2024;2480;Umeå;Byggverksamhet;5137
+2024;2480;Umeå;Personliga och kulturella tjänster;3115
+2024;2480;Umeå;Transport;2986
+2024;2480;Umeå;Information och kommunikation;2833
+2024;2480;Umeå;Hotell och restauranger;2512
+2024;2480;Umeå;Kreditinstitut och försäkringsbolag;1465
+2024;2480;Umeå;Energi och miljö;1311
+2024;2480;Umeå;Fastighet;1287
+2024;2480;Umeå;Jordbruk, skogsbruk och fiske;902
+2024;2480;Umeå;Uppgift saknas;117
+2025;2480;Umeå;Vård och omsorg;15074
+2025;2480;Umeå;Utbildning;10236
+2025;2480;Umeå;Företagstjänster;7885
+2025;2480;Umeå;Handel;6900
+2025;2480;Umeå;Offentlig förvaltning;5612
+2025;2480;Umeå;Tillverkning och utvinning;5483
+2025;2480;Umeå;Byggverksamhet;5025
+2025;2480;Umeå;Personliga och kulturella tjänster;3271
+2025;2480;Umeå;Transport;2946
+2025;2480;Umeå;Information och kommunikation;2838
+2025;2480;Umeå;Hotell och restauranger;2554
+2025;2480;Umeå;Kreditinstitut och försäkringsbolag;1507
+2025;2480;Umeå;Fastighet;1376
+2025;2480;Umeå;Energi och miljö;1317
+2025;2480;Umeå;Jordbruk, skogsbruk och fiske;920
+2025;2480;Umeå;Uppgift saknas;101

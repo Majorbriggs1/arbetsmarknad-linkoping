@@ -1,0 +1,845 @@
+﻿region_kod;region_namn;yrkesomrade;ssyk_kod;yrke_namn;delyrke_inriktning;jobbmojligheter_nulage;rekryteringslage;prognos_5_ar;barometer_omgang
+0000;Riket;Administration, ekonomi, juridik;2122;Statistiker;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;2164;Lantmätare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;2411;Revisorer m.fl.;;stora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;2412;Controller;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;2413;Finansanalytiker och investeringsrådgivare m.fl., Traders och fondförvaltare, Mäklare inom finans;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;2415;Nationalekonomer och makroanalytiker m.fl.;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;2419;Övriga ekonomer;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;2419;Övriga ekonomer;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;2421;Lednings- och organisationsutvecklare;;medelstora;;öka;2026-2
+0000;Riket;Administration, ekonomi, juridik;2422;Planerare och utredare m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;2423;Personal- och HR-specialister;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;2432;Informatörer, kommunikatörer och PR-specialister;;små;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;2611;Advokater, Domare, Åklagare, Affärs- och företagsjurister, Förvaltnings- och organisationsjurister, Övriga jurister;;medelstora;;öka;2026-2
+0000;Riket;Administration, ekonomi, juridik;2623;Arkeologer och specialister inom humaniora m.m.;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;3312;Banktjänstemän;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;3313;Redovisningsekonomer;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;3314;Skadereglerare och värderare;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;3321;Försäkringssäljare och försäkringsrådgivare;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;3333;Arbetsförmedlare;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;3341;Gruppledare för kontorspersonal;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;3342;Domstols- och juristsekreterare m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;3343;Chefssekreterare och VD-assistenter m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;3352;Skattehandläggare;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;3353;Socialförsäkringshandläggare;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;3359;Övriga handläggare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;4111;Ekonomiassistenter m.fl.;;små;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;4112;Löne- och personaladministratörer;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;4113;Backofficepersonal m.fl.;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;4116;Skolassistenter m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;4117;Medicinska sekreterare, vårdadministratörer m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;4119;Övriga kontorsassistenter och sekreterare;;små;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;4212;Inkasserare och pantlånare m.fl.;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;4222;Kundtjänstpersonal;;små;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;4223;Telefonister;;;;;2026-2
+0000;Riket;Administration, ekonomi, juridik;4225;Kontorsreceptionister;;små;;vara oförändrad;2026-2
+0000;Riket;Administration, ekonomi, juridik;4410;Arkiv- och biblioteksassistenter m.fl.;;;;;2026-2
+0000;Riket;Bygg och anläggning;2142;Civilingenjörsyrken inom bygg och anläggning;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Bygg och anläggning;3112;Ingenjörer och tekniker inom bygg och anläggning;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Bygg och anläggning;3121;Arbetsledare inom bygg, anläggning och gruva;;;;;2026-2
+0000;Riket;Bygg och anläggning;7111;Träarbetare, snickare m.fl.;;;;;2026-2
+0000;Riket;Bygg och anläggning;7111;Träarbetare, snickare m.fl.;;stora;;öka;2026-2
+0000;Riket;Bygg och anläggning;7112;Murare m.fl.;;;;;2026-2
+0000;Riket;Bygg och anläggning;7112;Murare m.fl.;;stora;;öka;2026-2
+0000;Riket;Bygg och anläggning;7113;Betongarbetare;;;;;2026-2
+0000;Riket;Bygg och anläggning;7113;Betongarbetare;;stora;;öka;2026-2
+0000;Riket;Bygg och anläggning;7114;Anläggningsarbetare;;stora;;öka;2026-2
+0000;Riket;Bygg och anläggning;7114;Anläggningsarbetare;;;;;2026-2
+0000;Riket;Bygg och anläggning;7115;Anläggningsdykare;;;;;2026-2
+0000;Riket;Bygg och anläggning;7116;Ställningsbyggare;;;;;2026-2
+0000;Riket;Bygg och anläggning;7116;Ställningsbyggare;;stora;;öka;2026-2
+0000;Riket;Bygg och anläggning;7119;Övriga byggnads- och anläggningsarbetare;;;;;2026-2
+0000;Riket;Bygg och anläggning;7121;Takmontörer;;stora;;öka;2026-2
+0000;Riket;Bygg och anläggning;7121;Takmontörer;;;;;2026-2
+0000;Riket;Bygg och anläggning;7122;Golvläggare;;medelstora;;öka;2026-2
+0000;Riket;Bygg och anläggning;7122;Golvläggare;;;;;2026-2
+0000;Riket;Bygg och anläggning;7123;Isoleringsmontörer;;stora;;öka;2026-2
+0000;Riket;Bygg och anläggning;7123;Isoleringsmontörer;;;;;2026-2
+0000;Riket;Bygg och anläggning;7125;VVS-montörer m.fl.;;stora;;öka;2026-2
+0000;Riket;Bygg och anläggning;7125;VVS-montörer m.fl.;;;;;2026-2
+0000;Riket;Bygg och anläggning;7126;Kyl- och värmepumpstekniker m.fl.;;;;;2026-2
+0000;Riket;Bygg och anläggning;7131;Målare;;stora;;öka;2026-2
+0000;Riket;Bygg och anläggning;7131;Målare;;;;;2026-2
+0000;Riket;Bygg och anläggning;7213;Byggnads- och ventilationsplåtslagare;;stora;;vara oförändrad;2026-2
+0000;Riket;Bygg och anläggning;7213;Byggnads- och ventilationsplåtslagare;;;;;2026-2
+0000;Riket;Bygg och anläggning;8111;Gruv- och stenbrottsarbetare;;;;;2026-2
+0000;Riket;Bygg och anläggning;8111;Gruv- och stenbrottsarbetare;;stora;;vara oförändrad;2026-2
+0000;Riket;Bygg och anläggning;8113;Brunnsborrare m.fl.;;;;;2026-2
+0000;Riket;Bygg och anläggning;8342;Anläggningsmaskinförare m.fl.;;stora;;vara oförändrad;2026-2
+0000;Riket;Bygg och anläggning;8342;Anläggningsmaskinförare m.fl.;;;;;2026-2
+0000;Riket;Bygg och anläggning;8343;Kranförare m.fl.;;;;;2026-2
+0000;Riket;Bygg och anläggning;9310;Grovarbetare inom bygg och anläggning;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1111;Politiker;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1112;General-, landstings- och kommundirektörer m.fl.;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1113;Chefstjänstemän i intresseorganisationer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1120;Verkställande direktörer m.fl.;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1210;Ekonomi- och finanschefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1220;Personal- och HR-chefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1230;Förvaltnings- och planeringschefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1240;Informations-, kommunikations- och PR-chefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1250;Försäljnings- och marknadschefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1290;Övriga administrations- och servicechefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1310;IT-chefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1320;Inköps-, logistik- och transportchefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1330;Forsknings- och utvecklingschefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1340;Chefer inom arkitekt- och ingenjörsverksamhet;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1350;Fastighets- och förvaltningschefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1360;Driftchefer inom bygg, anläggning och gruva;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1370;Produktionschefer inom tillverkning;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1380;Förvaltare inom skogsbruk och lantbruk m.fl.;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1410;Chefer inom grund- och gymnasieskola samt vuxenutbildning;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1420;Chefer inom förskoleverksamhet;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1490;Övriga chefer inom utbildning;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1510;Chefer inom hälso- och sjukvård;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1520;Chefer inom socialt och kurativt arbete;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1530;Chefer inom äldreomsorg;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1540;Chefer och ledare inom trossamfund;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1590;Övriga chefer inom samhällsservice;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1610;Chefer inom bank, finans och försäkring;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1710;Hotell- och konferenschefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1720;Restaurang- och kökschefer;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1730;Chefer inom handel;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1740;Chefer inom friskvård, sport och fritid;;;;;2026-2
+0000;Riket;Chefer och verksamhetsledare;1790;Övriga chefer inom övrig servicenäring;;;;;2026-2
+0000;Riket;Data/IT;2511;Systemanalytiker och IT-arkitekter m.fl.;;stora;;vara oförändrad;2026-2
+0000;Riket;Data/IT;2512;Mjukvaru- och systemutvecklare m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Data/IT;2513;Utvecklare inom spel och digitala media;;;;;2026-2
+0000;Riket;Data/IT;2514;Systemtestare och testledare;;;;;2026-2
+0000;Riket;Data/IT;2515;Systemförvaltare m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Data/IT;2516;IT-säkerhetsspecialister;;stora;;vara oförändrad;2026-2
+0000;Riket;Data/IT;2519;Övriga IT-specialister;;;;;2026-2
+0000;Riket;Data/IT;2519;Övriga IT-specialister;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Data/IT;3511;Drifttekniker, IT;;små;;vara oförändrad;2026-2
+0000;Riket;Data/IT;3512;Supporttekniker, IT;;små;;vara oförändrad;2026-2
+0000;Riket;Data/IT;3513;Systemadministratörer;;små;;vara oförändrad;2026-2
+0000;Riket;Data/IT;3514;Nätverks- och systemtekniker m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Data/IT;3515;Webbmaster och webbadministratörer;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;2431;Marknadsanalytiker och marknadsförare m.fl.;;små;;vara oförändrad;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;3322;Företagssäljare;;stora;;vara oförändrad;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;3323;Inköpare och upphandlare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;3324;Ordersamordnare m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;3331;Speditörer och transportmäklare;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;3332;Evenemangs- och reseproducenter m.fl.;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;3334;Fastighetsmäklare;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;3339;Övriga förmedlare;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;4114;Marknads- och försäljningsassistenter;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;4115;Inköps- och orderassistenter;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;4221;Resesäljare och trafikassistenter m.fl.;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;4226;Marknadsundersökare och intervjuare;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5113;Guider och reseledare;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5221;Säljande butikschefer och avdelningschefer i butik;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5222;Butikssäljare, dagligvaror;;små;;vara oförändrad;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5223;Butikssäljare, fackhandel;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5223;Butikssäljare, fackhandel;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5224;Optikerassistenter;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5225;Bensinstationspersonal;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5226;Uthyrare;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5227;Apotekstekniker;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5230;Kassapersonal m.fl.;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5241;Eventsäljare och butiksdemonstratörer m.fl.;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;5242;Telefonförsäljare m.fl.;;;;;2026-2
+0000;Riket;Försäljning, inköp, marknadsföring;9520;Torg- och marknadsförsäljare m.fl.;;;;;2026-2
+0000;Riket;Hantverk;7124;Glastekniker;;;;;2026-2
+0000;Riket;Hantverk;7221;Smeder;;;;;2026-2
+0000;Riket;Hantverk;7311;Finmekaniker;;;;;2026-2
+0000;Riket;Hantverk;7312;Guld- och silversmeder;;;;;2026-2
+0000;Riket;Hantverk;7319;Musikinstrumentmakare och övriga konsthantverkare;;;;;2026-2
+0000;Riket;Hantverk;7521;Manuella ytbehandlare, trä;;;;;2026-2
+0000;Riket;Hantverk;7522;Fin-, inrednings- och möbelsnickare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Hantverk;7531;Skräddare och ateljésömmerskor m.fl.;;;;;2026-2
+0000;Riket;Hantverk;7532;Sömmare;;;;;2026-2
+0000;Riket;Hantverk;7533;Tapetserare;;;;;2026-2
+0000;Riket;Hantverk;7534;Läderhantverkare och skomakare;;;;;2026-2
+0000;Riket;Hantverk;7612;Bagare och konditorer;;stora;;vara oförändrad;2026-2
+0000;Riket;Hotell, restaurang, storhushåll;3451;Köksmästare och souschefer;;stora;;öka;2026-2
+0000;Riket;Hotell, restaurang, storhushåll;3452;Storhushållsföreståndare;;;;;2026-2
+0000;Riket;Hotell, restaurang, storhushåll;4211;Croupierer och oddssättare m.fl.;;;;;2026-2
+0000;Riket;Hotell, restaurang, storhushåll;4224;Hotellreceptionister m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Hotell, restaurang, storhushåll;5120;Kockar och kallskänkor;;stora;;öka;2026-2
+0000;Riket;Hotell, restaurang, storhushåll;5131;Hovmästare och servitörer;;stora;;öka;2026-2
+0000;Riket;Hotell, restaurang, storhushåll;5132;Bartendrar;;medelstora;;öka;2026-2
+0000;Riket;Hotell, restaurang, storhushåll;9411;Pizzabagare m.fl.;;;;;2026-2
+0000;Riket;Hotell, restaurang, storhushåll;9412;Restaurang- och köksbiträden m.fl.;;stora;;öka;2026-2
+0000;Riket;Hotell, restaurang, storhushåll;9413;Kafé- och konditoribiträden;;små;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2211;Specialistläkare;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2212;ST-läkare;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2213;AT-läkare;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;2219;Övriga läkare;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2221;Grundutbildade sjuksköterskor;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2222;Barnmorskor;;stora;;vara oförändrad;2026-2
+0000;Riket;Hälso- och sjukvård;2223;Anestesisjuksköterskor;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2224;Distriktssköterskor;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2225;Psykiatrisjuksköterskor;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2226;Ambulanssjuksköterskor m.fl., Intensivvårdssjuksköterskor;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2227;Geriatriksjuksköterskor;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2231;Operationssjuksköterskor;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2232;Barnsjuksköterskor;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Hälso- och sjukvård;2233;Skolsköterskor;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Hälso- och sjukvård;2234;Företagssköterskor;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;2235;Röntgensjuksköterskor;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2239;Övriga specialistsjuksköterskor;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;2241;Psykologer;;medelstora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2242;Psykoterapeuter;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;2250;Veterinärer;;stora;;vara oförändrad;2026-2
+0000;Riket;Hälso- och sjukvård;2260;Tandläkare;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2271;Kiropraktorer och naprapater m.fl.;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;2272;Fysioterapeuter och sjukgymnaster;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2273;Arbetsterapeuter;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2281;Apotekare;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2282;Dietister;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;2283;Audionomer och logopeder;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;2283;Audionomer och logopeder;;medelstora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2284;Optiker;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;2289;Övriga specialister inom hälso- och sjukvård;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;3213;Receptarier;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;3230;Terapeuter inom alternativmedicin;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;3240;Djursjukskötare m.fl.;;stora;;vara oförändrad;2026-2
+0000;Riket;Hälso- och sjukvård;3250;Tandhygienister;;stora;;vara oförändrad;2026-2
+0000;Riket;Hälso- och sjukvård;5321;Undersköterskor, hemtjänst, hemsjukvård, äldreboende och habilitering;;stora;;vara oförändrad;2026-2
+0000;Riket;Hälso- och sjukvård;5323;Undersköterskor, vård- och specialavdelning och mottagning;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Hälso- och sjukvård;5325;Barnsköterskor;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;5326;Ambulanssjukvårdare;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;5330;Vårdbiträden;;små;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;5341;Skötare;;stora;;öka;2026-2
+0000;Riket;Hälso- och sjukvård;5349;Övrig vård- och omsorgspersonal;;;;;2026-2
+0000;Riket;Hälso- och sjukvård;5350;Tandsköterskor;;stora;;öka;2026-2
+0000;Riket;Industriell tillverkning;3122;Arbetsledare inom tillverkning;;;;;2026-2
+0000;Riket;Industriell tillverkning;7132;Lackerare och industrimålare;;stora;;öka;2026-2
+0000;Riket;Industriell tillverkning;7211;Gjutare;;;;;2026-2
+0000;Riket;Industriell tillverkning;7212;Svetsare och gasskärare;;stora;;vara oförändrad;2026-2
+0000;Riket;Industriell tillverkning;7214;Tunnplåtslagare;;stora;;vara oförändrad;2026-2
+0000;Riket;Industriell tillverkning;7215;Stålkonstruktionsmontörer och grovplåtsslagare;;;;;2026-2
+0000;Riket;Industriell tillverkning;7222;Verktygsmakare;;;;;2026-2
+0000;Riket;Industriell tillverkning;7223;Maskinställare och maskinoperatörer, metallarbete;;stora;;minska;2026-2
+0000;Riket;Industriell tillverkning;7224;Slipare m.fl.;;;;;2026-2
+0000;Riket;Industriell tillverkning;7321;Prepresstekniker;;;;;2026-2
+0000;Riket;Industriell tillverkning;7322;Tryckare;;;;;2026-2
+0000;Riket;Industriell tillverkning;7323;Bokbindare m.fl.;;;;;2026-2
+0000;Riket;Industriell tillverkning;7523;Maskinsnickare och maskinoperatörer, träindustri;;små;;vara oförändrad;2026-2
+0000;Riket;Industriell tillverkning;7611;Slaktare och styckare m.fl.;;stora;;vara oförändrad;2026-2
+0000;Riket;Industriell tillverkning;7611;Slaktare och styckare m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Industriell tillverkning;7613;Provsmakare och kvalitetsbedömare;;;;;2026-2
+0000;Riket;Industriell tillverkning;8112;Processoperatörer, stenkross- och malmförädling;;;;;2026-2
+0000;Riket;Industriell tillverkning;8114;Maskinoperatörer, cement-, sten- och betongvaror;;;;;2026-2
+0000;Riket;Industriell tillverkning;8115;Bergsprängare;;;;;2026-2
+0000;Riket;Industriell tillverkning;8116;Stenhuggare m.fl.;;;;;2026-2
+0000;Riket;Industriell tillverkning;8121;Maskinoperatörer, ytbehandling;;;;;2026-2
+0000;Riket;Industriell tillverkning;8122;Valsverksoperatörer;;;;;2026-2
+0000;Riket;Industriell tillverkning;8129;Övriga maskin- och processoperatörer vid stål- och metallverk;;stora;;minska;2026-2
+0000;Riket;Industriell tillverkning;8131;Maskinoperatörer, farmaceutiska produkter, Maskinoperatörer, kemisktekniska och fotografiska produkter;;medelstora;;minska;2026-2
+0000;Riket;Industriell tillverkning;8141;Maskinoperatörer, gummiindustri;;;;;2026-2
+0000;Riket;Industriell tillverkning;8142;Maskinoperatörer, plastindustri;;medelstora;;minska;2026-2
+0000;Riket;Industriell tillverkning;8143;Maskinoperatörer, pappersvaruindustri;;;;;2026-2
+0000;Riket;Industriell tillverkning;8151;Maskinoperatörer, blekning, färgning och tvättning;;små;;öka;2026-2
+0000;Riket;Industriell tillverkning;8159;Övriga maskinoperatörer, textil-, skinn- och läderindustri;;;;;2026-2
+0000;Riket;Industriell tillverkning;8161;Maskinoperatörer, kött- och fiskberedningsindustri, Maskinoperatörer, mejeri, Maskinoperatörer, kvarn-, bageri- och konfektyrindustri, Övriga maskinoperatörer, livsmedelsindustri m.m.;;medelstora;;minska;2026-2
+0000;Riket;Industriell tillverkning;8171;Processoperatörer, pappersmassa, Processoperatörer, papper;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Industriell tillverkning;8173;Operatörer inom sågverk, hyvleri och plywood m.m., Maskinoperatörer inom ytbehandling, trä;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Industriell tillverkning;8181;Maskinoperatörer, påfyllning, packning och märkning;;;;;2026-2
+0000;Riket;Industriell tillverkning;8189;Övriga process- och maskinoperatörer;;;;;2026-2
+0000;Riket;Industriell tillverkning;8211;Fordonsmontörer;;små;;minska;2026-2
+0000;Riket;Industriell tillverkning;8212;Montörer, elektrisk och elektronisk utrustning;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Industriell tillverkning;8213;Montörer, metall-, gummi- och plastprodukter;;;;;2026-2
+0000;Riket;Industriell tillverkning;8214;Montörer, träprodukter;;;;;2026-2
+0000;Riket;Industriell tillverkning;8219;Övriga montörer;;;;;2026-2
+0000;Riket;Industriell tillverkning;9320;Handpaketerare och andra fabriksarbetare;;små;;vara oförändrad;2026-2
+0000;Riket;Installation, drift, underhåll;5152;Fastighetsskötare;;små;;vara oförändrad;2026-2
+0000;Riket;Installation, drift, underhåll;5152;Fastighetsskötare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Installation, drift, underhåll;7231;Motorfordonsmekaniker och fordonsreparatörer;;stora;;vara oförändrad;2026-2
+0000;Riket;Installation, drift, underhåll;7231;Motorfordonsmekaniker och fordonsreparatörer;;;;;2026-2
+0000;Riket;Installation, drift, underhåll;7232;Flygmekaniker m.fl.;;;;;2026-2
+0000;Riket;Installation, drift, underhåll;7233;Underhållsmekaniker och maskinreparatörer;;;;;2026-2
+0000;Riket;Installation, drift, underhåll;7233;Underhållsmekaniker och maskinreparatörer;;stora;;vara oförändrad;2026-2
+0000;Riket;Installation, drift, underhåll;7411;Installations- och serviceelektriker;;stora;;öka;2026-2
+0000;Riket;Installation, drift, underhåll;7411;Installations- och serviceelektriker;;;;;2026-2
+0000;Riket;Installation, drift, underhåll;7412;Industrielektriker;;stora;;öka;2026-2
+0000;Riket;Installation, drift, underhåll;7412;Industrielektriker;;;;;2026-2
+0000;Riket;Installation, drift, underhåll;7413;Distributionselektriker;;stora;;öka;2026-2
+0000;Riket;Installation, drift, underhåll;7420;Elektronikreparatörer och kommunikationselektriker m.fl.;;stora;;vara oförändrad;2026-2
+0000;Riket;Installation, drift, underhåll;8191;Drifttekniker vid värme- och vattenverk;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Installation, drift, underhåll;8192;Processövervakare, kemisk industri;;;;;2026-2
+0000;Riket;Installation, drift, underhåll;8193;Processövervakare, metallproduktion;;;;;2026-2
+0000;Riket;Installation, drift, underhåll;8199;Övriga drifttekniker och processövervakare;;;;;2026-2
+0000;Riket;Installation, drift, underhåll;9622;Vaktmästare m.fl.;;;;;2026-2
+0000;Riket;Installation, drift, underhåll;9629;Övriga servicearbetare;;;;;2026-2
+0000;Riket;Kropps- och skönhetsvård;5141;Frisörer;;stora;;öka;2026-2
+0000;Riket;Kropps- och skönhetsvård;5142;Hudterapeuter;;små;;vara oförändrad;2026-2
+0000;Riket;Kropps- och skönhetsvård;5143;Massörer och massageterapeuter;;stora;;öka;2026-2
+0000;Riket;Kropps- och skönhetsvård;5144;Fotterapeuter;;;;;2026-2
+0000;Riket;Kropps- och skönhetsvård;5149;Övriga skönhets- och kroppsterapeuter;;;;;2026-2
+0000;Riket;Kultur, media, design;2171;Industridesigner;;;;;2026-2
+0000;Riket;Kultur, media, design;2172;Grafiska formgivare m.fl.;;små;;vara oförändrad;2026-2
+0000;Riket;Kultur, media, design;2173;Designer inom spel och digitala medier;;små;;vara oförändrad;2026-2
+0000;Riket;Kultur, media, design;2179;Övriga designer och formgivare;;;;;2026-2
+0000;Riket;Kultur, media, design;2621;Museiintendenter m.fl.;;små;;öka;2026-2
+0000;Riket;Kultur, media, design;2622;Bibliotekarier och arkivarier;;medelstora;;öka;2026-2
+0000;Riket;Kultur, media, design;2641;Författare m.fl.;;;;;2026-2
+0000;Riket;Kultur, media, design;2642;Journalister m.fl.;;små;;vara oförändrad;2026-2
+0000;Riket;Kultur, media, design;2643;Översättare, tolkar och lingvister m.fl.;;;;;2026-2
+0000;Riket;Kultur, media, design;2651;Bildkonstnärer m.fl.;;;;;2026-2
+0000;Riket;Kultur, media, design;2652;Musiker, sångare och kompositörer;;stora;;öka;2026-2
+0000;Riket;Kultur, media, design;2652;Musiker, sångare och kompositörer;;små;;vara oförändrad;2026-2
+0000;Riket;Kultur, media, design;2653;Koreografer och dansare;;;;;2026-2
+0000;Riket;Kultur, media, design;2654;Regissörer och producenter av film, teater m.m.;;små;;vara oförändrad;2026-2
+0000;Riket;Kultur, media, design;2655;Skådespelare;;;;;2026-2
+0000;Riket;Kultur, media, design;3431;Fotografer;;små;;vara oförändrad;2026-2
+0000;Riket;Kultur, media, design;3432;Inredare, dekoratörer och scenografer m.fl.;;;;;2026-2
+0000;Riket;Kultur, media, design;3433;Inspicienter och scriptor m.fl.;;;;;2026-2
+0000;Riket;Kultur, media, design;3439;Övriga yrken inom kultur och underhållning;;;;;2026-2
+0000;Riket;Kultur, media, design;3521;Bild- och sändningstekniker;;;;;2026-2
+0000;Riket;Kultur, media, design;3522;Ljus-, ljud- och scentekniker;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Militära yrken;0110;Officerare;;;;;2026-2
+0000;Riket;Militära yrken;0210;Specialistofficerare;;;;;2026-2
+0000;Riket;Militära yrken;0310;Soldater m.fl.;;;;;2026-2
+0000;Riket;Naturbruk;2134;Specialister och rådgivare inom lantbruk m.m.;;;;;2026-2
+0000;Riket;Naturbruk;2135;Specialister och rådgivare inom skogsbruk;;stora;;öka;2026-2
+0000;Riket;Naturbruk;6111;Odlare av jordbruksväxter, frukt och bär;;;;;2026-2
+0000;Riket;Naturbruk;6112;Trädgårdsodlare;;;;;2026-2
+0000;Riket;Naturbruk;6113;Trädgårdsanläggare m.fl.;;stora;;öka;2026-2
+0000;Riket;Naturbruk;6113;Trädgårdsanläggare m.fl.;;små;;öka;2026-2
+0000;Riket;Naturbruk;6121;Uppfödare och skötare av lantbrukets husdjur;;stora;;vara oförändrad;2026-2
+0000;Riket;Naturbruk;6122;Uppfödare och skötare av sällskapsdjur;;;;;2026-2
+0000;Riket;Naturbruk;6129;Övriga djuruppfödare och djurskötare;;;;;2026-2
+0000;Riket;Naturbruk;6130;Växtodlare och djuruppfödare, blandad drift;;;;;2026-2
+0000;Riket;Naturbruk;6210;Skogsarbetare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Naturbruk;6221;Fiskodlare;;;;;2026-2
+0000;Riket;Naturbruk;6222;Fiskare;;;;;2026-2
+0000;Riket;Naturbruk;8341;Förare av jordbruks- och skogsmaskiner;;stora;;vara oförändrad;2026-2
+0000;Riket;Naturbruk;9210;Bärplockare och plantörer m.fl.;;;;;2026-2
+0000;Riket;Naturvetenskap;2111;Fysiker och astronomer;;;;;2026-2
+0000;Riket;Naturvetenskap;2112;Meteorologer;;;;;2026-2
+0000;Riket;Naturvetenskap;2113;Kemister;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Naturvetenskap;2114;Geologer och geofysiker m.fl.;;;;;2026-2
+0000;Riket;Naturvetenskap;2121;Matematiker och aktuarier;;;;;2026-2
+0000;Riket;Naturvetenskap;2131;Cell- och molekylärbiologer m.fl.;;medelstora;;öka;2026-2
+0000;Riket;Naturvetenskap;2132;Växt- och djurbiologer;;;;;2026-2
+0000;Riket;Naturvetenskap;2133;Farmakologer och biomedicinare;;medelstora;;öka;2026-2
+0000;Riket;Naturvetenskap;2182;Miljö- och hälsoskyddsinspektörer;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Naturvetenskap;2183;Specialister inom miljöskydd och miljöteknik;;små;;vara oförändrad;2026-2
+0000;Riket;Naturvetenskap;3212;Biomedicinska analytiker m.fl.;;medelstora;;öka;2026-2
+0000;Riket;Pedagogik;2311;Professorer;;;;;2026-2
+0000;Riket;Pedagogik;2312;Universitets- och högskolelektorer;;;;;2026-2
+0000;Riket;Pedagogik;2313;Forskarassistenter m.fl.;;;;;2026-2
+0000;Riket;Pedagogik;2314;Doktorander;;;;;2026-2
+0000;Riket;Pedagogik;2319;Övriga universitets- och högskolelärare;;;;;2026-2
+0000;Riket;Pedagogik;2320;Lärare i yrkesämnen;;stora;;vara oförändrad;2026-2
+0000;Riket;Pedagogik;2330;Gymnasielärare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Pedagogik;2341;Grundskollärare;;medelstora;;minska;2026-2
+0000;Riket;Pedagogik;2341;Grundskollärare;;stora;;minska;2026-2
+0000;Riket;Pedagogik;2341;Grundskollärare;;stora;;vara oförändrad;2026-2
+0000;Riket;Pedagogik;2342;Fritidspedagoger;;stora;;minska;2026-2
+0000;Riket;Pedagogik;2343;Förskollärare;;medelstora;;minska;2026-2
+0000;Riket;Pedagogik;2351;Speciallärare och specialpedagoger m.fl.;;stora;;vara oförändrad;2026-2
+0000;Riket;Pedagogik;2351;Speciallärare och specialpedagoger m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Pedagogik;2352;Studie- och yrkesvägledare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Pedagogik;2359;Övriga pedagoger med teoretisk specialistkompetens;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Pedagogik;3421;Professionella idrottsutövare;;;;;2026-2
+0000;Riket;Pedagogik;3422;Idrottstränare och instruktörer m.fl.;;;;;2026-2
+0000;Riket;Pedagogik;3441;Trafiklärare;;stora;;vara oförändrad;2026-2
+0000;Riket;Pedagogik;3449;Övriga utbildare och instruktörer;;;;;2026-2
+0000;Riket;Pedagogik;5311;Barnskötare;;små;;vara oförändrad;2026-2
+0000;Riket;Pedagogik;5312;Elevassistenter m.fl.;;små;;vara oförändrad;2026-2
+0000;Riket;Sanering och renhållning;5151;Städledare och husfruar;;;;;2026-2
+0000;Riket;Sanering och renhållning;7133;Skorstensfejare;;;;;2026-2
+0000;Riket;Sanering och renhållning;7134;Saneringsarbetare m.fl.;;medelstora;;öka;2026-2
+0000;Riket;Sanering och renhållning;9111;Städare;;små;;vara oförändrad;2026-2
+0000;Riket;Sanering och renhållning;9119;Övrig hemservicepersonal m.fl.;;;;;2026-2
+0000;Riket;Sanering och renhållning;9120;Bilrekonditionerare, fönsterputsare m.fl.;;små;;öka;2026-2
+0000;Riket;Sanering och renhållning;9120;Bilrekonditionerare, fönsterputsare m.fl.;;;;;2026-2
+0000;Riket;Sanering och renhållning;9610;Renhållnings- och återvinningsarbetare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Säkerhet och bevakning;2181;Arbetsmiljöingenjörer, yrkes- och miljöhygieniker;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Säkerhet och bevakning;3351;Tull- och kustbevakningstjänstemän;;;;;2026-2
+0000;Riket;Säkerhet och bevakning;3354;Säkerhetsinspektörer m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Säkerhet och bevakning;3355;Brandingenjörer och byggnadsinspektörer m.fl.;;;;;2026-2
+0000;Riket;Säkerhet och bevakning;3360;Poliser;;;;;2026-2
+0000;Riket;Säkerhet och bevakning;5411;Brandmän;;medelstora;;öka;2026-2
+0000;Riket;Säkerhet och bevakning;5412;Kriminalvårdare;;medelstora;;öka;2026-2
+0000;Riket;Säkerhet och bevakning;5413;Väktare och ordningsvakter;;stora;;öka;2026-2
+0000;Riket;Säkerhet och bevakning;5414;SOS-operatörer m.fl.;;medelstora;;öka;2026-2
+0000;Riket;Säkerhet och bevakning;5419;Övrig bevaknings- och säkerhetspersonal;;;;;2026-2
+0000;Riket;Transport, distribution, lager;3151;Maskinbefäl;;;;;2026-2
+0000;Riket;Transport, distribution, lager;3152;Fartygsbefäl m.fl.;;stora;;vara oförändrad;2026-2
+0000;Riket;Transport, distribution, lager;3153;Piloter m.fl.;;;;;2026-2
+0000;Riket;Transport, distribution, lager;3154;Flygledare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Transport, distribution, lager;4321;Arbetsledare inom lager och terminal;;;;;2026-2
+0000;Riket;Transport, distribution, lager;4322;Lager- och terminalpersonal;;små;;vara oförändrad;2026-2
+0000;Riket;Transport, distribution, lager;4323;Transportledare och transportsamordnare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Transport, distribution, lager;4420;Brevbärare och postterminalarbetare;;;;;2026-2
+0000;Riket;Transport, distribution, lager;5111;Kabinpersonal m.fl.;;;;;2026-2
+0000;Riket;Transport, distribution, lager;5112;Tågvärdar och ombordansvariga m.fl.;;;;;2026-2
+0000;Riket;Transport, distribution, lager;8311;Lokförare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Transport, distribution, lager;8312;Bangårdspersonal;;;;;2026-2
+0000;Riket;Transport, distribution, lager;8321;Taxiförare m.fl.;;;;;2026-2
+0000;Riket;Transport, distribution, lager;8329;Övriga bil-, motorcykel- och cykelförare;;små;;öka;2026-2
+0000;Riket;Transport, distribution, lager;8329;Övriga bil-, motorcykel- och cykelförare;;;;;2026-2
+0000;Riket;Transport, distribution, lager;8331;Buss- och spårvagnsförare;;stora;;vara oförändrad;2026-2
+0000;Riket;Transport, distribution, lager;8332;Lastbilsförare m.fl.;;stora;;vara oförändrad;2026-2
+0000;Riket;Transport, distribution, lager;8344;Truckförare;;små;;vara oförändrad;2026-2
+0000;Riket;Transport, distribution, lager;8350;Matroser och jungmän m.fl.;;stora;;vara oförändrad;2026-2
+0000;Riket;Transport, distribution, lager;9331;Hamnarbetare;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Transport, distribution, lager;9332;Ramppersonal, flyttkarlar och varupåfyllare m.fl.;;;;;2026-2
+0000;Riket;Transport, distribution, lager;9621;Reklamutdelare och tidningsdistributörer;;;;;2026-2
+0000;Riket;Yrken med social inriktning;2661;Socialsekreterare;;medelstora;;öka;2026-2
+0000;Riket;Yrken med social inriktning;2662;Kuratorer;;stora;;öka;2026-2
+0000;Riket;Yrken med social inriktning;2662;Kuratorer;;medelstora;;öka;2026-2
+0000;Riket;Yrken med social inriktning;2663;Biståndsbedömare m.fl.;;medelstora;;öka;2026-2
+0000;Riket;Yrken med social inriktning;2669;Övriga yrken inom socialt arbete;;medelstora;;öka;2026-2
+0000;Riket;Yrken med social inriktning;2671;Präster;;;;;2026-2
+0000;Riket;Yrken med social inriktning;2672;Diakoner;;stora;;öka;2026-2
+0000;Riket;Yrken med social inriktning;3411;Behandlingsassistenter och socialpedagoger m.fl.;;stora;;öka;2026-2
+0000;Riket;Yrken med social inriktning;3412;Pastorer m.fl.;;;;;2026-2
+0000;Riket;Yrken med social inriktning;3423;Fritidsledare m.fl.;;små;;vara oförändrad;2026-2
+0000;Riket;Yrken med social inriktning;3424;Friskvårdskonsulenter och hälsopedagoger m.fl.;;små;;öka;2026-2
+0000;Riket;Yrken med social inriktning;5161;Begravnings- och krematoriepersonal;;;;;2026-2
+0000;Riket;Yrken med social inriktning;5169;Övrig servicepersonal;;;;;2026-2
+0000;Riket;Yrken med social inriktning;5342;Vårdare, boendestödjare;;stora;;öka;2026-2
+0000;Riket;Yrken med social inriktning;5343;Personliga assistenter;;stora;;öka;2026-2
+0000;Riket;Yrken med teknisk inriktning;2141;Civilingenjörsyrken inom logistik och produktionsplanering;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;2143;Civilingenjörsyrken inom elektroteknik;;stora;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;2144;Civilingenjörsyrken inom maskinteknik;;stora;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;2145;Civilingenjörsyrken inom kemi och kemiteknik;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;2146;Civilingenjörsyrken inom gruvteknik och metallurgi;;stora;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;2149;Övriga civilingenjörsyrken;;;;;2026-2
+0000;Riket;Yrken med teknisk inriktning;2161;Arkitekter m.fl.;;små;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;2162;Landskapsarkitekter;;;;;2026-2
+0000;Riket;Yrken med teknisk inriktning;2163;Planeringsarkitekter m.fl.;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;3111;Ingenjörer och tekniker inom industri, logistik och produktionsplanering;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;3111;Ingenjörer och tekniker inom industri, logistik och produktionsplanering;;;;;2026-2
+0000;Riket;Yrken med teknisk inriktning;3113;Ingenjörer och tekniker inom elektroteknik;;stora;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;3113;Ingenjörer och tekniker inom elektroteknik;;;;;2026-2
+0000;Riket;Yrken med teknisk inriktning;3114;Ingenjörer och tekniker inom maskinteknik;;stora;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;3115;Ingenjörer och tekniker inom kemi och kemiteknik;;medelstora;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;3115;Ingenjörer och tekniker inom kemi och kemiteknik;;;;;2026-2
+0000;Riket;Yrken med teknisk inriktning;3116;Ingenjörer och tekniker inom gruvteknik och metallurgi;;;;;2026-2
+0000;Riket;Yrken med teknisk inriktning;3117;GIS- och kartingenjörer;;små;;vara oförändrad;2026-2
+0000;Riket;Yrken med teknisk inriktning;3119;Övriga ingenjörer och tekniker;;;;;2026-2
+0000;Riket;Yrken med teknisk inriktning;3155;Flygtekniker;;;;;2026-2
+0000;Riket;Yrken med teknisk inriktning;3211;Tekniker, bilddiagnostik och medicinteknisk utrustning;;;;;2026-2
+0000;Riket;Yrken med teknisk inriktning;3214;Tandtekniker och ortopedingenjörer m.fl.;;;;;2026-2
+0000;Riket;Yrken med teknisk inriktning;3214;Tandtekniker och ortopedingenjörer m.fl.;;stora;;öka;2026-2
+0000;Riket;Yrken med teknisk inriktning;3215;Laboratorieingenjörer;;medelstora;;öka;2026-2
+0000;Riket;Yrken med teknisk inriktning;3335;Fastighetsförvaltare;;medelstora;;öka;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2122;Statistiker;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2164;Lantmätare;;medelstora;;öka;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2411;Revisorer m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2412;Controller;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2413;Finansanalytiker och investeringsrådgivare m.fl., Traders och fondförvaltare, Mäklare inom finans;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2415;Nationalekonomer och makroanalytiker m.fl.;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2419;Övriga ekonomer;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2419;Övriga ekonomer;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2421;Lednings- och organisationsutvecklare;;medelstora;;öka;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2422;Planerare och utredare m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2423;Personal- och HR-specialister;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2432;Informatörer, kommunikatörer och PR-specialister;;medelstora;;öka;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2611;Advokater, Domare, Åklagare, Affärs- och företagsjurister, Förvaltnings- och organisationsjurister, Övriga jurister;;medelstora;;öka;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;2623;Arkeologer och specialister inom humaniora m.m.;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3312;Banktjänstemän;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3313;Redovisningsekonomer;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3314;Skadereglerare och värderare;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3321;Försäkringssäljare och försäkringsrådgivare;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3333;Arbetsförmedlare;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3341;Gruppledare för kontorspersonal;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3342;Domstols- och juristsekreterare m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3343;Chefssekreterare och VD-assistenter m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3352;Skattehandläggare;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3353;Socialförsäkringshandläggare;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;3359;Övriga handläggare;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4111;Ekonomiassistenter m.fl.;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4112;Löne- och personaladministratörer;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4113;Backofficepersonal m.fl.;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4116;Skolassistenter m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4117;Medicinska sekreterare, vårdadministratörer m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4119;Övriga kontorsassistenter och sekreterare;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4212;Inkasserare och pantlånare m.fl.;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4222;Kundtjänstpersonal;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4223;Telefonister;;;;;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4225;Kontorsreceptionister;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Administration, ekonomi, juridik;4410;Arkiv- och biblioteksassistenter m.fl.;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;2142;Civilingenjörsyrken inom bygg och anläggning;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;3112;Ingenjörer och tekniker inom bygg och anläggning;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;3121;Arbetsledare inom bygg, anläggning och gruva;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7111;Träarbetare, snickare m.fl.;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7111;Träarbetare, snickare m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7112;Murare m.fl.;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7112;Murare m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7113;Betongarbetare;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7113;Betongarbetare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7114;Anläggningsarbetare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7114;Anläggningsarbetare;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7115;Anläggningsdykare;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7116;Ställningsbyggare;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7116;Ställningsbyggare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7119;Övriga byggnads- och anläggningsarbetare;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7121;Takmontörer;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7121;Takmontörer;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7122;Golvläggare;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7122;Golvläggare;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7123;Isoleringsmontörer;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7123;Isoleringsmontörer;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7125;VVS-montörer m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7125;VVS-montörer m.fl.;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7126;Kyl- och värmepumpstekniker m.fl.;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7131;Målare;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7131;Målare;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;7213;Byggnads- och ventilationsplåtslagare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;7213;Byggnads- och ventilationsplåtslagare;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;8111;Gruv- och stenbrottsarbetare;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;8111;Gruv- och stenbrottsarbetare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Bygg och anläggning;8113;Brunnsborrare m.fl.;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;8342;Anläggningsmaskinförare m.fl.;;medelstora;;öka;2026-2
+05;Östergötlands län;Bygg och anläggning;8342;Anläggningsmaskinförare m.fl.;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;8343;Kranförare m.fl.;;;;;2026-2
+05;Östergötlands län;Bygg och anläggning;9310;Grovarbetare inom bygg och anläggning;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1111;Politiker;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1112;General-, landstings- och kommundirektörer m.fl.;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1113;Chefstjänstemän i intresseorganisationer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1120;Verkställande direktörer m.fl.;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1210;Ekonomi- och finanschefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1220;Personal- och HR-chefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1230;Förvaltnings- och planeringschefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1240;Informations-, kommunikations- och PR-chefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1250;Försäljnings- och marknadschefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1290;Övriga administrations- och servicechefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1310;IT-chefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1320;Inköps-, logistik- och transportchefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1330;Forsknings- och utvecklingschefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1340;Chefer inom arkitekt- och ingenjörsverksamhet;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1350;Fastighets- och förvaltningschefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1360;Driftchefer inom bygg, anläggning och gruva;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1370;Produktionschefer inom tillverkning;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1380;Förvaltare inom skogsbruk och lantbruk m.fl.;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1410;Chefer inom grund- och gymnasieskola samt vuxenutbildning;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1420;Chefer inom förskoleverksamhet;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1490;Övriga chefer inom utbildning;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1510;Chefer inom hälso- och sjukvård;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1520;Chefer inom socialt och kurativt arbete;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1530;Chefer inom äldreomsorg;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1540;Chefer och ledare inom trossamfund;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1590;Övriga chefer inom samhällsservice;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1610;Chefer inom bank, finans och försäkring;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1710;Hotell- och konferenschefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1720;Restaurang- och kökschefer;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1730;Chefer inom handel;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1740;Chefer inom friskvård, sport och fritid;;;;;2026-2
+05;Östergötlands län;Chefer och verksamhetsledare;1790;Övriga chefer inom övrig servicenäring;;;;;2026-2
+05;Östergötlands län;Data/IT;2511;Systemanalytiker och IT-arkitekter m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Data/IT;2512;Mjukvaru- och systemutvecklare m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Data/IT;2513;Utvecklare inom spel och digitala media;;;;;2026-2
+05;Östergötlands län;Data/IT;2514;Systemtestare och testledare;;;;;2026-2
+05;Östergötlands län;Data/IT;2515;Systemförvaltare m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Data/IT;2516;IT-säkerhetsspecialister;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Data/IT;2519;Övriga IT-specialister;;;;;2026-2
+05;Östergötlands län;Data/IT;2519;Övriga IT-specialister;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Data/IT;3511;Drifttekniker, IT;;stora;;öka;2026-2
+05;Östergötlands län;Data/IT;3512;Supporttekniker, IT;;medelstora;;öka;2026-2
+05;Östergötlands län;Data/IT;3513;Systemadministratörer;;små;;öka;2026-2
+05;Östergötlands län;Data/IT;3514;Nätverks- och systemtekniker m.fl.;;stora;;öka;2026-2
+05;Östergötlands län;Data/IT;3515;Webbmaster och webbadministratörer;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;2431;Marknadsanalytiker och marknadsförare m.fl.;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;3322;Företagssäljare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;3323;Inköpare och upphandlare;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;3324;Ordersamordnare m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;3331;Speditörer och transportmäklare;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;3332;Evenemangs- och reseproducenter m.fl.;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;3334;Fastighetsmäklare;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;3339;Övriga förmedlare;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;4114;Marknads- och försäljningsassistenter;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;4115;Inköps- och orderassistenter;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;4221;Resesäljare och trafikassistenter m.fl.;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;4226;Marknadsundersökare och intervjuare;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5113;Guider och reseledare;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5221;Säljande butikschefer och avdelningschefer i butik;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5222;Butikssäljare, dagligvaror;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5223;Butikssäljare, fackhandel;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5223;Butikssäljare, fackhandel;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5224;Optikerassistenter;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5225;Bensinstationspersonal;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5226;Uthyrare;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5227;Apotekstekniker;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5230;Kassapersonal m.fl.;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5241;Eventsäljare och butiksdemonstratörer m.fl.;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;5242;Telefonförsäljare m.fl.;;;;;2026-2
+05;Östergötlands län;Försäljning, inköp, marknadsföring;9520;Torg- och marknadsförsäljare m.fl.;;;;;2026-2
+05;Östergötlands län;Hantverk;7124;Glastekniker;;;;;2026-2
+05;Östergötlands län;Hantverk;7221;Smeder;;;;;2026-2
+05;Östergötlands län;Hantverk;7311;Finmekaniker;;;;;2026-2
+05;Östergötlands län;Hantverk;7312;Guld- och silversmeder;;;;;2026-2
+05;Östergötlands län;Hantverk;7319;Musikinstrumentmakare och övriga konsthantverkare;;;;;2026-2
+05;Östergötlands län;Hantverk;7521;Manuella ytbehandlare, trä;;;;;2026-2
+05;Östergötlands län;Hantverk;7522;Fin-, inrednings- och möbelsnickare;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Hantverk;7531;Skräddare och ateljésömmerskor m.fl.;;;;;2026-2
+05;Östergötlands län;Hantverk;7532;Sömmare;;;;;2026-2
+05;Östergötlands län;Hantverk;7533;Tapetserare;;;;;2026-2
+05;Östergötlands län;Hantverk;7534;Läderhantverkare och skomakare;;;;;2026-2
+05;Östergötlands län;Hantverk;7612;Bagare och konditorer;;stora;;minska;2026-2
+05;Östergötlands län;Hotell, restaurang, storhushåll;3451;Köksmästare och souschefer;;stora;;öka;2026-2
+05;Östergötlands län;Hotell, restaurang, storhushåll;3452;Storhushållsföreståndare;;;;;2026-2
+05;Östergötlands län;Hotell, restaurang, storhushåll;4211;Croupierer och oddssättare m.fl.;;;;;2026-2
+05;Östergötlands län;Hotell, restaurang, storhushåll;4224;Hotellreceptionister m.fl.;;medelstora;;öka;2026-2
+05;Östergötlands län;Hotell, restaurang, storhushåll;5120;Kockar och kallskänkor;;stora;;öka;2026-2
+05;Östergötlands län;Hotell, restaurang, storhushåll;5131;Hovmästare och servitörer;;stora;;öka;2026-2
+05;Östergötlands län;Hotell, restaurang, storhushåll;5132;Bartendrar;;medelstora;;öka;2026-2
+05;Östergötlands län;Hotell, restaurang, storhushåll;9411;Pizzabagare m.fl.;;;;;2026-2
+05;Östergötlands län;Hotell, restaurang, storhushåll;9412;Restaurang- och köksbiträden m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Hotell, restaurang, storhushåll;9413;Kafé- och konditoribiträden;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2211;Specialistläkare;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2212;ST-läkare;;medelstora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2213;AT-läkare;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2219;Övriga läkare;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2221;Grundutbildade sjuksköterskor;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2222;Barnmorskor;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2223;Anestesisjuksköterskor;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2224;Distriktssköterskor;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2225;Psykiatrisjuksköterskor;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2226;Ambulanssjuksköterskor m.fl., Intensivvårdssjuksköterskor;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2227;Geriatriksjuksköterskor;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2231;Operationssjuksköterskor;;medelstora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2232;Barnsjuksköterskor;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2233;Skolsköterskor;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2234;Företagssköterskor;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2235;Röntgensjuksköterskor;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2239;Övriga specialistsjuksköterskor;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2241;Psykologer;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2242;Psykoterapeuter;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2250;Veterinärer;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2260;Tandläkare;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2271;Kiropraktorer och naprapater m.fl.;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2272;Fysioterapeuter och sjukgymnaster;;medelstora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2273;Arbetsterapeuter;;medelstora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2281;Apotekare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2282;Dietister;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2283;Audionomer och logopeder;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2283;Audionomer och logopeder;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2284;Optiker;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;2289;Övriga specialister inom hälso- och sjukvård;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;3213;Receptarier;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;3230;Terapeuter inom alternativmedicin;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;3240;Djursjukskötare m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;3250;Tandhygienister;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Hälso- och sjukvård;5321;Undersköterskor, hemtjänst, hemsjukvård, äldreboende och habilitering;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;5323;Undersköterskor, vård- och specialavdelning och mottagning;;medelstora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;5325;Barnsköterskor;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;5326;Ambulanssjukvårdare;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;5330;Vårdbiträden;;små;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;5341;Skötare;;stora;;öka;2026-2
+05;Östergötlands län;Hälso- och sjukvård;5349;Övrig vård- och omsorgspersonal;;;;;2026-2
+05;Östergötlands län;Hälso- och sjukvård;5350;Tandsköterskor;;stora;;öka;2026-2
+05;Östergötlands län;Industriell tillverkning;3122;Arbetsledare inom tillverkning;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;7132;Lackerare och industrimålare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Industriell tillverkning;7211;Gjutare;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;7212;Svetsare och gasskärare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Industriell tillverkning;7214;Tunnplåtslagare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Industriell tillverkning;7215;Stålkonstruktionsmontörer och grovplåtsslagare;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;7222;Verktygsmakare;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;7223;Maskinställare och maskinoperatörer, metallarbete;;stora;;minska;2026-2
+05;Östergötlands län;Industriell tillverkning;7224;Slipare m.fl.;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;7321;Prepresstekniker;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;7322;Tryckare;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;7323;Bokbindare m.fl.;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;7523;Maskinsnickare och maskinoperatörer, träindustri;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Industriell tillverkning;7611;Slaktare och styckare m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Industriell tillverkning;7611;Slaktare och styckare m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Industriell tillverkning;7613;Provsmakare och kvalitetsbedömare;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8112;Processoperatörer, stenkross- och malmförädling;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8114;Maskinoperatörer, cement-, sten- och betongvaror;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8115;Bergsprängare;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8116;Stenhuggare m.fl.;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8121;Maskinoperatörer, ytbehandling;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8122;Valsverksoperatörer;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8129;Övriga maskin- och processoperatörer vid stål- och metallverk;;stora;;minska;2026-2
+05;Östergötlands län;Industriell tillverkning;8131;Maskinoperatörer, farmaceutiska produkter, Maskinoperatörer, kemisktekniska och fotografiska produkter;;medelstora;;minska;2026-2
+05;Östergötlands län;Industriell tillverkning;8141;Maskinoperatörer, gummiindustri;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8142;Maskinoperatörer, plastindustri;;medelstora;;minska;2026-2
+05;Östergötlands län;Industriell tillverkning;8143;Maskinoperatörer, pappersvaruindustri;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8151;Maskinoperatörer, blekning, färgning och tvättning;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Industriell tillverkning;8159;Övriga maskinoperatörer, textil-, skinn- och läderindustri;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8161;Maskinoperatörer, kött- och fiskberedningsindustri, Maskinoperatörer, mejeri, Maskinoperatörer, kvarn-, bageri- och konfektyrindustri, Övriga maskinoperatörer, livsmedelsindustri m.m.;;medelstora;;öka;2026-2
+05;Östergötlands län;Industriell tillverkning;8171;Processoperatörer, pappersmassa, Processoperatörer, papper;;medelstora;;minska;2026-2
+05;Östergötlands län;Industriell tillverkning;8173;Operatörer inom sågverk, hyvleri och plywood m.m., Maskinoperatörer inom ytbehandling, trä;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Industriell tillverkning;8181;Maskinoperatörer, påfyllning, packning och märkning;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8189;Övriga process- och maskinoperatörer;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8211;Fordonsmontörer;;medelstora;;minska;2026-2
+05;Östergötlands län;Industriell tillverkning;8212;Montörer, elektrisk och elektronisk utrustning;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Industriell tillverkning;8213;Montörer, metall-, gummi- och plastprodukter;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8214;Montörer, träprodukter;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;8219;Övriga montörer;;;;;2026-2
+05;Östergötlands län;Industriell tillverkning;9320;Handpaketerare och andra fabriksarbetare;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Installation, drift, underhåll;5152;Fastighetsskötare;;små;;öka;2026-2
+05;Östergötlands län;Installation, drift, underhåll;5152;Fastighetsskötare;;medelstora;;öka;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7231;Motorfordonsmekaniker och fordonsreparatörer;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7231;Motorfordonsmekaniker och fordonsreparatörer;;;;;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7232;Flygmekaniker m.fl.;;;;;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7233;Underhållsmekaniker och maskinreparatörer;;;;;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7233;Underhållsmekaniker och maskinreparatörer;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7411;Installations- och serviceelektriker;;stora;;öka;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7411;Installations- och serviceelektriker;;;;;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7412;Industrielektriker;;stora;;öka;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7412;Industrielektriker;;;;;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7413;Distributionselektriker;;medelstora;;öka;2026-2
+05;Östergötlands län;Installation, drift, underhåll;7420;Elektronikreparatörer och kommunikationselektriker m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Installation, drift, underhåll;8191;Drifttekniker vid värme- och vattenverk;;medelstora;;öka;2026-2
+05;Östergötlands län;Installation, drift, underhåll;8192;Processövervakare, kemisk industri;;;;;2026-2
+05;Östergötlands län;Installation, drift, underhåll;8193;Processövervakare, metallproduktion;;;;;2026-2
+05;Östergötlands län;Installation, drift, underhåll;8199;Övriga drifttekniker och processövervakare;;;;;2026-2
+05;Östergötlands län;Installation, drift, underhåll;9622;Vaktmästare m.fl.;;;;;2026-2
+05;Östergötlands län;Installation, drift, underhåll;9629;Övriga servicearbetare;;;;;2026-2
+05;Östergötlands län;Kropps- och skönhetsvård;5141;Frisörer;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Kropps- och skönhetsvård;5142;Hudterapeuter;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Kropps- och skönhetsvård;5143;Massörer och massageterapeuter;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Kropps- och skönhetsvård;5144;Fotterapeuter;;;;;2026-2
+05;Östergötlands län;Kropps- och skönhetsvård;5149;Övriga skönhets- och kroppsterapeuter;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;2171;Industridesigner;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;2172;Grafiska formgivare m.fl.;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Kultur, media, design;2173;Designer inom spel och digitala medier;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Kultur, media, design;2179;Övriga designer och formgivare;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;2621;Museiintendenter m.fl.;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Kultur, media, design;2622;Bibliotekarier och arkivarier;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Kultur, media, design;2622;Bibliotekarier och arkivarier;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Kultur, media, design;2641;Författare m.fl.;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;2642;Journalister m.fl.;;små;;minska;2026-2
+05;Östergötlands län;Kultur, media, design;2643;Översättare, tolkar och lingvister m.fl.;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;2651;Bildkonstnärer m.fl.;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;2652;Musiker, sångare och kompositörer;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Kultur, media, design;2652;Musiker, sångare och kompositörer;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Kultur, media, design;2653;Koreografer och dansare;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;2654;Regissörer och producenter av film, teater m.m.;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Kultur, media, design;2655;Skådespelare;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;3431;Fotografer;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Kultur, media, design;3432;Inredare, dekoratörer och scenografer m.fl.;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;3433;Inspicienter och scriptor m.fl.;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;3439;Övriga yrken inom kultur och underhållning;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;3521;Bild- och sändningstekniker;;;;;2026-2
+05;Östergötlands län;Kultur, media, design;3522;Ljus-, ljud- och scentekniker;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Militära yrken;0110;Officerare;;;;;2026-2
+05;Östergötlands län;Militära yrken;0210;Specialistofficerare;;;;;2026-2
+05;Östergötlands län;Militära yrken;0310;Soldater m.fl.;;;;;2026-2
+05;Östergötlands län;Naturbruk;2134;Specialister och rådgivare inom lantbruk m.m.;;;;;2026-2
+05;Östergötlands län;Naturbruk;2135;Specialister och rådgivare inom skogsbruk;;stora;;öka;2026-2
+05;Östergötlands län;Naturbruk;6111;Odlare av jordbruksväxter, frukt och bär;;;;;2026-2
+05;Östergötlands län;Naturbruk;6112;Trädgårdsodlare;;;;;2026-2
+05;Östergötlands län;Naturbruk;6113;Trädgårdsanläggare m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Naturbruk;6113;Trädgårdsanläggare m.fl.;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Naturbruk;6121;Uppfödare och skötare av lantbrukets husdjur;;stora;;minska;2026-2
+05;Östergötlands län;Naturbruk;6122;Uppfödare och skötare av sällskapsdjur;;;;;2026-2
+05;Östergötlands län;Naturbruk;6129;Övriga djuruppfödare och djurskötare;;;;;2026-2
+05;Östergötlands län;Naturbruk;6130;Växtodlare och djuruppfödare, blandad drift;;;;;2026-2
+05;Östergötlands län;Naturbruk;6210;Skogsarbetare;;medelstora;;minska;2026-2
+05;Östergötlands län;Naturbruk;6221;Fiskodlare;;;;;2026-2
+05;Östergötlands län;Naturbruk;6222;Fiskare;;;;;2026-2
+05;Östergötlands län;Naturbruk;8341;Förare av jordbruks- och skogsmaskiner;;medelstora;;öka;2026-2
+05;Östergötlands län;Naturbruk;9210;Bärplockare och plantörer m.fl.;;;;;2026-2
+05;Östergötlands län;Naturvetenskap;2111;Fysiker och astronomer;;;;;2026-2
+05;Östergötlands län;Naturvetenskap;2112;Meteorologer;;;;;2026-2
+05;Östergötlands län;Naturvetenskap;2113;Kemister;;medelstora;;öka;2026-2
+05;Östergötlands län;Naturvetenskap;2114;Geologer och geofysiker m.fl.;;;;;2026-2
+05;Östergötlands län;Naturvetenskap;2121;Matematiker och aktuarier;;;;;2026-2
+05;Östergötlands län;Naturvetenskap;2131;Cell- och molekylärbiologer m.fl.;;medelstora;;öka;2026-2
+05;Östergötlands län;Naturvetenskap;2132;Växt- och djurbiologer;;;;;2026-2
+05;Östergötlands län;Naturvetenskap;2133;Farmakologer och biomedicinare;;medelstora;;öka;2026-2
+05;Östergötlands län;Naturvetenskap;2182;Miljö- och hälsoskyddsinspektörer;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Naturvetenskap;2183;Specialister inom miljöskydd och miljöteknik;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Naturvetenskap;3212;Biomedicinska analytiker m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Pedagogik;2311;Professorer;;;;;2026-2
+05;Östergötlands län;Pedagogik;2312;Universitets- och högskolelektorer;;;;;2026-2
+05;Östergötlands län;Pedagogik;2313;Forskarassistenter m.fl.;;;;;2026-2
+05;Östergötlands län;Pedagogik;2314;Doktorander;;;;;2026-2
+05;Östergötlands län;Pedagogik;2319;Övriga universitets- och högskolelärare;;;;;2026-2
+05;Östergötlands län;Pedagogik;2320;Lärare i yrkesämnen;;stora;;öka;2026-2
+05;Östergötlands län;Pedagogik;2330;Gymnasielärare;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Pedagogik;2341;Grundskollärare;;medelstora;;minska;2026-2
+05;Östergötlands län;Pedagogik;2341;Grundskollärare;;stora;;minska;2026-2
+05;Östergötlands län;Pedagogik;2341;Grundskollärare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Pedagogik;2342;Fritidspedagoger;;stora;;minska;2026-2
+05;Östergötlands län;Pedagogik;2343;Förskollärare;;stora;;minska;2026-2
+05;Östergötlands län;Pedagogik;2351;Speciallärare och specialpedagoger m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Pedagogik;2352;Studie- och yrkesvägledare;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Pedagogik;2359;Övriga pedagoger med teoretisk specialistkompetens;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Pedagogik;3421;Professionella idrottsutövare;;;;;2026-2
+05;Östergötlands län;Pedagogik;3422;Idrottstränare och instruktörer m.fl.;;;;;2026-2
+05;Östergötlands län;Pedagogik;3441;Trafiklärare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Pedagogik;3449;Övriga utbildare och instruktörer;;;;;2026-2
+05;Östergötlands län;Pedagogik;5311;Barnskötare;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Pedagogik;5312;Elevassistenter m.fl.;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Sanering och renhållning;5151;Städledare och husfruar;;;;;2026-2
+05;Östergötlands län;Sanering och renhållning;7133;Skorstensfejare;;;;;2026-2
+05;Östergötlands län;Sanering och renhållning;7134;Saneringsarbetare m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Sanering och renhållning;9111;Städare;;stora;;öka;2026-2
+05;Östergötlands län;Sanering och renhållning;9119;Övrig hemservicepersonal m.fl.;;;;;2026-2
+05;Östergötlands län;Sanering och renhållning;9120;Bilrekonditionerare, fönsterputsare m.fl.;;stora;;öka;2026-2
+05;Östergötlands län;Sanering och renhållning;9120;Bilrekonditionerare, fönsterputsare m.fl.;;;;;2026-2
+05;Östergötlands län;Sanering och renhållning;9610;Renhållnings- och återvinningsarbetare;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Säkerhet och bevakning;2181;Arbetsmiljöingenjörer, yrkes- och miljöhygieniker;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Säkerhet och bevakning;3351;Tull- och kustbevakningstjänstemän;;;;;2026-2
+05;Östergötlands län;Säkerhet och bevakning;3354;Säkerhetsinspektörer m.fl.;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Säkerhet och bevakning;3355;Brandingenjörer och byggnadsinspektörer m.fl.;;;;;2026-2
+05;Östergötlands län;Säkerhet och bevakning;3360;Poliser;;;;;2026-2
+05;Östergötlands län;Säkerhet och bevakning;5411;Brandmän;;medelstora;;öka;2026-2
+05;Östergötlands län;Säkerhet och bevakning;5412;Kriminalvårdare;;medelstora;;öka;2026-2
+05;Östergötlands län;Säkerhet och bevakning;5413;Väktare och ordningsvakter;;medelstora;;öka;2026-2
+05;Östergötlands län;Säkerhet och bevakning;5414;SOS-operatörer m.fl.;;medelstora;;öka;2026-2
+05;Östergötlands län;Säkerhet och bevakning;5419;Övrig bevaknings- och säkerhetspersonal;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;3151;Maskinbefäl;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;3152;Fartygsbefäl m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Transport, distribution, lager;3153;Piloter m.fl.;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;3154;Flygledare;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Transport, distribution, lager;4321;Arbetsledare inom lager och terminal;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;4322;Lager- och terminalpersonal;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Transport, distribution, lager;4323;Transportledare och transportsamordnare;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Transport, distribution, lager;4420;Brevbärare och postterminalarbetare;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;5111;Kabinpersonal m.fl.;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;5112;Tågvärdar och ombordansvariga m.fl.;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;8311;Lokförare;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Transport, distribution, lager;8312;Bangårdspersonal;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;8321;Taxiförare m.fl.;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;8329;Övriga bil-, motorcykel- och cykelförare;;stora;;öka;2026-2
+05;Östergötlands län;Transport, distribution, lager;8329;Övriga bil-, motorcykel- och cykelförare;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;8331;Buss- och spårvagnsförare;;stora;;öka;2026-2
+05;Östergötlands län;Transport, distribution, lager;8332;Lastbilsförare m.fl.;;stora;;öka;2026-2
+05;Östergötlands län;Transport, distribution, lager;8344;Truckförare;;stora;;öka;2026-2
+05;Östergötlands län;Transport, distribution, lager;8350;Matroser och jungmän m.fl.;;stora;;öka;2026-2
+05;Östergötlands län;Transport, distribution, lager;9331;Hamnarbetare;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Transport, distribution, lager;9332;Ramppersonal, flyttkarlar och varupåfyllare m.fl.;;;;;2026-2
+05;Östergötlands län;Transport, distribution, lager;9621;Reklamutdelare och tidningsdistributörer;;;;;2026-2
+05;Östergötlands län;Yrken med social inriktning;2661;Socialsekreterare;;medelstora;;öka;2026-2
+05;Östergötlands län;Yrken med social inriktning;2662;Kuratorer;;stora;;öka;2026-2
+05;Östergötlands län;Yrken med social inriktning;2662;Kuratorer;;medelstora;;öka;2026-2
+05;Östergötlands län;Yrken med social inriktning;2663;Biståndsbedömare m.fl.;;medelstora;;öka;2026-2
+05;Östergötlands län;Yrken med social inriktning;2669;Övriga yrken inom socialt arbete;;medelstora;;öka;2026-2
+05;Östergötlands län;Yrken med social inriktning;2671;Präster;;;;;2026-2
+05;Östergötlands län;Yrken med social inriktning;2672;Diakoner;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med social inriktning;3411;Behandlingsassistenter och socialpedagoger m.fl.;;stora;;öka;2026-2
+05;Östergötlands län;Yrken med social inriktning;3412;Pastorer m.fl.;;;;;2026-2
+05;Östergötlands län;Yrken med social inriktning;3423;Fritidsledare m.fl.;;små;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med social inriktning;3424;Friskvårdskonsulenter och hälsopedagoger m.fl.;;små;;öka;2026-2
+05;Östergötlands län;Yrken med social inriktning;5161;Begravnings- och krematoriepersonal;;;;;2026-2
+05;Östergötlands län;Yrken med social inriktning;5169;Övrig servicepersonal;;;;;2026-2
+05;Östergötlands län;Yrken med social inriktning;5342;Vårdare, boendestödjare;;stora;;öka;2026-2
+05;Östergötlands län;Yrken med social inriktning;5343;Personliga assistenter;;stora;;öka;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;2141;Civilingenjörsyrken inom logistik och produktionsplanering;;medelstora;;minska;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;2143;Civilingenjörsyrken inom elektroteknik;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;2144;Civilingenjörsyrken inom maskinteknik;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;2145;Civilingenjörsyrken inom kemi och kemiteknik;;medelstora;;minska;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;2146;Civilingenjörsyrken inom gruvteknik och metallurgi;;stora;;minska;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;2149;Övriga civilingenjörsyrken;;;;;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;2161;Arkitekter m.fl.;;små;;öka;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;2162;Landskapsarkitekter;;;;;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;2163;Planeringsarkitekter m.fl.;;medelstora;;öka;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3111;Ingenjörer och tekniker inom industri, logistik och produktionsplanering;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3111;Ingenjörer och tekniker inom industri, logistik och produktionsplanering;;;;;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3113;Ingenjörer och tekniker inom elektroteknik;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3113;Ingenjörer och tekniker inom elektroteknik;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3113;Ingenjörer och tekniker inom elektroteknik;;;;;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3114;Ingenjörer och tekniker inom maskinteknik;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3114;Ingenjörer och tekniker inom maskinteknik;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3115;Ingenjörer och tekniker inom kemi och kemiteknik;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3115;Ingenjörer och tekniker inom kemi och kemiteknik;;;;;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3116;Ingenjörer och tekniker inom gruvteknik och metallurgi;;;;;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3117;GIS- och kartingenjörer;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3119;Övriga ingenjörer och tekniker;;;;;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3155;Flygtekniker;;;;;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3211;Tekniker, bilddiagnostik och medicinteknisk utrustning;;;;;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3214;Tandtekniker och ortopedingenjörer m.fl.;;;;;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3214;Tandtekniker och ortopedingenjörer m.fl.;;stora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3215;Laboratorieingenjörer;;medelstora;;vara oförändrad;2026-2
+05;Östergötlands län;Yrken med teknisk inriktning;3335;Fastighetsförvaltare;;medelstora;;öka;2026-2

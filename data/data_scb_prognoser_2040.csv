@@ -1,0 +1,92 @@
+﻿region_kod;region_namn;primart_yrkesomrade;sekundara_yrkesomraden;utbildningsgrupp_kod;utbildningsgrupp_namn;tillgang_2023;efterfragan_2023;tillgang_2040;efterfragan_2040;tillgang_forandring_2023_2040_pct;efterfragan_forandring_2023_2040_pct;balanstal_2040_pct;bedomning_vid_prognosstart;bedomning_2040
+0;Riket;Administration, ekonomi, juridik;;35E;Ekonomutbildning – eftergymnasial, minst 3 år;172154;166891;222270;221657;29.1;32.8;0.3;;Balans
+0;Riket;Administration, ekonomi, juridik;;35Y;Yh-utbildning i företagsekonomi, handel, administration;56144;54457;91000;81865;62.1;50.3;11.2;;Visst överskott
+0;Riket;Administration, ekonomi, juridik;;35J;Juristutbildning;38625;38309;49987;44166;29.4;15.3;13.2;;Visst överskott
+0;Riket;Administration, ekonomi, juridik;;35S;Samhällsvetenskaplig utbildning – eftergymnasial, minst 3 år;42989;41753;57576;48171;33.9;15.4;19.5;;Överskott
+0;Riket;Administration, ekonomi, juridik;;35F;Personal- och beteendevetenskap, sociologi – minst 3 år;47286;46197;73085;58792;54.6;27.3;24.3;;Överskott
+0;Riket;Hälso- och sjukvård;;73OX;Vård- och omsorgsutbildning – gymnasial;289629;280458;300983;387548;3.9;38.2;-22.3;;Brist
+0;Riket;Allmän utbildning / flera yrkesområden;;45DH;Data och IT – eftergymnasial, minst 3 år;48856;47884;82221;80111;68.3;67.3;2.6;;Balans
+0;Riket;Allmän utbildning / flera yrkesområden;;03AE;Högskoleförberedande utbildning;661270;625598;711654;641512;7.6;2.5;10.9;;Visst överskott
+0;Riket;Yrken med social inriktning;;73B;Barn- och fritidsutbildning – gymnasial;115035;109266;148642;123954;29.2;13.4;19.9;;Överskott
+0;Riket;Allmän utbildning / flera yrkesområden;;25H;Humanistisk utbildning – eftergymnasial, minst 3 år;38628;36512;45156;34926;16.9;-4.3;29.3;;Överskott
+0;Riket;Allmän utbildning / flera yrkesområden;;45DL;Data och IT – eftergymnasial, kortare än 3 år;26770;25158;55660;39004;107.9;55.0;42.7;;Stort överskott
+0;Riket;Allmän utbildning / flera yrkesområden;;25M;Medieproduktion – eftergymnasial;17258;16373;28751;19438;66.6;18.7;47.9;;Stort överskott
+0;Riket;Bygg och anläggning;;53B;Byggutbildning – gymnasial;166022;158899;184198;217705;10.9;37.0;-15.4;;Brist
+0;Riket;Försäljning, inköp, marknadsföring;;33H;Försäljnings– och serviceutbildning – gymnasial;203424;192660;129188;142208;-36.5;-26.2;-9.2;;Balans
+0;Riket;Hotell, restaurang, storhushåll;;83H;Hotell- och turismutbildning – gymnasial;17804;17188;20854;18592;17.1;8.2;12.2;;Visst överskott
+0;Riket;Hälso- och sjukvård;;75D;Biomedicinsk analytikerutbildning;10570;10459;9469;11375;-10.4;8.8;-16.7;Brist vid framskrivningens början;Brist
+0;Riket;Hälso- och sjukvård;;35V;Medicinsk sekreterarutbildning;12986;12847;14953;16122;15.1;25.5;-7.2;;Balans
+0;Riket;Hälso- och sjukvård;;75L;Fysioterapeututbildning;17272;17194;18746;19426;8.5;13.0;-3.5;Brist vid framskrivningens början;Brist
+0;Riket;Hälso- och sjukvård;;75N;Sjuksköterskeutbildning, grundnivå;78671;77983;83894;86261;6.6;10.6;-2.7;Brist vid framskrivningens början;Brist
+0;Riket;Hälso- och sjukvård;;75B;Arbetsterapeututbildning;12612;12552;13369;13602;6.0;8.4;-1.7;Brist vid framskrivningens början;Brist
+0;Riket;Hälso- och sjukvård;;75SA-SX;Specialistsjuksköterskeutbildning;54127;54000;61907;59357;14.4;9.9;4.3;Brist vid framskrivningens början;Viss brist
+0;Riket;Hälso- och sjukvård;;75AJ;Apotekar- och receptarieutbildning;12022;11818;14895;13561;23.9;14.7;9.8;Balans vid framskrivningens början;Balans
+0;Riket;Hälso- och sjukvård;;75HT;Läkarutbildning;51864;51747;64510;58255;24.4;12.6;10.7;Brist vid framskrivningens början;Balans
+0;Riket;Hälso- och sjukvård;;75V;Tandläkarutbildning;9941;9736;11698;10557;17.7;8.4;10.8;Brist vid framskrivningens början;Balans
+0;Riket;Hälso- och sjukvård;;73T;Tandsköterskeutbildning;10621;10435;13474;12110;26.9;16.1;11.3;;Visst överskott
+0;Riket;Hälso- och sjukvård;;35P;Psykologutbildning;13463;13368;19060;17000;41.6;27.2;12.1;Brist vid framskrivningens början;Balans
+0;Riket;Hotell, restaurang, storhushåll;;83R;Restaurang- och livsmedelsutbildning – gymnasial;104754;99276;92527;110874;-11.7;11.7;-16.5;;Brist
+0;Riket;Installation, drift, underhåll;;53R;VVS, energi, drift och underhåll – gymnasial;38038;36877;41791;47901;9.9;29.9;-12.8;;Viss brist
+0;Riket;Kultur, media, design;;53E;El, data- och kommunikationsteknik, automation – gymnasial;178644;172351;181897;184952;1.8;7.3;-1.7;;Brist
+0;Riket;Kultur, media, design;;35M;Journalistik och medievetenskap – eftergymnasial;25018;24228;37443;28822;49.7;19.0;29.9;;Överskott
+0;Riket;Kultur, media, design;;25K;Konstnärlig utbildning – eftergymnasial;36537;34505;46888;34919;28.3;1.2;34.3;;Stort överskott
+0;Riket;Naturbruk;;63Z;Naturbruksutbildning – gymnasial;78734;76043;87536;97335;11.2;28.0;-10.1;;Viss brist
+0;Riket;Naturvetenskap;;45B;Biologi och miljö – eftergymnasial, minst 3 år;23258;22626;31571;24988;35.7;10.4;26.3;;Överskott
+0;Riket;Pedagogik;;15V;Yrkeslärarutbildning;11722;11634;7780;14528;-33.6;24.9;-46.4;;Stor brist
+0;Riket;Pedagogik;;15B;Förskollärarutbildning;66645;66055;62334;67223;-6.5;1.8;-7.3;;Balans
+0;Riket;Pedagogik;;15G;Grundlärarutbildning, årskurs F–3 och 4–6;74988;74342;75258;79195;0.4;6.5;-5.0;;Balans
+0;Riket;Pedagogik;;15HP;Ämneslärarutbildning;88456;87326;91757;96138;3.7;10.1;-4.6;;Balans
+0;Riket;Pedagogik;;15F;Grundlärarutbildning, fritidshem;16224;16093;16713;16196;3.0;0.6;3.2;;Balans
+0;Riket;Pedagogik;;15S;Speciallärar- och specialpedagogutbildning;15429;15377;22042;20130;42.9;30.9;9.5;;Balans
+0;Riket;Transport, distribution, lager;;53F;Fordonsutbildning – gymnasial;115281;111066;109612;126909;-4.9;14.3;-13.6;;Viss brist
+0;Riket;Transport, distribution, lager;;83T;Transportutbildning – gymnasial;66698;63663;92150;84909;38.2;33.4;8.5;;Balans
+0;Riket;Yrken med social inriktning;;75P;Socionomutbildning;48819;48385;70758;56039;44.9;15.8;26.3;;Överskott
+0;Riket;Industriell tillverkning;Yrken med teknisk inriktning;53I;Industriteknisk utbildning – gymnasial;175544;167344;94908;158842;-45.9;-5.1;-40.2;;Stor brist
+0;Riket;Yrken med teknisk inriktning;;55B-F;Civilingenjörsutbildning;136195;134595;172406;185551;26.6;37.9;-7.1;;Balans
+0;Riket;Yrken med teknisk inriktning;;55AT;Yh-tekniker och gymnasieingenjörsutbildning;139795;136761;133999;140844;-4.1;3.0;-4.9;;Balans
+0;Riket;Yrken med teknisk inriktning;;55H-L;Högskoleingenjörsutbildning;89215;87048;107745;100362;20.8;15.3;7.4;;Balans
+5;Östergötlands län;Administration, ekonomi, juridik;;35E;Ekonomutbildning – eftergymnasial, minst 3 år;4476;4331;5397;5793;20.6;33.8;-6.8;;Balans
+5;Östergötlands län;Administration, ekonomi, juridik;;35J;Juristutbildning;692;681;885;798;27.9;17.2;10.9;;Visst överskott
+5;Östergötlands län;Administration, ekonomi, juridik;;35Y;Yh-utbildning i företagsekonomi, handel, administration;2835;2755;4915;4408;73.4;60.0;11.5;;Visst överskott
+5;Östergötlands län;Administration, ekonomi, juridik;;35F;Personal- och beteendevetenskap, sociologi – minst 3 år;2296;2251;3327;2802;44.9;24.5;18.7;;Överskott
+5;Östergötlands län;Administration, ekonomi, juridik;;35S;Samhällsvetenskaplig utbildning – eftergymnasial, minst 3 år;1786;1735;2559;2001;43.3;15.3;27.9;;Överskott
+5;Östergötlands län;Hälso- och sjukvård;;73OX;Vård- och omsorgsutbildning – gymnasial;14698;14269;14229;18925;-3.2;32.6;-24.8;;Brist
+5;Östergötlands län;Allmän utbildning / flera yrkesområden;;45DH;Data och IT – eftergymnasial, minst 3 år;1845;1818;2595;2685;40.7;47.7;-3.3;;Balans
+5;Östergötlands län;Yrken med social inriktning;;73B;Barn- och fritidsutbildning – gymnasial;6342;5983;7978;6730;25.8;12.5;18.5;;Överskott
+5;Östergötlands län;Allmän utbildning / flera yrkesområden;;03AE;Högskoleförberedande utbildning;25505;24016;29305;24415;14.9;1.7;20.0;;Överskott
+5;Östergötlands län;Allmän utbildning / flera yrkesområden;;25H;Humanistisk utbildning – eftergymnasial, minst 3 år;1183;1102;1224;1000;3.5;-9.3;22.4;;Överskott
+5;Östergötlands län;Allmän utbildning / flera yrkesområden;;45DL;Data och IT – eftergymnasial, kortare än 3 år;919;863;1676;1202;82.4;39.3;39.4;;Stort överskott
+5;Östergötlands län;Allmän utbildning / flera yrkesområden;;25M;Medieproduktion – eftergymnasial;463;435;879;502;89.8;15.4;75.0;;Stort överskott
+5;Östergötlands län;Bygg och anläggning;;53B;Byggutbildning – gymnasial;8023;7670;8741;10108;8.9;31.8;-13.5;;Viss brist
+5;Östergötlands län;Försäljning, inköp, marknadsföring;;33H;Försäljnings– och serviceutbildning – gymnasial;8619;8167;5709;5937;-33.8;-27.3;-3.8;;Balans
+5;Östergötlands län;Hälso- och sjukvård;;75N;Sjuksköterskeutbildning, grundnivå;3516;3493;3364;3820;-4.3;9.4;-11.9;Brist vid framskrivningens början;Brist
+5;Östergötlands län;Hälso- och sjukvård;;75D;Biomedicinsk analytikerutbildning;548;542;522;586;-4.7;8.1;-10.8;Brist vid framskrivningens början;Brist
+5;Östergötlands län;Hälso- och sjukvård;;75AJ;Apotekar- och receptarieutbildning;398;392;450;452;13.1;15.3;-0.5;Brist vid framskrivningens början;Brist
+5;Östergötlands län;Hälso- och sjukvård;;75V;Tandläkarutbildning;353;343;368;368;4.2;7.3;0.0;Brist vid framskrivningens början;Viss brist
+5;Östergötlands län;Hälso- och sjukvård;;73T;Tandsköterskeutbildning;509;500;565;543;11.0;8.6;4.0;;Balans
+5;Östergötlands län;Hälso- och sjukvård;;75SA-SX;Specialistsjuksköterskeutbildning;2306;2298;2767;2539;20.0;10.5;9.0;Brist vid framskrivningens början;Viss brist
+5;Östergötlands län;Hälso- och sjukvård;;75L;Fysioterapeututbildning;824;818;1005;918;22.0;12.2;9.5;Brist vid framskrivningens början;Viss brist
+5;Östergötlands län;Hälso- och sjukvård;;35V;Medicinsk sekreterarutbildning;688;679;926;844;34.6;24.3;9.8;;Balans
+5;Östergötlands län;Hälso- och sjukvård;;75HT;Läkarutbildning;2641;2634;3253;2892;23.2;9.8;12.5;Brist vid framskrivningens början;Balans
+5;Östergötlands län;Hälso- och sjukvård;;75B;Arbetsterapeututbildning;929;924;1107;970;19.2;5.0;14.2;Balans vid framskrivningens början;Visst överskott
+5;Östergötlands län;Hälso- och sjukvård;;35P;Psykologutbildning;528;525;874;683;65.5;30.1;27.9;Brist vid framskrivningens början;Visst överskott
+5;Östergötlands län;Hotell, restaurang, storhushåll;;83R;Restaurang- och livsmedelsutbildning – gymnasial;5075;4834;4088;5263;-19.4;8.9;-22.3;;Brist
+5;Östergötlands län;Installation, drift, underhåll;;53R;VVS, energi, drift och underhåll – gymnasial;1838;1788;2364;2215;28.6;23.9;6.7;;Balans
+5;Östergötlands län;Kultur, media, design;;53E;El, data- och kommunikationsteknik, automation – gymnasial;8641;8351;8346;8979;-3.4;7.5;-7.0;Brist vid framskrivningens början;Brist
+5;Östergötlands län;Kultur, media, design;;35M;Journalistik och medievetenskap – eftergymnasial;610;591;844;656;38.4;11.0;28.7;;Överskott
+5;Östergötlands län;Kultur, media, design;;25K;Konstnärlig utbildning – eftergymnasial;1132;1053;1575;1010;39.1;-4.1;56.0;;Stort överskott
+5;Östergötlands län;Naturbruk;;63Z;Naturbruksutbildning – gymnasial;4811;4652;5203;5639;8.1;21.2;-7.7;;Balans
+5;Östergötlands län;Naturvetenskap;;45B;Biologi och miljö – eftergymnasial, minst 3 år;1312;1285;1910;1463;45.6;13.9;30.5;;Stort överskott
+5;Östergötlands län;Pedagogik;;15V;Yrkeslärarutbildning;503;501;359;644;-28.6;28.5;-44.3;;Stor brist
+5;Östergötlands län;Pedagogik;;15S;Speciallärar- och specialpedagogutbildning;652;650;772;930;18.4;43.1;-17.0;;Brist
+5;Östergötlands län;Pedagogik;;15B;Förskollärarutbildning;3225;3195;2626;3090;-18.6;-3.3;-15.0;;Brist
+5;Östergötlands län;Pedagogik;;15HP;Ämneslärarutbildning;4302;4248;4335;4337;0.8;2.1;0.0;;Balans
+5;Östergötlands län;Pedagogik;;15G;Grundlärarutbildning, årskurs F–3 och 4–6;3407;3383;3639;3480;6.8;2.9;4.6;;Balans
+5;Östergötlands län;Pedagogik;;15F;Grundlärarutbildning, fritidshem;941;937;1116;899;18.6;-4.1;24.2;;Överskott
+5;Östergötlands län;Transport, distribution, lager;;53F;Fordonsutbildning – gymnasial;5451;5255;4953;5934;-9.1;12.9;-16.5;;Brist
+5;Östergötlands län;Transport, distribution, lager;;83T;Transportutbildning – gymnasial;2628;2502;4036;3419;53.6;36.7;18.0;;Överskott
+5;Östergötlands län;Yrken med social inriktning;;75P;Socionomutbildning;1834;1820;2982;2213;62.6;21.6;34.7;;Stort överskott
+5;Östergötlands län;Industriell tillverkning;Yrken med teknisk inriktning;53I;Industriteknisk utbildning – gymnasial;9640;9162;5193;8765;-46.1;-4.3;-40.7;;Stor brist
+5;Östergötlands län;Yrken med teknisk inriktning;;55B-F;Civilingenjörsutbildning;7729;7674;8574;10406;10.9;35.6;-17.6;;Brist
+5;Östergötlands län;Yrken med teknisk inriktning;;55AT;Yh-tekniker och gymnasieingenjörsutbildning;6572;6444;6749;6901;2.7;7.1;-2.2;;Balans
+5;Östergötlands län;Yrken med teknisk inriktning;;55H-L;Högskoleingenjörsutbildning;4460;4384;5572;5023;24.9;14.6;10.9;;Visst överskott
