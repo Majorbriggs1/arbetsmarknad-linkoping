@@ -192,10 +192,11 @@ const Tab2 = {
         this.radarMunChart.setOption(radarMunOpt, true);
         this.radarMunChart.resize();
 
-        // 2. Omvänd profil (renare axeluppsättning + val mellan Andel % och LQ)
+        // 2. Omvänd profil (följer vald referensgrupp: 9 större städer eller Topp 12)
         const revMetric = document.getElementById("selReverseMetric")?.value || "SHARE";
-        const candidateKods = ["0580", "0581", "0380", "1281", "1980", "1880", "0680", "2480"]
-            .filter(c => AppData.regions.has(c));
+        const candidateKods = (refGroup === "TOP9_EX_BIG3")
+            ? ["0580", "0581", "0380", "1281", "1980", "1880", "0680", "2480", "1283"].filter(c => AppData.regions.has(c))
+            : ["0580", "0581", "0380", "1281", "1980", "1880", "0680", "2480", "1283", "0180", "1480", "1280"].filter(c => AppData.regions.has(c));
 
         const riketMap = this.getFieldVolumesForRegion("0000", basis, empYear);
         const riketTot = Array.from(riketMap.values()).reduce((a, b) => a + b, 0);
