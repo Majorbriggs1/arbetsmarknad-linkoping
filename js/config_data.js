@@ -105,7 +105,7 @@ const App = {
             AppData.loaded = true;
 
             document.getElementById("headerDataStatus").textContent =
-                `Analys & Utredning • Platsbanken t.o.m. ${AppData.latestPlatsbankenMonth} • AF Arbetslösa t.o.m. ${AppData.latestAfMonth} • SCB BAS`;
+                `Analys & Utredning • Arbetsförmedlingen, Historiska platsannonser t.o.m. ${AppData.latestPlatsbankenMonth} • AF Arbetslösa t.o.m. ${AppData.latestAfMonth} • SCB BAS`;
 
             this.renderActiveTab();
             document.getElementById("loadingOverlay").classList.add("hidden");

@@ -30,7 +30,7 @@
             <img src="Linkoping-RGB.png" alt="Linköpings kommun" class="lkpg-logo-img">
             <div>
                 <span class="platform-title">Arbetsmarknad &amp; Kompetensförsörjning</span>
-                <span class="platform-subtitle" id="headerDataStatus">Analys &amp; Utredning • Platsbanken (2016–2026 Q3), AF &amp; SCB</span>
+                <span class="platform-subtitle" id="headerDataStatus">Analys &amp; Utredning • AF Historiska platsannonser (2016–2026 Q3), AF &amp; SCB</span>
             </div>
         </div>
         <div class="nav-links">
@@ -152,7 +152,7 @@
                             <span class="chart-subtitle" id="subJobsChart">Efterfrågade tjänster i publicerade platsannonser</span>
                         </div>
                         <div class="chart-actions">
-                            <span class="badge-source" id="badgeJobsInfo">Platsbanken 2016–2026 Q3</span>
+                            <span class="badge-source" id="badgeJobsInfo">AF Historiska platsannonser 2016–2026 Q3</span>
                             <button class="btn-mini" onclick="Tab1.exportChartPNG('jobs')" title="Ladda ner diagram som PNG för Word/PPT">🖼 PNG</button>
                             <button class="btn-mini" onclick="Tab1.exportChartCSV('jobs')" title="Ladda ner diagrammets data som CSV">⬇ CSV</button>
                         </div>
@@ -169,7 +169,7 @@
                             <span class="chart-subtitle" id="subAdsChart">Unika platsannonser per publiceringsmånad</span>
                         </div>
                         <div class="chart-actions">
-                            <span class="badge-source" id="badgeAdsInfo">Platsbanken 2016–2026 Q3</span>
+                            <span class="badge-source" id="badgeAdsInfo">AF Historiska platsannonser 2016–2026 Q3</span>
                             <button class="btn-mini" onclick="Tab1.exportChartPNG('ads')" title="Ladda ner diagram som PNG för Word/PPT">🖼 PNG</button>
                             <button class="btn-mini" onclick="Tab1.exportChartCSV('ads')" title="Ladda ner diagrammets data som CSV">⬇ CSV</button>
                         </div>
@@ -279,8 +279,8 @@
                 <label for="selProfileBasis">Underlag i spindeldiagrammet</label>
                 <select id="selProfileBasis" onchange="Tab2.render()">
                     <option value="EMP_SSYK3" selected>Faktiskt anställda per yrkesområde (SCB BAS SSYK-3)</option>
-                    <option value="JOBS_12M">Lediga jobb senaste 12 mån (Platsbanken)</option>
-                    <option value="ADS_12M">Antal annonser senaste 12 mån (Platsbanken)</option>
+                    <option value="JOBS_12M">Lediga jobb senaste 12 mån (AF Historiska platsannonser)</option>
+                    <option value="ADS_12M">Antal annonser senaste 12 mån (AF Historiska platsannonser)</option>
                 </select>
             </div>
 
@@ -729,7 +729,7 @@
                             <span class="chart-subtitle" id="subAgSector">Fördelning på sektor_detalj</span>
                         </div>
                         <div class="chart-actions">
-                            <span class="badge-source" id="badgeAgStatus">Platsbanken</span>
+                            <span class="badge-source" id="badgeAgStatus">AF Historiska platsannonser</span>
                             <button class="btn-mini" onclick="Tab5.exportCSV()">⬇ CSV</button>
                         </div>
                     </div>
@@ -846,7 +846,7 @@
 
             <aside class="guide-container">
                 <h3>Om prognoser &amp; tidshorisonter</h3>
-                <p>Här knyter vi ihop nuläget (Platsbanken senaste 12 mån) med Arbetsförmedlingens 5-årsbedömning och SCB:s långsiktiga prognos till 2040.</p>
+                <p>Här knyter vi ihop nuläget (AF Historiska platsannonser, senaste 12 mån) med Arbetsförmedlingens 5-årsbedömning och SCB:s långsiktiga prognos till 2040.</p>
                 <div class="info-box yellow-box">
                     <strong>Rekommenderad analysordning:</strong>
                     <ol style="margin:6px 0 0 0; padding-left:18px;">

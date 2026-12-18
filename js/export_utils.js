@@ -92,7 +92,7 @@ const ExportUtils = {
 
             ctx.fillStyle = "#52676c";
             ctx.font = "12px 'Segoe UI', Arial, sans-serif";
-            ctx.fillText(sourceText || "Källa: Arbetsförmedlingen (Platsbanken) & SCB • Bearbetning: Analys & Utredning, Linköpings kommun", padX, dim.height - 15);
+            ctx.fillText(sourceText || "Källa: Arbetsförmedlingen, Historiska platsannonser (JobTech) & SCB • Bearbetning: Analys & Utredning, Linköpings kommun", padX, dim.height - 15);
 
             // Ladda ner PNG
             const link = document.createElement("a");

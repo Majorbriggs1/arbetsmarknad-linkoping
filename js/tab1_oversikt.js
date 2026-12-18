@@ -210,7 +210,7 @@ const Tab1 = {
             kickerEl.textContent = `Årssummering • ${regName}`;
             titleEl.textContent = `${isJobs ? "Lediga jobb" : "Publicerade annonser"} per år (${scopeLabel})`;
             descEl.textContent = "Totalvolym per kalenderår. Sista året avser hittills publicerade månader.";
-            noteEl.textContent = "Källa: Arbetsförmedlingen (Platsbanken). Sista stapeln är markerad i gult eftersom året ännu inte är fullständigt.";
+            noteEl.textContent = "Källa: Arbetsförmedlingen, Historiska platsannonser. Sista stapeln är markerad i gult eftersom året ännu inte är fullständigt.";
 
             cfg = {
                 type: "bar",
@@ -239,7 +239,7 @@ const Tab1 = {
             kickerEl.textContent = `Sektorfördelning R12 • ${regName}`;
             titleEl.textContent = `Privat vs. Offentlig sektor – rullande 12-månaderstakt (${scopeLabel})`;
             descEl.textContent = "Jämför antalet lediga jobb per månad (R12) i privat och offentlig sektor sedan 2020.";
-            noteEl.textContent = "Källa: Arbetsförmedlingen (Platsbanken). R12 visar genomsnittlig månadstakt senaste 12 månaderna.";
+            noteEl.textContent = "Källa: Arbetsförmedlingen, Historiska platsannonser. R12 visar genomsnittlig månadstakt senaste 12 månaderna.";
 
             cfg = {
                 type: "line",
