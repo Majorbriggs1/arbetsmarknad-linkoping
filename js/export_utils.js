@@ -15,6 +15,54 @@ const ExportUtils = {
     },
 
     /**
+     * Ritar rubrik & undertitel utan att långa rubriker klipps i högerkant (särskilt i 4:3).
+     * Skalar ned rubrikens teckenstorlek vid behov och radbryter om texten ändå är för bred.
+     */
+    drawHeader(ctx, title, subtitle, padX, maxW) {
+        const cleanTitle = String(title || "").trim();
+        ctx.fillStyle = THEME.teal900;
+
+        let fontSize = 21;
+        ctx.font = `bold ${fontSize}px 'Segoe UI', Arial, sans-serif`;
+        while (fontSize > 16 && ctx.measureText(cleanTitle).width > maxW) {
+            fontSize -= 1;
+            ctx.font = `bold ${fontSize}px 'Segoe UI', Arial, sans-serif`;
+        }
+
+        let subtitleY = 64;
+        if (ctx.measureText(cleanTitle).width <= maxW) {
+            ctx.fillText(cleanTitle, padX, 38);
+        } else {
+            // Radbryt på mellanslag i upp till 2 rader
+            const words = cleanTitle.split(/\s+/);
+            let line1 = "";
+            let idx = 0;
+            while (idx < words.length) {
+                const candidate = line1 ? `${line1} ${words[idx]}` : words[idx];
+                if (ctx.measureText(candidate).width <= maxW || !line1) {
+                    line1 = candidate;
+                    idx++;
+                } else {
+                    break;
+                }
+            }
+            const line2 = words.slice(idx).join(" ");
+            ctx.font = "bold 16px 'Segoe UI', Arial, sans-serif";
+            ctx.fillText(line1, padX, 30);
+            if (line2) {
+                ctx.fillText(line2, padX, 50);
+            }
+            subtitleY = 72;
+        }
+
+        if (subtitle) {
+            ctx.fillStyle = "#52676c";
+            ctx.font = "13.5px 'Segoe UI', Arial, sans-serif";
+            ctx.fillText(subtitle, padX, subtitleY);
+        }
+    },
+
+    /**
      * Exporterar valfritt Chart.js-diagram i fast upplösning (1280x720 eller 1000x700)
      * genom att klona konfigurationen till en offscreen-canvas och baka in rubrik + källa.
      */
@@ -68,16 +116,8 @@ const ExportUtils = {
             ctx.fillStyle = THEME.yellow500;
             ctx.fillRect(0, 0, 140, 6);
 
-            // Rubrik & undertitel
-            ctx.fillStyle = THEME.teal900;
-            ctx.font = "bold 21px 'Segoe UI', Arial, sans-serif";
-            ctx.fillText(title, padX, 38);
-
-            if (subtitle) {
-                ctx.fillStyle = "#52676c";
-                ctx.font = "14px 'Segoe UI', Arial, sans-serif";
-                ctx.fillText(subtitle, padX, 64);
-            }
+            // Rubrik & undertitel (skalas/radbryts automatiskt i t.ex. 4:3)
+            this.drawHeader(ctx, title, subtitle, padX, plotW);
 
             // Rita in själva diagrammet
             ctx.drawImage(chartCanvas, padX, headerH, plotW, plotH);
@@ -148,14 +188,7 @@ const ExportUtils = {
                 ctx.fillStyle = THEME.yellow500;
                 ctx.fillRect(0, 0, 140, 6);
 
-                ctx.fillStyle = THEME.teal900;
-                ctx.font = "bold 21px 'Segoe UI', Arial, sans-serif";
-                ctx.fillText(title, padX, 38);
-                if (subtitle) {
-                    ctx.fillStyle = "#52676c";
-                    ctx.font = "14px 'Segoe UI', Arial, sans-serif";
-                    ctx.fillText(subtitle, padX, 64);
-                }
+                this.drawHeader(ctx, title, subtitle, padX, plotW);
 
                 ctx.drawImage(img, padX, headerH, plotW, plotH);
 
@@ -167,7 +200,7 @@ const ExportUtils = {
 
                 ctx.fillStyle = "#52676c";
                 ctx.font = "12px 'Segoe UI', Arial, sans-serif";
-                ctx.fillText(sourceText || "Källa: Arbetsförmedlingen & SCB • Analys & Utredning, Linköpings kommun", padX, dim.height - 15);
+                ctx.fillText(sourceText || "Källa: Arbetsförmedlingen, Historiska platsannonser (JobTech) & SCB • Bearbetning: Analys & Utredning, Linköpings kommun", padX, dim.height - 15);
 
                 const link = document.createElement("a");
                 const safeName = (filename || "echarts_linkoping").replace(/[^a-zA-Z0-9_-]/g, "_");

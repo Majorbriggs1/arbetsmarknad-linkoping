@@ -63,6 +63,7 @@ const Tab3 = {
         this.capUnempAxis = !this.capUnempAxis;
         const st = App.state;
         const cmpKod = st.compare && st.compare !== "NONE" ? st.compare : null;
+        const refMonth = this.getSelectedMonth(st.kommun);
         this.renderUnempSeries(
             st.kommun,
             App.getRegionName(st.kommun),
@@ -70,7 +71,8 @@ const Tab3 = {
             cmpKod ? App.getRegionName(cmpKod) : null,
             st.yrkesomrade,
             st.period,
-            st.scale
+            st.scale,
+            refMonth
         );
     },
 
@@ -222,10 +224,6 @@ const Tab3 = {
             capBtn.textContent = this.capUnempAxis ? "📏 Visa från 0" : "🔍 Kapa axel";
         }
 
-        const numericVals = [...vals, ...r12Vals].filter(v => typeof v === "number" && Number.isFinite(v));
-        const minNum = numericVals.length ? Math.min(...numericVals) : 0;
-        const yMin = this.capUnempAxis ? Math.max(0, +(minNum * 0.85).toFixed(2)) : 0;
-
         const datasets = [
             {
                 type: "line",
@@ -240,11 +238,12 @@ const Tab3 = {
             }
         ];
 
+        let cmpR12Aligned = [];
         this.lastCmpUnempRows = [];
         if (cmpKod) {
             const cmpAll = AppData.arbByRegOmr.get(`${cmpKod}|${omr}`) || [];
             const cmpMap = new Map(cmpAll.map(r => [r.manad, r]));
-            const cmpR12Aligned = months.map(m => {
+            cmpR12Aligned = months.map(m => {
                 const cr = cmpMap.get(m);
                 return cr ? App.scaleValue(cr._r12Arb, cmpKod, m, scaleMode) : null;
             });
@@ -262,6 +261,10 @@ const Tab3 = {
                 order: 2
             });
         }
+
+        const numericVals = [...vals, ...r12Vals, ...cmpR12Aligned].filter(v => typeof v === "number" && Number.isFinite(v));
+        const minNum = numericVals.length ? Math.min(...numericVals) : 0;
+        const yMin = this.capUnempAxis ? Math.max(0, +(minNum * 0.85).toFixed(2)) : 0;
 
         datasets.push({
             type: "bar",
@@ -522,65 +525,154 @@ const Tab3 = {
 
     exportUnempSeriesPNG() {
         if (!this.lastUnempRows.length) return;
-        const regName = App.getRegionName(App.state.kommun);
-        const omr = App.state.yrkesomrade;
-        const scaleMode = App.state.scale;
-        const kod = App.state.kommun;
+        const st = App.state;
+        const kod = st.kommun;
+        const regName = App.getRegionName(kod);
+        const cmpKod = st.compare && st.compare !== "NONE" ? st.compare : null;
+        const cmpName = cmpKod ? App.getRegionName(cmpKod) : null;
+        const omr = st.yrkesomrade;
+        const scaleMode = st.scale;
+
+        const months = this.lastUnempRows.map(r => r.manad);
+        const vals = this.lastUnempRows.map(r => App.scaleValue(r._arb, kod, r.manad, scaleMode));
+        const r12Vals = this.lastUnempRows.map(r => App.scaleValue(r._r12Arb, kod, r.manad, scaleMode));
+
+        const datasets = [
+            {
+                type: "line",
+                label: `${regName} – R12 snitt`,
+                data: r12Vals,
+                borderColor: THEME.coral,
+                backgroundColor: THEME.coral,
+                borderWidth: 3,
+                pointRadius: 0,
+                tension: 0.25,
+                order: 1
+            }
+        ];
+
+        let cmpR12Aligned = [];
+        if (cmpKod) {
+            const cmpAll = AppData.arbByRegOmr.get(`${cmpKod}|${omr}`) || [];
+            const cmpMap = new Map(cmpAll.map(r => [r.manad, r]));
+            cmpR12Aligned = months.map(m => {
+                const cr = cmpMap.get(m);
+                return cr ? App.scaleValue(cr._r12Arb, cmpKod, m, scaleMode) : null;
+            });
+            datasets.push({
+                type: "line",
+                label: `${cmpName} – R12 snitt`,
+                data: cmpR12Aligned,
+                borderColor: THEME.teal800,
+                backgroundColor: THEME.teal800,
+                borderDash: [6, 4],
+                borderWidth: 2.6,
+                pointRadius: 0,
+                tension: 0.25,
+                order: 2
+            });
+        }
+
+        datasets.push({
+            type: "bar",
+            label: `${regName} – inskrivna / månad`,
+            data: vals,
+            backgroundColor: THEME.coralLight,
+            borderColor: THEME.coral,
+            borderWidth: 0.8,
+            order: 3
+        });
+
+        const numericVals = [...vals, ...r12Vals, ...cmpR12Aligned].filter(v => typeof v === "number" && Number.isFinite(v));
+        const minNum = numericVals.length ? Math.min(...numericVals) : 0;
+        const yMin = this.capUnempAxis ? Math.max(0, +(minNum * 0.85).toFixed(2)) : 0;
+
+        const cmpSubPart = cmpName ? ` vs. ${cmpName}` : "";
+        const sourceText = scaleMode === "ABS"
+            ? "Källa: Arbetsförmedlingen (inskrivna arbetslösa) • Bearbetning: Analys & Utredning, Linköpings kommun"
+            : "Källa: Arbetsförmedlingen (inskrivna arbetslösa) & SCB • Bearbetning: Analys & Utredning, Linköpings kommun";
+
         ExportUtils.exportChartJSPNG({
             chartConfigBuilder: () => ({
-                type: "line",
-                data: {
-                    labels: this.lastUnempRows.map(r => r.manad),
-                    datasets: [
-                        {
-                            type: "line",
-                            label: "R12 snitt",
-                            data: this.lastUnempRows.map(r => App.scaleValue(r._r12Arb, kod, r.manad, scaleMode)),
-                            borderColor: THEME.coral,
-                            borderWidth: 3,
-                            pointRadius: 0
-                        },
-                        {
-                            type: "bar",
-                            label: "Inskrivna / månad",
-                            data: this.lastUnempRows.map(r => App.scaleValue(r._arb, kod, r.manad, scaleMode)),
-                            backgroundColor: THEME.coralLight
-                        }
-                    ]
-                },
-                options: { scales: { y: { beginAtZero: !this.capUnempAxis } } }
+                type: "bar",
+                data: { labels: months, datasets },
+                options: {
+                    plugins: { legend: { position: "top", labels: { usePointStyle: true, boxWidth: 10 } } },
+                    scales: {
+                        x: { grid: { display: false }, ticks: { autoSkip: true, maxTicksLimit: 16 } },
+                        y: { min: yMin, beginAtZero: !this.capUnempAxis, grid: { color: "#ebf1f2" } }
+                    }
+                }
             }),
             title: document.getElementById("titleUnempSeries").textContent,
-            subtitle: `Arbetsförmedlingen • ${regName} (${omr})`,
-            filename: `inskrivna_arbetslosa_${regName}_${omr}`
+            subtitle: `Arbetsförmedlingen • ${regName}${cmpSubPart} (${omr})`,
+            sourceText,
+            filename: `inskrivna_arbetslosa_${regName}${cmpName ? "_vs_" + cmpName : ""}_${omr}`
         });
     },
 
     exportUnempSeriesCSV() {
-        const regName = App.getRegionName(App.state.kommun);
+        const st = App.state;
+        const regName = App.getRegionName(st.kommun);
+        const cmpKod = st.compare && st.compare !== "NONE" ? st.compare : null;
+        const cmpName = cmpKod ? App.getRegionName(cmpKod) : null;
+
+        if (cmpKod && this.lastCmpUnempRows.length === this.lastUnempRows.length) {
+            const headers = [
+                "Manad", "Kommun", "Yrkesomrade", "Inskrivna_arbetslosa", "R12_arbetslosa",
+                `Jamforelse_${cmpName}_inskrivna`, `Jamforelse_${cmpName}_R12`
+            ];
+            const rows = this.lastUnempRows.map((r, i) => {
+                const cr = this.lastCmpUnempRows[i];
+                return [
+                    r.manad, regName, r.yrkesomrade, r._arb, r._r12Arb ?? "",
+                    cr ? cr._arb : "", cr ? (cr._r12Arb ?? "") : ""
+                ];
+            });
+            ExportUtils.downloadCSV(headers, rows, `arbetslosa_tidsserie_${regName}_vs_${cmpName}.csv`);
+            return;
+        }
+
         const headers = ["Manad", "Kommun", "Yrkesomrade", "Inskrivna_arbetslosa", "R12_arbetslosa"];
         const rows = this.lastUnempRows.map(r => [r.manad, regName, r.yrkesomrade, r._arb, r._r12Arb ?? ""]);
         ExportUtils.downloadCSV(headers, rows, `arbetslosa_tidsserie_${regName}.csv`);
     },
 
     exportMatchingPNG() {
-        if (!this.lastMatchRows.length) return;
-        const top12 = [...this.lastMatchRows].sort((a, b) => b.arbCur - a.arbCur).slice(0, 12);
+        if (!this.lastMatchRows.length || !this.matchChart) return;
+        const st = App.state;
+        const regName = App.getRegionName(st.kommun);
+        const cmpKod = st.compare && st.compare !== "NONE" ? st.compare : null;
+        const cmpName = cmpKod ? App.getRegionName(cmpKod) : null;
+
+        const clonedLabels = [...(this.matchChart.data.labels || [])];
+        const clonedDatasets = (this.matchChart.data.datasets || []).map(ds => ({
+            ...ds,
+            data: [...(ds.data || [])],
+            backgroundColor: Array.isArray(ds.backgroundColor) ? [...ds.backgroundColor] : ds.backgroundColor,
+            borderColor: Array.isArray(ds.borderColor) ? [...ds.borderColor] : ds.borderColor,
+            borderWidth: Array.isArray(ds.borderWidth) ? [...ds.borderWidth] : ds.borderWidth
+        }));
+
         ExportUtils.exportChartJSPNG({
             chartConfigBuilder: () => ({
                 type: "bar",
                 data: {
-                    labels: top12.map(r => r.omr),
-                    datasets: [
-                        { label: "Inskrivna arbetslösa", data: top12.map(r => r.arbCur), backgroundColor: THEME.coral },
-                        { label: "Lediga jobb (12m)", data: top12.map(r => r.jobs12), backgroundColor: THEME.teal700 }
-                    ]
+                    labels: clonedLabels,
+                    datasets: clonedDatasets
                 },
-                options: { scales: { y: { beginAtZero: true } } }
+                options: {
+                    plugins: { legend: { position: "top", labels: { usePointStyle: true, boxWidth: 10 } } },
+                    scales: {
+                        x: { grid: { display: false }, ticks: { maxRotation: 35, font: { size: 11 } } },
+                        y: { beginAtZero: true, grid: { color: "#ebf1f2" } }
+                    }
+                }
             }),
             title: document.getElementById("titleMatchingBar").textContent,
-            subtitle: document.getElementById("subMatchingBar").textContent,
-            filename: `matchning_utbud_efterfragan_${App.getRegionName(App.state.kommun)}`
+            subtitle: document.getElementById("subMatchingBar")?.textContent || document.getElementById("badgeMatchPeriod")?.textContent || "",
+            sourceText: "Källa: Arbetsförmedlingen (inskrivna arbetslösa & Historiska platsannonser/JobTech) & SCB • Bearbetning: Analys & Utredning, Linköpings kommun",
+            filename: `matchning_utbud_efterfragan_${regName}${cmpName ? "_vs_" + cmpName : ""}`
         });
     },
 
